@@ -4,9 +4,30 @@ prompts/genres/_references/
 # Lets the gallery survive `git clone` while keeping the repo small.
 gallery/**/*.mp4
 
-# Byte-compiled / cache
+# Client raw media: source footage and concat outputs are too large for GitHub
+# (many >100MB). Keep .json/.md/.yaml metadata so the structure stays in git.
+clients/**/*.mp4
+clients/**/*.MOV
+clients/**/*.mov
+clients/**/*.mkv
+clients/**/*.webm
+clients/**/*.wav
+clients/**/*.aiff
+clients/**/*.m4a
+audio/**/*.wav
+audio/**/*.aiff
+audio/**/*.m4a
+
+# Python venv + cache
+venv/
+.venv/
 __pycache__/
 *.pyc
+*.pyo
+
+# OS
+.DS_Store
+Thumbs.db
 
 # Master refs / character sheets / scene anchors / end-frames — OVERRIDE the
 # parent .gitignore *.png rule. These are reproducibility-critical: every

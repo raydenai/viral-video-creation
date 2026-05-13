@@ -1,10 +1,32 @@
 # Viral Video Lab
 
-**Personal viral-video workbench.** Burns Higgsfield credits to find prompts that work, before any of this ships to clients.
+**Social-media content generation tool.** A CLI workbench around the Higgsfield video API for producing viral short-form video (hooks, transformation reels, product ads, faceless niches). Owned by the social-media team; runs locally; outputs land in `gallery/` ready to publish or hand to editing.
 
-> **Path**: dogfood here → identify winners → integrate validated patterns into UpMax (the `agency-ai-system` repo at `~/projects/agency-ai-system/`).
+> **Path to scale**: prompts proven here graduate into the UpMax agent platform (`~/projects/agency-ai-system/`) for tenant-facing automation. Until a pattern is rated ★★★★+ in this lab, it's not ready to ship via the agent.
 >
-> **Standalone since 2026-05-13.** Previously lived at `agency-ai-system/projects/viral-video-creation/`. The companion skill is mirrored to UpMax at `agency-ai-system/skills/viral-video-creator/` for runtime agent use — keep the two in sync when you update either copy.
+> **Standalone since 2026-05-13.** Previously lived at `agency-ai-system/projects/viral-video-creation/`. The companion skill at [skills/viral-video-creator/SKILL.md](skills/viral-video-creator/SKILL.md) is mirrored to `agency-ai-system/skills/viral-video-creator/` for runtime agent use — keep the two in sync when you update either copy.
+
+## Setup (new collaborator, first time)
+
+```bash
+git clone <repo-url> viral-video-creation
+cd viral-video-creation
+
+# 1. Python venv + deps
+python3 -m venv venv
+./venv/bin/pip install -r requirements.txt
+
+# 2. Higgsfield CLI (the workhorse — separate install)
+#    macOS: brew install higgsfield  (or follow https://higgsfield.ai/cli)
+#    Then log in with your own account so credits come off your balance:
+higgsfield auth login
+higgsfield account status   # should print: email — plan — credit balance
+
+# 3. Anthropic API key (used by score.py / learn.py for pattern surfacing)
+export ANTHROPIC_API_KEY=sk-...   # add to your shell profile
+```
+
+After setup, jump to "The six commands you'll actually use" below.
 
 ---
 

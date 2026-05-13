@@ -25,9 +25,9 @@ import time
 from datetime import datetime
 from pathlib import Path
 
-REPO_ROOT = Path(__file__).resolve().parents[3]
-RENDER_PY = REPO_ROOT / "projects" / "viral-video-creation" / "lab" / "render.py"
-LOG_DIR = REPO_ROOT / "projects" / "viral-video-creation" / "gallery"
+REPO_ROOT = Path(__file__).resolve().parents[1]
+RENDER_PY = REPO_ROOT / "lab" / "render.py"
+LOG_DIR = REPO_ROOT / "gallery"
 LOG_FILE = LOG_DIR / f"queue-{datetime.now().strftime('%Y-%m-%d')}.log"
 
 

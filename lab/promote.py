@@ -58,10 +58,10 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
 from pathlib import Path
 
-REPO_ROOT = Path(__file__).resolve().parents[3]
+REPO_ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(REPO_ROOT))
 
-from src.services import higgsfield_cli  # noqa: E402
+from services import higgsfield_cli  # noqa: E402
 
 GALLERY = Path(__file__).resolve().parent.parent / "gallery"
 ANTHROPIC_MODEL = "claude-sonnet-4-6"

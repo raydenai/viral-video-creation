@@ -52,10 +52,10 @@ from pathlib import Path
 
 import yaml
 
-REPO_ROOT = Path(__file__).resolve().parents[3]
+REPO_ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(REPO_ROOT))
 
-from src.services import higgsfield_cli  # noqa: E402
+from services import higgsfield_cli  # noqa: E402
 
 # ---------------------------------------------------------------------------
 # Rule constants
