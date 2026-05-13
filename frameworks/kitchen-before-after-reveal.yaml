@@ -1,0 +1,174 @@
+framework: kitchen-before-after-reveal
+description: |
+  Full kitchen remodel direct-response arc. 5 beats, 20s total. Opens on the
+  payoff (after-shot) — TikTok 2026 pacing rule: lead with the thing they
+  came to see, then earn the rest. Reveal-first hook, dated before, fast
+  process, slow walkthrough, CTA. Refacing's `kitchen-refacing-fast.yaml`
+  is its sibling for the 1-5-day-install sub-niche; use this for $55K-$75K
+  full remodels with 6-12-week timelines.
+
+vertical: kitchen-remodeling
+sub_niche: full-remodel
+ticket_tier: high
+buyer_journey_phase: converting
+default_aspect: "9:16"
+default_model: veo3_1
+default_duration: 6
+default_quality: high
+
+# Persona — refine per client onboarding. Defaults match the highest-volume
+# kitchen-remodel buyer in 2026 (Houzz data).
+target_persona:
+  age_range: "35-65"
+  income: "$120K+ HHI"
+  home_value: "$500K+"
+  trigger: "kitchen feels dated; entertaining frequency rising; child off to college"
+  primary_block: "money — assumes $50K out of pocket"
+  decision_lag: "8.3 months planning + 4.5 months construction"
+
+beats:
+  - id: 1
+    name: hook-payoff-first
+    duration: 3
+    role: |
+      Lead with the after-shot. Stunning finished kitchen at golden hour,
+      camera glides through the space slowly. Caption frames the dream:
+      "Imagine your kitchen looking like this." This is the thumbnail-frame
+      and the first 3 seconds — both of which dictate watch-through.
+    prompt_template: |
+      {style_anchor}. Cinematic slow dolly-in through a finished modern kitchen
+      at golden hour. {kitchen_aesthetic_ref}. Polished quartz waterfall island,
+      brass pendants overhead, soft warm window light streaming across the
+      counter. Steam rising from a coffee cup. Hero framing. Photorealistic,
+      shallow depth of field, magazine-quality interior photography.
+    caption: "Imagine your kitchen looking like this."
+
+  - id: 2
+    name: dated-pull-back
+    duration: 4
+    role: |
+      Hard cut to the BEFORE — same kitchen, dated. Identical camera angle
+      (critical). The contrast is the entire point. Caption: "Here's where
+      it started." Match-cut technique forces the brain to compare the
+      two states.
+    prompt_template: |
+      {style_anchor}. Same camera angle as previous beat — but BEFORE state:
+      1980s kitchen with oak cabinets, fluorescent lighting, beige laminate
+      countertops, dated tile floor. Cluttered, dim, slightly unflattering
+      light. Static wide shot, no camera movement. Photorealistic.
+    caption: "Here's where it started."
+
+  - id: 3
+    name: process-montage
+    duration: 6
+    role: |
+      Fast-cut process: demo → cabinets in → countertop install → hardware
+      finishing. Each sub-shot ~1.2s. Shows craft + speed simultaneously.
+      Hands-on labor visuals (per home-services research) outperform
+      glossy renders for trust.
+    prompt_template: |
+      {style_anchor}. Fast montage of kitchen renovation work: contractors
+      removing old cabinets in safety glasses (handheld), new white shaker
+      cabinet boxes lifted into place by craftsman gloves, quartz countertop
+      slab being lowered with suction handles, brass hardware being torqued
+      onto cabinet doors. Each shot ~1.2 seconds, time-lapse pacing,
+      construction-yellow safety vests visible, sawdust haze in shafts of
+      light. Photorealistic, documentary style.
+    caption: "8 weeks from demo to dinner."
+
+  - id: 4
+    name: reveal-walkthrough
+    duration: 4
+    role: |
+      Slow walkthrough of the FINISHED kitchen — different angles than
+      beat 1. Family interaction beat: someone pouring wine, kids at the
+      island. Sells the lifestyle, not just the product. Pull-up zoom on
+      a detail (faucet handle, cabinet pull) to anchor the craft.
+    prompt_template: |
+      {style_anchor}. Slow steadicam walkthrough of finished kitchen at
+      golden hour. {kitchen_aesthetic_ref}. Family in soft focus background:
+      adult pouring wine at the island, child reading at counter. Camera
+      drifts past the pendant lights, slow pan across quartz waterfall,
+      ends on tight macro of brass cabinet pull catching light.
+      Photorealistic, anamorphic warm tones, lived-in feel.
+    caption: "This is your kitchen now."
+
+  - id: 5
+    name: cta-3d-consult
+    duration: 3
+    role: |
+      Direct-response CTA. Free 3D design consultation removes the financial
+      commitment block (the #1 buyer objection). Beats "Call for a Quote"
+      every time — gives the homeowner something tangible to receive.
+    prompt_template: |
+      {style_anchor}. Tight overhead shot of a designer's hands rotating a
+      3D kitchen rendering on a tablet — from sketch to photorealistic
+      render in real-time. Soft warm overhead light, pencil on paper next
+      to tablet. Hero shot of the rendering filling the screen.
+      Photorealistic, clean studio aesthetic.
+    caption: "Free 3D design consultation. Link in bio."
+
+audio:
+  mode: voiceover_plus_music
+  music_vibe: "warm cinematic — piano + soft strings, building emotional, minimal percussion"
+  music_file: music/cinematic-warm-build.mp3
+  voiceover_required: false  # Captions carry the message; VO optional for ad variants
+  caption_style:
+    font: "Inter Bold"
+    size: 78
+    color: "white"
+    stroke_color: "black"
+    stroke_width: 6
+    position: "center-bottom"
+    margin_bottom: 260
+  sfx_cues:
+    - beat: 2
+      cue: "soft camera-shutter snap on the cut into BEFORE"
+    - beat: 3
+      cue: "tool clicks + drill whirs synced to montage cuts"
+    - beat: 4
+      cue: "wine pour + glass clink subtle in mix"
+
+post_production:
+  apply_polish: true
+  polish_layers:
+    - L1   # Trim any beat-boundary lag
+    - L2   # Whoosh between beats 1↔2 (BEFORE/AFTER reveal punch) and 3↔4
+    - L3   # -14 LUFS for TikTok feed
+    - L4   # Motion-bridge on beat 1↔2 (push-in 1.0→1.10 over 0.5s, settle)
+
+compliance:
+  before_after_disclosure: required          # "Project completed [Month YYYY]" overlay on beats 4+5
+  contractor_license_overlay: required       # bottom-right small text, license # of installer
+  homeowner_release_on_file: required        # use real homes; signed release
+  aigc_disclosure_applied: required          # lab/disclose.py before upload
+  financing_apr_disclaimer: not_applicable   # no financing claim in this framework
+
+distribution:
+  primary_platforms: ["tiktok", "instagram_reels", "facebook_feed"]
+  hook_variants_required: 5                  # Hook variance is 300%+ on kitchen creative
+  cpl_target_meta_form: "$45-75"
+  cpl_target_meta_landing: "$120-180"
+  cpl_target_tiktok: "$30-50"
+
+style_anchors:
+  default_kitchen_aesthetic_ref: "modern transitional kitchen, white shaker cabinets, brass hardware, quartz waterfall island, brass pendants, oak floors"
+  alternate_aesthetics:
+    - "modern farmhouse — black hardware, butcher block accents, shiplap"
+    - "contemporary luxury — slab cabinets, full-height marble backsplash, integrated appliances"
+    - "classic traditional — raised-panel cabinets, granite, warm wood tones"
+
+# Recommended A/B test queue (use lab/compare.py)
+ab_queue:
+  - hook: "Imagine your kitchen looking like this."
+    model: veo3_1
+    duration: 6
+    notes: "control hook"
+  - hook: "We took a 1980s kitchen and made it 2026."
+    model: kling3_0
+    duration: 6
+    notes: "specific year-comparison; tests if specificity beats imagination"
+  - hook: "8 weeks from demo to dinner. Here's how."
+    model: veo3_1
+    duration: 6
+    notes: "timeline-led hook for the 'how long does this take' buyer"

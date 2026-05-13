@@ -1,0 +1,15 @@
+{
+  "scored_id": "story-001-cabinet-transformation-scored",
+  "source_target_id": "story-001-cabinet-transformation",
+  "source_video": "/Users/sezars/projects/agency-ai-system/projects/viral-video-creation/gallery/2026-05-09/story-001-cabinet-transformation.mp4",
+  "music": "/Users/sezars/projects/agency-ai-system/projects/viral-video-creation/music/placeholder-warm-pad.mp3",
+  "voice": null,
+  "voice_synthesized": false,
+  "music_volume": 0.6,
+  "voice_volume": null,
+  "duck_threshold": null,
+  "duck_ratio": null,
+  "loudness_target_i": -14.0,
+  "loudness_target_tp": -1.0,
+  "timestamp": "2026-05-09T18:43:22.489538+00:00"
+}

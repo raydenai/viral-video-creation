@@ -1,0 +1,60 @@
+framework: transformation
+description: Before → catalyst → struggle → breakthrough → after. 5-beat structure. 30s total.
+default_aspect: "9:16"
+default_model: veo3_1
+default_duration: 6
+default_quality: basic
+
+beats:
+  - id: 1
+    name: before
+    duration: 6
+    role: "Establish the old life — what they were doing before. Visual: tired, grayscale-feel, corporate or stuck."
+    prompt_template: |
+      {style_anchor}. {character_ref} sits at a sterile office desk under fluorescent light, exhausted, staring at a glowing screen. Muted color palette, dead-eyed expression, cold blue-gray light. Slow zoom in on tired face.
+    caption: "I was making $200K..."
+
+  - id: 2
+    name: catalyst
+    duration: 6
+    role: "The moment of decision. Visual: a turning point — a phone call, a sign, a quiet realization."
+    prompt_template: |
+      {style_anchor}. {character_ref} stands at a window at golden hour, looking out at distant trees, holding a coffee mug. Reflective, contemplative expression. Warm amber light replacing the cold blue. Slow handheld push-in.
+    caption: "...but I was dying inside."
+
+  - id: 3
+    name: struggle
+    duration: 6
+    role: "The hard middle. Visual: hands working, mistakes, sweat, persistence."
+    prompt_template: |
+      {style_anchor}. {character_ref}'s rough hands, covered in sawdust and oil, working a piece of oak with hand tools. Tight macro shot, warm workshop light, particles drifting. Determined, focused energy.
+    caption: "Year one was brutal."
+
+  - id: 4
+    name: breakthrough
+    duration: 6
+    role: "The shift. Visual: confidence, mastery, the first 'this works' moment."
+    prompt_template: |
+      {style_anchor}. {character_ref} runs hands along a finished oak cabinet door, satisfied, in a clean, beautiful workshop. Soft natural window light, deep wood tones, refined craftsman energy. Steady wide shot, slow pan.
+    caption: "Then everything changed."
+
+  - id: 5
+    name: after
+    duration: 6
+    role: "The new life. Visual: arrival, calm confidence, the payoff. CTA frame."
+    prompt_template: |
+      {style_anchor}. {character_ref} stands in front of a finished custom kitchen, arms crossed, calm smile, dressed in clean work clothes. Cinematic golden hour through tall windows behind. Hero framing, confident posture.
+    caption: "Now I run a 7-figure shop. DM me 'CABINETS' to learn how."
+
+audio:
+  mode: subtitles_plus_music
+  music_vibe: "warm acoustic guitar, building emotional, cinematic — no lyrics"
+  music_file: music/transformation-warm-acoustic.mp3
+  caption_style:
+    font: "Helvetica Bold"
+    size: 72
+    color: "white"
+    stroke_color: "black"
+    stroke_width: 6
+    position: "center-bottom"
+    margin_bottom: 240

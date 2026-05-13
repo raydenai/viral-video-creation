@@ -1,0 +1,175 @@
+framework: kitchen-mistake-reveal
+description: |
+  Top-of-funnel save-bait / lead-magnet ad. 5 beats, 20s. NOT a renovation
+  ad — a content ad that earns saves (high algo weight 2026), builds the
+  remarketing pool, and converts to "comment GUIDE" lead magnet. Cheap to
+  produce, high in saves. Per Wave 2 research, this format consistently
+  outperforms direct-response for top-funnel acquisition. Hooks the entire
+  DIY-curious audience even if they're 6+ months from buying.
+
+vertical: kitchen-remodeling
+sub_niche: cross-vertical
+ticket_tier: any
+buyer_journey_phase: dreaming
+default_aspect: "9:16"
+default_model: veo3_1_lite                  # Lower-cost model intentional — high volume
+default_duration: 5
+default_quality: basic                       # Basic quality fine for educational format
+
+target_persona:
+  primary:
+    age_range: "30-65"
+    description: "Homeowner researching a remodel, may DIY parts of it, definitely Googling kitchen mistakes"
+    trigger: "got a quote that felt too high; suspects contractor is upselling; wants to feel informed"
+    primary_block: "fear of being taken advantage of"
+
+beats:
+  - id: 1
+    name: hook-list-promise
+    duration: 2
+    role: |
+      Pattern interrupt. NUMBER + STAKES. Bold typography fills the
+      frame. "5 mistakes that kill kitchen remodels." Then immediately
+      to mistake #1 — no buildup, no intro.
+    prompt_template: |
+      {style_anchor}. Bold typographic motion graphic on dark background.
+      Big white text "5 mistakes that kill kitchen remodels" animating
+      in punch-y per word. Brand color accent on the number. Quick
+      flash. Minimalist motion design.
+    caption: "5 mistakes that kill kitchen remodels."
+
+  - id: 2
+    name: mistake-1-countertop-order
+    duration: 5
+    role: |
+      Mistake #1 — visual demonstration. "Picking countertops before
+      cabinets." Show a homeowner with marble samples laid out on the
+      table BEFORE any cabinet doors are picked. Voice-over caption
+      explains the mistake.
+    prompt_template: |
+      {style_anchor}. Overhead shot of a kitchen design table covered
+      in marble and granite samples laid out, but no cabinet door
+      samples visible. Hand reaches in to slide a marble sample. Pull
+      back to reveal the table — empty of cabinet samples. Top text
+      overlay "MISTAKE #1". Photorealistic, design-studio aesthetic.
+    caption: "1. Picking countertops before cabinets."
+
+  - id: 3
+    name: mistake-2-lighting-plan
+    duration: 5
+    role: |
+      Mistake #2 — "Trusting your contractor's lighting plan." Visual:
+      a finished kitchen with shadows on the counters because pendants
+      are wrong. Then transition to a kitchen with EVEN light. Quick
+      diagrammatic overlay shows correct pendant spacing.
+    prompt_template: |
+      {style_anchor}. Split-frame: left side shows a kitchen at evening
+      with HARSH shadows on the counter from poorly-placed pendant
+      lights (hot spots and dark zones). Right side shows the same
+      kitchen with even, beautiful task lighting. Diagrammatic overlay
+      with arrows showing correct pendant spacing. Top text overlay
+      "MISTAKE #2". Photorealistic + clean motion graphic.
+    caption: "2. Trusting your contractor's lighting plan."
+
+  - id: 4
+    name: mistake-3-pendant-height
+    duration: 5
+    role: |
+      Mistake #3 — "Pendant height — most installs are wrong." Diagram
+      showing common WRONG height (too high, too low) vs correct height
+      (30-36" above counter). Real-world photo example follows. Quick.
+    prompt_template: |
+      {style_anchor}. Side-elevation diagrammatic motion graphic of a
+      kitchen island with pendants. Three pendant heights animate in
+      sequence: too high (red X), too low (red X), correct 32-inch
+      height (green check). Then dissolves to a real kitchen photo of
+      the correct height. Top text overlay "MISTAKE #3". Clean line-
+      drawing motion design + photoreal.
+    caption: "3. Pendant height. Most installs are wrong."
+
+  - id: 5
+    name: hook-the-rest
+    duration: 3
+    role: |
+      Withhold mistakes 4 and 5 — drive to the lead magnet. "Comment
+      GUIDE for mistakes 4 and 5 in our free kitchen-remodel handbook."
+      This is the conversion mechanism for save-bait ads.
+    prompt_template: |
+      {style_anchor}. Bold typographic display: "Mistakes 4 and 5 → Free
+      Guide" centered on dark background with brand color. Animated
+      arrow pointing to the comment bubble icon. Brand-colored CTA
+      bar at bottom: "Comment GUIDE". Minimalist motion graphic.
+    caption: "Mistakes 4 & 5 in our free guide. Comment GUIDE."
+
+audio:
+  mode: voiceover_required
+  voiceover_required: true
+  voiceover_script: |
+    Beat 1: "5 mistakes that kill kitchen remodels."
+    Beat 2: "Number one — picking countertops before cabinets. Color clashes start here."
+    Beat 3: "Number two — trusting your contractor's lighting plan. Most are afterthoughts."
+    Beat 4: "Number three — pendant height. They should sit 30 to 36 inches above the counter. Most installs are wrong."
+    Beat 5: "Mistakes four and five are in our free guide. Comment GUIDE to get it."
+  music_vibe: "energetic instrumental — light percussion + bass groove, educational-podcast feel"
+  music_file: music/educational-energetic-light.mp3
+  caption_style:
+    font: "Inter Bold"
+    size: 80                                  # Larger — readability is mission-critical for save-bait
+    color: "white"
+    stroke_color: "black"
+    stroke_width: 7
+    position: "center-bottom"
+    margin_bottom: 240
+  sfx_cues:
+    - beat: 1
+      cue: "punch-y digital impact on each word reveal"
+    - beat: 2
+      cue: "soft mistake-buzzer with quick recovery"
+    - beat: 3
+      cue: "lighting click + shadow swoosh"
+    - beat: 4
+      cue: "pencil tick on diagram"
+
+post_production:
+  apply_polish: true
+  polish_layers:
+    - L1
+    - L2   # Whoosh on every cut — keeps the educational pace tight
+    - L3   # -14 LUFS
+
+compliance:
+  before_after_disclosure: not_applicable
+  contractor_license_overlay: optional        # not making service claim
+  homeowner_release_on_file: not_applicable   # using stock or rendered visuals
+  educational_content_safe_harbor: applies    # genuine educational content lower regulatory risk
+  aigc_disclosure_applied: required
+  comment_keyword_handler_required: true      # "Comment GUIDE" requires automated DM responder set up
+
+distribution:
+  primary_platforms: ["instagram_reels", "tiktok", "facebook_feed", "youtube_shorts"]
+  hook_variants_required: 6                   # High variance — test "5 mistakes" vs "3 mistakes" vs "common mistakes"
+  optimization_target: "saves + comments (lead-magnet conversion)"
+  cpl_target_meta_form: "$15-30"             # Top-funnel CPL much lower because it's a list-grow campaign
+  cpl_target_tiktok: "$10-25"
+  follow_on_required: "DM responder + email sequence — without these, this ad is a leaky bucket"
+
+style_anchors:
+  default_aesthetic_ref: "minimalist motion graphic + photoreal kitchen visuals — clean, educational, NOT corporate"
+
+ab_queue:
+  - hook: "5 mistakes that kill kitchen remodels."
+    model: veo3_1_lite
+    duration: 8
+    notes: "control — number + stakes hook"
+  - hook: "3 things every contractor gets wrong."
+    model: veo3_1_lite
+    duration: 6
+    notes: "stakes-led shorter variant"
+  - hook: "Pendant height — most installs are wrong."
+    model: seedance1_5
+    duration: 6
+    notes: "ONE specific mistake as hook (drives curiosity faster)"
+  - hook: "Don't sign your kitchen contract until you read this."
+    model: veo3_1_lite
+    duration: 6
+    notes: "warning-led hook"

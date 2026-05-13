@@ -1,0 +1,226 @@
+framework: plumbing-never-flush-listicle
+version: 0.1
+description: |
+  Top-of-funnel save-bait / lead-magnet ad. Port of listicle-shock-reveal
+  for plumbing. "4 things you should NEVER flush — number 3 destroys your
+  septic system." Targets DIY-curious homeowners and parents. Earns saves
+  (high algo weight 2026), builds remarketing pool, converts to "comment
+  FLUSH" lead magnet. 5 beats, 20s.
+
+  Cheap to produce, high in saves. Validated by DreamHomeRenosYYC case
+  study: listicle-shock-reveal format consistently outperforms direct-
+  response for top-funnel acquisition. Hooks the "I thought flushable wipes
+  were safe" audience even if they're 6+ months from hiring a plumber.
+
+  Do NOT use for bottom-funnel direct-response — use plumbing-emergency-clog
+  or plumbing-sewer-line-cost instead.
+
+vertical: plumbing
+sub_niche: drain-health
+ticket_tier: any
+buyer_journey_phase: dreaming
+default_aspect: "9:16"
+default_model: veo3_1_lite              # Lower-cost model intentional — high volume top-funnel
+default_duration: 5
+default_quality: basic
+
+# Variables to swap per render:
+#   {n}              — list count (3, 4, or 5 — never 6+)
+#   {shocker_index}  — which item is the shocker (usually 3 or 4)
+#   {shocker_item}   — the shocking flush item (e.g. "prescription meds", "cat litter")
+#   {cta_question}   — engagement-driving comment question
+#   {lead_keyword}   — keyword for DM auto-responder (e.g. "FLUSH")
+
+default_style_anchor: |
+  Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal
+  documentary feel. Vertical 9:16 framing. Warm natural light during day,
+  tungsten work-light for interior B-roll. Conversational, no "Hey guys" openers.
+
+target_persona:
+  primary:
+    age_range: "25-55"
+    description: "Homeowner, parent, or renter who flushes things they shouldn't"
+    trigger: "saw a TikTok about flushable wipes being a lie, had a clog recently, parental concern"
+    primary_block: "convenience habit — 'I've always done this'"
+    decision_speed: "n/a — top-of-funnel awareness"
+
+beats:
+  - id: 1
+    name: hook-list-promise
+    duration: 2
+    role: |
+      Pattern interrupt. NUMBER + STAKES. Bold typography.
+      "5 things ruining your pipes that you flush every day."
+    prompt_template: |
+      {style_anchor}. Bold typographic motion graphic on dark
+      background. Big white text "5 things ruining your pipes"
+      animating in punch-y per word. Brand color accent on the
+      number. Quick flash. Minimalist motion design.
+    caption: "5 things ruining your pipes that you flush every day."
+
+  - id: 2
+    name: item-1-wipes
+    duration: 5
+    role: |
+      Item 1: Flushable wipes. Show the wipe not breaking down
+      in water. Visual proof that "flushable" is a lie.
+    prompt_template: |
+      {style_anchor}. Overhead shot of a clear glass bowl of water.
+      Hand drops a "flushable" wipe in — it sits intact. Cut to
+      toilet paper in another bowl — it dissolves immediately.
+      Side-by-side comparison. Top text "#1: FLUSHABLE WIPES".
+      Photorealistic, bright bathroom light, macro lens.
+    caption: "1. Flushable wipes. They don't break down."
+
+  - id: 3
+    name: item-2-grease
+    duration: 5
+    role: |
+      Item 2: Cooking grease. Show grease solidifying in a pipe.
+      The classic plumber's horror story.
+    prompt_template: |
+      {style_anchor}. Cutaway diagram of a pipe cross-section
+      showing grease coating the walls, narrowing the opening.
+      Then cut to real photo of a grease-clogged pipe opened
+      by a plumber (thick yellow-white buildup). Top text
+      "#2: COOKING GREASE". Photorealistic + clean diagrammatic
+      overlay.
+    caption: "2. Cooking grease. It hardens into pipe cement."
+
+  - id: 4
+    name: item-3-coffee
+    duration: 5
+    role: |
+      Item 3: Coffee grounds. The shocker item for many.
+      Show grounds accumulating in a drain trap.
+    prompt_template: |
+      {style_anchor}. Close-up of a sink drain trap being unscrewed
+      by a plumber — it's packed with wet coffee grounds forming
+      a dense black mass. Water barely trickles through. Homeowner
+      in background looks horrified. Top text "#3: COFFEE GROUNDS".
+      Photorealistic, work-light, macro.
+    caption: "3. Coffee grounds. They clump into concrete."
+
+  - id: 5
+    name: cta-engagement
+    duration: 3
+    role: |
+      Withhold items 4 and 5. Drive to lead magnet or comment
+      engagement. "Save this, share with parents."
+    prompt_template: |
+      {style_anchor}. Bold typographic display: "Items 4 and 5 →
+      Free Guide" centered on dark background with brand color.
+      Animated arrow pointing to comment bubble. Brand-colored
+      CTA bar at bottom: "Comment 'FLUSH'". Minimalist motion
+      graphic.
+    caption: "Items 4 & 5 in our free guide. Comment 'FLUSH'. Save this for your kids."
+
+audio:
+  mode: voiceover_required
+  voiceover_required: true
+  voiceover_script: |
+    Beat 1: "Five things ruining your pipes that you flush every day."
+    Beat 2: "Number one — flushable wipes. They don't break down. Here's the proof."
+    Beat 3: "Number two — cooking grease. It hardens into pipe cement."
+    Beat 4: "Number three — coffee grounds. They clump into concrete in your trap."
+    Beat 5: "Items four and five are in our free guide. Comment FLUSH to get it. Save this for your kids."
+  music_vibe: "energetic instrumental — light percussion + bass groove, educational-podcast feel"
+  music_file: music/educational-energetic-light.mp3
+  caption_style:
+    font: "Inter Bold"
+    size: 80
+    color: "white"
+    stroke_color: "black"
+    stroke_width: 7
+    position: "center-bottom"
+    margin_bottom: 240
+  sfx_cues:
+    - beat: 1
+      cue: "punch-y digital impact on each word reveal"
+    - beat: 2
+      cue: "water splash + wipe crinkle"
+    - beat: 3
+      cue: "grease sizzle + solidify crackle"
+    - beat: 4
+      cue: "wet clump squish + drain gurgle"
+
+post_production:
+  apply_polish: true
+  polish_layers:
+    - L1
+    - L2   # Whoosh on every cut
+    - L3   # -14 LUFS
+
+compliance:
+  ai_disclosure_required: true          # AIGC label required at upload
+  fact_check_required: true             # flush-harm claims must be factually supportable
+  state_license_overlay: false          # not required — no licensed-service claim made
+  aigc_disclosure_applied: required
+  homeowner_release_on_file: not_applicable   # using stock or rendered visuals
+  educational_content_safe_harbor: applies    # genuine educational content, lower regulatory risk
+  comment_keyword_handler_required: true      # "Comment FLUSH" requires automated DM responder set up
+
+distribution:
+  primary_platforms: ["instagram_reels", "tiktok", "facebook_feed", "youtube_shorts"]
+  hook_variants_required: 6
+  optimization_target: "saves + comments (lead-magnet conversion)"
+  cpl_target_meta_form: "$15-30"
+  cpl_target_tiktok: "$10-25"
+  follow_on_required: "DM responder + email sequence — without these, this ad is a leaky bucket"
+
+style_anchors:
+  default_aesthetic_ref: "minimalist motion graphic + photoreal plumbing visuals — clean, educational, NOT gross for grossness sake"
+
+example_instantiations:
+  septic_shock_cat_litter:
+    n: 4
+    shocker_index: 3
+    shocker_item: "cat litter — clumping or not, it sets like concrete in your septic tank"
+    shocker_consequence: "destroys your septic system — $5,000-15,000 to replace"
+    cta_question: "Which one are you guilty of"
+    lead_keyword: "FLUSH"
+    items: ["flushable wipes", "cooking grease", "cat litter", "coffee grounds"]
+  dental_floss_reveal:
+    n: 4
+    shocker_index: 3
+    shocker_item: "dental floss — it wraps around everything in the sewer system and doesn't degrade"
+    shocker_consequence: "creates a net that catches everything else — the #1 cause of tree-root infiltration acceleration"
+    cta_question: "How many of these are in your house right now"
+    lead_keyword: "FLUSH"
+    items: ["flushable wipes", "cooking grease", "dental floss", "prescription meds"]
+  prescription_meds_shocker:
+    n: 4
+    shocker_index: 3
+    shocker_item: "prescription medications — they contaminate groundwater and can't be filtered out"
+    shocker_consequence: "ends up back in your drinking water — municipal filtration doesn't remove pharmaceuticals"
+    cta_question: "Which one surprised you most"
+    lead_keyword: "FLUSH"
+    items: ["wet wipes", "cooking grease", "prescription meds", "paper towels"]
+
+ab_queue:
+  - hook: "5 things ruining your pipes that you flush every day."
+    model: veo3_1_lite
+    duration: 6
+    notes: "control — number + stakes"
+  - hook: "Flushable wipes are a lie. Here's proof."
+    model: seedance1_5
+    duration: 6
+    notes: "ONE specific item as hook"
+  - hook: "Your plumber is begging you to stop flushing #3."
+    model: veo3_1_lite
+    duration: 6
+    notes: "authority + curiosity hook"
+  - hook: "Save this. Share it with your parents. Your pipes will thank you."
+    model: veo3_1_lite
+    duration: 5
+    notes: "save-forward hook — high algo signal"
+
+required_inputs:
+  - cta_question: "engagement-driving question for final beat"
+  - shocker_item: "specific withheld item for DM funnel"
+
+notes_for_render:
+  - "Test 3 hook variations per render."
+  - "The wipe-in-water comparison is the strongest visual — lead with it in hook variants."
+  - "Cap total runtime at 30s."
+  - "ALWAYS include engagement-loop CTA — DreamHomeReno data shows it's the primary comment driver."

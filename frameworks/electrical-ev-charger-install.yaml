@@ -1,0 +1,253 @@
+framework: electrical-ev-charger-install
+version: 0.1
+description: |
+  TIME-BOXED direct-response ad — the federal 30C credit ($1,000/port) expires
+  June 30, 2026. After that date this framework's hook becomes false advertising
+  and must be sunsetted (see `notes/legal/30c-tax-credit-disclaimer-template.md`
+  §8). 5 beats, 21s. CRITICAL: every claim must pass 30C disclaimer template
+  before upload — `lab/disclose.py` will hard-gate.
+
+  This is the highest-urgency creative window of 2026 across all home-services
+  verticals. Front-load inventory in Q1-Q2 2026; pivot to "ready for your next
+  EV" / panel-upgrade angle after June 30.
+
+  Use when: client is licensed electrical contractor with capacity to take Level
+  2 EV charger installs in qualifying census tracts. Eligibility = low-income
+  community OR non-urban tract per IRC §45D(e) + IRS Notice 2024-64 (covers
+  ~2/3 of US). Most large-metro urban tracts EXCLUDED.
+
+  Don't use for: panel-upgrade-only campaigns (use `electrical-panel-upgrade`),
+  service-call lead-gen (concede to LSA), generator installs (use
+  `electrical-generator-install`), non-qualifying urban contractors.
+
+source: notes/research-electrical-2026.md (NECA, IRS Notice 2024-64, OBBBA Section 70xxx)
+vertical: electrical
+sub_niche: ev-charger-install
+ticket_tier: mid
+buyer_journey_phase: converting
+default_aspect: "9:16"
+default_model: veo3_1
+default_duration: 6
+default_quality: basic
+
+# Variables to swap per render:
+#   {state_abbr}            — for "Texas drivers" etc. localization
+#   {days_remaining}        — calculated from render date to 2026-06-30
+#   {client_business_name}  — contractor on the ad
+#   {client_license_num}    — required overlay per `electrical-license-overlay-checklist.md`
+#   {eligibility_url}       — link to the contractor's 30C census-tract checker
+#   {persona_vehicle}       — "Tesla Model Y" / "Ford F-150 Lightning" / "Rivian" (verify trademark before use)
+
+# Persona — 2026 EV buyer with home-charging plans
+target_persona:
+  primary:
+    age_range: "35-55"
+    income: "$110K+ HHI"
+    home_value: "$450K+"
+    trigger: "took delivery of EV in last 90 days OR has EV on order; charging at public stations is friction"
+    primary_block: "doesn't know home install costs / doesn't know about 30C / fear of complex permitting"
+    decision_lag: "2-6 weeks once they decide to install"
+  secondary:
+    age_range: "45-65"
+    description: "Pre-EV buyer doing 'home readiness' diligence — wants to install BEFORE they buy the car"
+    trigger: "researching EVs, found out about home charger requirement"
+
+beats:
+  - id: 1
+    name: hook-deadline-claim
+    duration: 3
+    role: |
+      Pattern interrupt. Hard date + dollar amount in the first 2 seconds.
+      DO NOT lead with "Hey homeowners" — start mid-thought. Caption must
+      include the cliff date as a static overlay. The 30C disclaimer is
+      teased ("if your address qualifies") to avoid MARS flag.
+    prompt_template: |
+      {style_anchor}. Direct-to-camera mid-shot of a friendly mid-30s licensed
+      electrician in branded shirt, standing next to a wall-mounted Level 2
+      EV charger in a clean garage. Soft natural light from the open garage
+      door. Voiceover, conversational, slightly urgent: "If your address
+      qualifies, you can get up to $1,000 back on EV charger installation —
+      but the federal credit expires June 30, 2026." Subtle countdown overlay
+      in the corner: "{days_remaining} DAYS LEFT". Photorealistic, documentary
+      portrait style.
+    caption: "$1,000 EV charger credit · ends June 30, 2026"
+    onscreen_text: "$1,000 · {days_remaining} days left"
+
+  - id: 2
+    name: eligibility-quick-check
+    duration: 5
+    role: |
+      Disarm the "is this for me?" question. Show the IRS census-tract
+      eligibility map for a beat — covers ~2/3 of US but excludes most
+      large-metro urban tracts. Caveat the eligibility upfront so the rest
+      of the ad doesn't overstate. THIS BEAT IS COMPLIANCE-CRITICAL.
+    prompt_template: |
+      {style_anchor}. Cut to a tablet on a workbench showing a stylized
+      US map with color-coded census tracts — green for "eligible",
+      gray for "excluded". Camera slow push-in on the map. Hand enters
+      frame and pinches to zoom on the local area. Voiceover: "Eligibility
+      depends on whether your address is in a qualifying census tract.
+      Most non-urban and low-income tracts qualify — most large-city
+      urban tracts don't. Takes thirty seconds to check." Photorealistic
+      product/tech B-roll, soft workshop light.
+    caption: "Eligible: qualifying census tracts only"
+    onscreen_text: "≈ 2/3 of US tracts qualify · check yours"
+
+  - id: 3
+    name: demo-the-math
+    duration: 5
+    role: |
+      Show the credit math on a clean overlay — 30% of cost, capped at
+      $1,000 per port. Use a real-feel installation cost ($2,800
+      example), show 30% = $840, cap doesn't apply. Then a second
+      example with $4,000 install → 30% = $1,200 → CAPPED at $1,000.
+      Two examples demonstrates the cap mechanic without overpromising.
+    prompt_template: |
+      {style_anchor}. Clean overhead shot of a clipboard on a quartz
+      countertop showing an itemized EV charger install quote — line
+      items visible: "Level 2 charger", "panel breaker upgrade",
+      "conduit run", "labor", "permit", "TOTAL $2,800". Hand enters
+      and writes "30% = $840 back" in green pen beneath. Hard cut to
+      a second clipboard: "TOTAL $4,000 → 30% = $1,200 → capped at
+      $1,000". Voiceover: "Thirty percent of installation cost, capped
+      at one thousand dollars per port." Photorealistic, magazine-style
+      product photography.
+    caption: "30% of cost · capped at $1,000 per port"
+    onscreen_text: "Example: $2,800 install → $840 back"
+
+  - id: 4
+    name: urgency-countdown-and-lead-time
+    duration: 5
+    role: |
+      Compress the timeline. Two-clock visual: countdown to June 30,
+      PLUS typical lead-time ("4-6 weeks from booking to install").
+      Math is the message: if you wait past April 2026, you may miss
+      the deadline due to installation lead-time alone, not just
+      eligibility. This beat converts intent into urgency.
+    prompt_template: |
+      {style_anchor}. Two clean overlays animating in side-by-side on a
+      neutral background: LEFT shows a calendar with June 30 circled in
+      red, "DEADLINE" label. RIGHT shows an electrician's calendar with
+      4-6 weeks of booked install slots, "LEAD TIME" label. Hard cut
+      to the electrician from beat 1, leaning against the truck door,
+      direct gaze. Voiceover: "Lead time on these installs runs four
+      to six weeks. If you wait past April, you might miss the deadline
+      even if you qualify." Photorealistic, slight urgency in pacing.
+    caption: "Lead time: 4-6 weeks · Cliff: June 30, 2026"
+    onscreen_text: "Book by April 30 to be safe"
+
+  - id: 5
+    name: cta-eligibility-check
+    duration: 3
+    role: |
+      The lead-magnet CTA. Don't ask for a sale — ask for an
+      eligibility check. Low-friction conversion event. Free quote
+      attached. The eligibility-check page is the asset that builds
+      the remarketing pool. Sunset note: this CTA expires June 30, 2026
+      and must be pivoted to "ready for your next EV" angle.
+    prompt_template: |
+      {style_anchor}. Tight close-up of the electrician from beat 1,
+      slight smile, direct gaze, hand gesture toward camera. Voiceover:
+      "Click below for a free thirty-second 30C eligibility check and
+      install quote — no obligation. {client_business_name}." Logo
+      bug appears bottom-right. State license # overlay in small text
+      bottom-left: "{state_abbr} License #{client_license_num}".
+    caption: "Free 30C eligibility check + install quote ↓"
+    onscreen_text: "{eligibility_url}"
+
+# Style anchor — locked to match other electrical frameworks
+default_style_anchor: |
+  Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal
+  documentary feel. Vertical 9:16 framing. Warm natural light during day,
+  tungsten work-light for interior B-roll. Conversational, no "Hey guys".
+
+audio:
+  mode: voiceover_plus_subtle_music
+  music_vibe: "low-energy instrumental with slight urgency build — voiceover dominates, dates and dollar amounts must be crystal clear"
+  caption_style:
+    font: "Helvetica Bold"
+    size: 72
+    color: "white"
+    stroke_color: "black"
+    stroke_width: 6
+    position: "center-bottom"
+    margin_bottom: 240
+    number_emphasis: true   # bold + green on dollar amounts, red on deadline date
+  number_callout_style:
+    dollar_color: "#39FF14"   # money green for $1,000
+    deadline_color: "#FF3B30"  # red for June 30, 2026
+  pop_on_word: true          # word-by-word karaoke for 2026 algo signal
+
+compliance:
+  ai_disclosure_required: true
+  fact_check_required: true
+  # 30C-specific compliance overlays — see notes/legal/30c-tax-credit-disclaimer-template.md
+  thirtyc_disclaimer_overlay: required
+  census_tract_eligibility_caveat: required_within_first_4s
+  cliff_date_overlay: required_last_2s
+  state_license_overlay: required
+  generac_trademark_block: enforced
+  tax_professional_disclaimer_footer: required_on_landing_page
+  # Hard blockers
+  not_tax_advice_caption: required
+  no_universal_eligibility_claim: enforced
+  no_credit_30d_30c_conflation: enforced
+  meta_mars_review_before_paid: required
+
+  sunset_plan:
+    cliff_date: "2026-06-30"
+    sunset_action_date: "2026-06-23"
+    sunset_action: "Pause all 30C ad creative, swap to panel-upgrade-as-EV-prep angle, update electrical-persona-bank.md"
+
+example_instantiations:
+  texas_suburban_contractor:
+    state_abbr: "TX"
+    client_business_name: "Lone Star Electric Co"
+    client_license_num: "TDLR ME-12345"
+    eligibility_url: "lonestarelec.com/30c-check"
+    persona_vehicle: "Ford F-150 Lightning"
+    days_remaining: 51   # at render date 2026-05-10
+    sample_install_cost: "$2,800"
+    cap_example_install_cost: "$4,000"
+    target_personas:
+      - "Just took delivery of a Lightning, parking in driveway, no L2 yet"
+      - "Tesla Model Y order placed, install before delivery"
+
+  florida_suburban_contractor:
+    state_abbr: "FL"
+    client_business_name: "Sunshine Electrical Services"
+    client_license_num: "FL EC-13007890"
+    eligibility_url: "sunshineelec.fl/30c-check"
+    persona_vehicle: "Tesla Model 3"
+    days_remaining: 51
+    sample_install_cost: "$2,400"
+    cap_example_install_cost: "$3,600"
+    target_personas:
+      - "Tesla owner in suburban Tampa, frustrated with Supercharger waits"
+      - "Pre-EV buyer doing home readiness"
+
+  california_rural_contractor:
+    state_abbr: "CA"
+    client_business_name: "Foothill Electric"
+    client_license_num: "CA C-10 #987654"
+    eligibility_url: "foothillec.ca/30c-check"
+    persona_vehicle: "Rivian R1S"
+    days_remaining: 51
+    sample_install_cost: "$3,200"  # CA labor premium + Title 24 compliance
+    cap_example_install_cost: "$4,500"
+    target_personas:
+      - "Rivian owner in foothills (rural tract = likely eligible)"
+      - "Tesla owner in unincorporated county area"
+    # CA-specific note: Title 24 panel-load calculation mandatory; reference in CTA
+
+notes_for_render:
+  - "ALL renders MUST pass `lab/disclose.py --intended-use ad` before upload"
+  - "The {days_remaining} variable must be recalculated for each render date — see lab/preflight.py"
+  - "Cliff date overlay must remain on-screen for the final 2 seconds minimum"
+  - "Census-tract eligibility caveat must appear within first 4 seconds"
+  - "Never speak the words 'rebate' or 'voucher' — this is a tax credit"
+  - "Never imply the credit covers panel upgrade — only the charger and associated property qualify"
+  - "Never combine with 30D (EV vehicle) credit language — different credit, different mechanics"
+  - "Run hook A/B via lab/batch.py with hooks-file = prompts/ad-hooks/electrical-30c-hooks.txt"
+  - "After June 23, 2026: pause all 30C creative and swap to panel-upgrade-as-EV-prep angle"
+  - "If rendering for a real client, get them to verify (a) their license #, (b) the {eligibility_url} works, (c) eligibility map is accurate before upload"

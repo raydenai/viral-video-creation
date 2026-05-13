@@ -1,0 +1,60 @@
+framework: hook-story
+description: Hook → setup → tension → turn → payoff. 5-beat. 30s. TikTok-native.
+default_aspect: "9:16"
+default_model: veo3_1
+default_duration: 6
+default_quality: basic
+
+beats:
+  - id: 1
+    name: hook
+    duration: 4
+    role: "Stop the scroll in 1.5s. Visual surprise + on-screen question. Mid-energy, intriguing image, NOT explanatory."
+    prompt_template: |
+      {style_anchor}. Visually arresting hero shot of {hook_subject}, dramatic lighting, single strong color accent against neutral background, immediate visual interest. Subject centered, slight low angle.
+    caption: "{hook_text}"
+
+  - id: 2
+    name: setup
+    duration: 6
+    role: "Establish who/where/what. Quick orientation shot."
+    prompt_template: |
+      {style_anchor}. Wide establishing shot of {setting}, natural light, lived-in detail. {character_ref} small in frame, going about their work.
+    caption: "{setup_text}"
+
+  - id: 3
+    name: tension
+    duration: 6
+    role: "The problem / friction / stakes."
+    prompt_template: |
+      {style_anchor}. Tight close-up of {tension_subject} — the problem made visual. Tense composition, lower-key lighting, slight unease.
+    caption: "{tension_text}"
+
+  - id: 4
+    name: turn
+    duration: 6
+    role: "The pivot — decision, realization, or reveal."
+    prompt_template: |
+      {style_anchor}. {character_ref} in a moment of clear decision — eye contact with camera or focused on subject. Light shifts warmer. Confident posture.
+    caption: "{turn_text}"
+
+  - id: 5
+    name: payoff
+    duration: 8
+    role: "Resolution + visual reward + CTA."
+    prompt_template: |
+      {style_anchor}. Hero shot of the payoff — finished result, satisfied subject, golden hour or clean studio light. Steady, confident framing. Room for caption overlay at bottom.
+    caption: "{payoff_text}"
+
+audio:
+  mode: subtitles_plus_music
+  music_vibe: "tension-resolve cinematic, drum-led build, payoff drop"
+  music_file: music/hook-cinematic-build.mp3
+  caption_style:
+    font: "Helvetica Bold"
+    size: 72
+    color: "white"
+    stroke_color: "black"
+    stroke_width: 6
+    position: "center-top"
+    margin_top: 200

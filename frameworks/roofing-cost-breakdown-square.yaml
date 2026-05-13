@@ -1,0 +1,303 @@
+framework: roofing-cost-breakdown-square
+version: 0.1
+description: |
+  Direct port of the cost-breakdown pattern validated by the DreamHomeRenosYYC case study
+  (1.3M-1.8M views; 1,074 comments on video 39) into roofing. Per-square pricing walkthrough
+  for an asphalt shingle roof. Locked "How much in your city?" CTA drives the engagement loop.
+
+  Why it works: Trust through specificity ($14,200 not "around $14K"). Education hook —
+  people are CURIOUS what a roof costs. The city-comparison CTA generates massive comment
+  volume by inviting self-reporting. Per DreamHomeReno data, the engagement loop from
+  city-CTA is responsible for outsized distribution across markets.
+
+  This is the S-tier transfer from the dreamhomerenosyyc dataset into roofing.
+  The voluntary-aging buyer (6-18 month deliberate research cycle) is the primary audience —
+  they are EXACTLY the person who watches full cost-breakdowns.
+
+  Anti-pattern blocked: hiding pricing. 2026 buyer research says transparency wins.
+  Cost-breakdown beats "we're competitive" every time.
+
+  Funnel: Voluntary aging (primary) + storm/insurance secondary (adjuster supplement frame).
+  Hook pattern: cost-transparency + engagement-loop CTA.
+
+  Source: notes/research-roofing-2026.md §7B, §11; case-study-dreamhomerenosyyc-2026.md;
+          notes/roofing-TAKEAWAYS.md
+
+vertical: roofing
+sub_niche: cost-transparency
+sub_funnel: voluntary-aging         # primary; also works for storm funnel (supplement check)
+buyer_journey_phase: research       # 6-18 months deliberate, comparing quotes
+ticket_tier: mid                    # $9-16K asphalt; $14-25K with premium options
+geographic_fit: all                 # city-CTA works everywhere; geo-vary examples
+default_aspect: "9:16"
+default_model: veo3_1
+default_duration: 6
+default_quality: basic
+
+# Variables to swap per render:
+#   {project_size}      — "30-square roof (3,000 sqft)", "24-square roof (2,400 sqft)"
+#   {city}              — for hook localization; optional
+#   {line_items}        — list of {label, amount} pairs (8-12 items)
+#   {total}             — sum — MUST equal the line items (viewers WILL add the math)
+#   {sqft_unit_cost}    — $/sqft
+#   {per_square_cost}   — $/roofing square (100 sqft) — the trade unit
+#   {floor_warning}     — "Anyone bidding under $X is cutting corners somewhere"
+#   {city_cta}          — "What does an asphalt roof go for in your city?"
+
+target_persona:
+  primary:
+    age_range: "35-65"
+    description: "Homeowner with a 15-25 year old roof actively collecting quotes. Has gotten 1-3 estimates and suspects at least one is low-balling."
+    trigger: "Got a quote that felt off; wants to understand the line-item math before signing"
+    primary_block: "Fear of overpaying OR signing with a corner-cutter who underbids"
+    search_intent: "'how much does a new roof cost' / 'roof replacement cost per square' / 'roofing quote breakdown'"
+  secondary:
+    age_range: "30-55"
+    description: "Homeowner post-storm trying to understand if the insurance payout covers fair market cost"
+    trigger: "Received an insurance estimate; wants to know if it's full value"
+
+beats:
+  - id: 1
+    name: hook-cost-question
+    duration: 4
+    role: |
+      Lead with the cost question. Curiosity hook — people watch cost-breakdowns because
+      they're curious. Must pose the question precisely + tease the specific total.
+      City localization in hook is optional — can be generic or geo-targeted.
+    prompt_template: |
+      {style_anchor}. Direct-to-camera medium close-up OR B-roll of a freshly installed
+      asphalt shingle roof (wide shot, clean lines, good light). Voiceover leads.
+      On-screen: big "TOTAL: {total}" animates in at the end of the beat.
+    caption: "How much does it cost to replace a {project_size} asphalt shingle roof? Let me break it down."
+    onscreen_text: "TOTAL: {total}"
+
+  - id: 2
+    name: line-items-materials
+    duration: 14
+    role: |
+      Rapid-fire walkthrough of material line items. Each gets 2-3 seconds.
+      B-roll of the actual material being installed or staged.
+      Voice format: "The {item} runs {amount}." Precise dollars, never round.
+      On-screen ledger builds line by line.
+    prompt_template: |
+      {style_anchor}. Sequence of close-up B-roll clips, ~2-3 seconds each.
+      Asphalt shingles on a pallet: "Shingles — {shingles_amount}."
+      Underlayment unrolling: "Underlayment + ice and water shield — {underlayment_amount}."
+      Drip edge being nailed: "Drip edge + flashing — {drip_edge_amount}."
+      Ridge vent caps: "Ridge vents — {ridge_vent_amount}."
+      Pipe boot being installed: "Pipe boots + penetration seals — {pipe_boot_amount}."
+      Each clip: clean on-screen label + dollar amount. Running ledger builds at right edge.
+    caption: "Materials: Shingles {shingles_amount} · Underlayment {underlayment_amount} · Flashing {drip_edge_amount} · Vents {ridge_vent_amount}"
+    onscreen_text: "Materials subtotal: {materials_subtotal}"
+
+  - id: 3
+    name: line-items-labor-and-other
+    duration: 12
+    role: |
+      Continue with labor + overhead line items. This is where most homeowners are
+      surprised — labor is often the largest line item. Naming it specifically builds
+      trust through transparency, not despite it.
+    prompt_template: |
+      {style_anchor}. Continue close-up B-roll sequence.
+      Crew tearing off old shingles into a dump trailer: "Labor — tear-off and install — {labor_amount}."
+      Permit paperwork on a clipboard: "Permit — {permit_amount}."
+      Dump truck being loaded: "Dump fees — {dump_amount}."
+      Brief wide shot of crew working: "Any decking replacement if needed — varies."
+      Running total builds on-screen ledger.
+    caption: "Labor {labor_amount} · Permit {permit_amount} · Dump fees {dump_amount} · Deck repair if needed: extra"
+    onscreen_text: "Running total: {running_total}"
+
+  - id: 4
+    name: total-reveal-and-floor-warning
+    duration: 4
+    role: |
+      The payoff. Big total on screen. Followed by the floor warning — this is the
+      trust-through-specificity moment that disqualifies low-ball competitors.
+      Per-square cost is the secondary trust signal (professional metric).
+    prompt_template: |
+      {style_anchor}. Hero shot of the completed roof — either from the ground (wide,
+      clean, showing the full roofline) or from a drone (moderate height). Slow push-in
+      or locked-off. Large on-screen text: "TOTAL: {total}". Below it in smaller text:
+      "{per_square_cost} per roofing square | {sqft_unit_cost}/sqft".
+      Then brief cut to a second frame with: "{floor_warning}".
+    caption: "Total: {total} ({per_square_cost}/square | {sqft_unit_cost}/sqft)"
+    onscreen_text: |
+      TOTAL: {total}
+      {per_square_cost}/square | {sqft_unit_cost}/sqft
+      {floor_warning}
+
+  - id: 5
+    name: city-cta-engagement-loop
+    duration: 3
+    role: |
+      THE comment-driving beat — direct transfer from DreamHomeReno video 39 (1,074
+      comments). The question must be geographically specific and invite self-reporting.
+      "Drop your city and what you paid in the comments" generates the algorithmic loop:
+      comments → reach → more comments.
+      This beat is non-negotiable for comment volume.
+    prompt_template: |
+      {style_anchor}. Direct-to-camera medium close-up.
+      Warm, conversational delivery. Slight lean forward.
+      Voiceover: "How much should it cost in your city? Drop your zip or city in the
+      comments — I'll reply with the range for your area."
+    caption: "What does an asphalt roof go for in your city? Drop your zip below — I'll reply. 👇"
+    onscreen_text: "Your city + price in the comments 👇"
+
+default_style_anchor: |
+  Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal
+  documentary feel. Vertical 9:16 framing. Warm natural light during day,
+  tungsten work-light for interior B-roll. Conversational, no "Hey guys" openers.
+
+audio:
+  mode: voiceover_plus_subtle_music
+  music_vibe: "neutral educational instrumental — should NOT compete with line items being read"
+  caption_style:
+    font: "Helvetica Bold"
+    size: 72
+    color: "white"
+    stroke_color: "black"
+    stroke_width: 6
+    position: "center-bottom"
+    margin_bottom: 240
+    number_emphasis: true
+  number_callout_style:
+    color: "#39FF14"    # "money green" — increases attention on dollar amounts
+  sfx_cues:
+    - beat: 2
+      cue: "soft cash-register tick on each line item reveal (subtle, not comedic)"
+    - beat: 4
+      cue: "definitive 'total' chime on big number reveal"
+
+post_production:
+  apply_polish: true
+  polish_layers:
+    - L1
+    - L2
+    - L3   # -14 LUFS
+
+compliance:
+  ai_disclosure_required: true
+  fact_check_required: true          # CRITICAL — line items must add to stated total
+  pricing_geo_disclaimer: true       # "prices reflect [city/region] 2026" overlay mandatory
+  state_license_overlay: false       # not required for organic educational content
+  no_deductible_waiver_language: true
+  no_insurance_fraud_implication: true
+  no_warranty_overstatement: true
+  homeowner_release_on_file: not_applicable
+  aigc_disclosure_applied: required
+  math_integrity_gate: |
+    HARD GATE: all line items must sum exactly to the stated total.
+    Viewers WILL add the math. A 1-dollar discrepancy kills trust and drives negative
+    comments. Verify before render. If decking replacement is "variable," note it as
+    separate — do NOT include in the total.
+
+distribution:
+  primary_platforms: ["tiktok", "instagram_reels", "youtube_shorts", "facebook_feed"]
+  hook_variants_required: 4
+  optimization_target: "comments + saves — city-CTA drives comments, specificity drives saves"
+  cpl_target_meta_form: "$30-80"
+  cpl_target_tiktok: "$25-60"
+  break_even_cpl: "$450"
+  best_deploy_window: "Year-round; peaks spring + summer (roofing decision season)"
+  engagement_loop_note: |
+    The city-CTA requires active comment monitoring. Reply to every city drop
+    within 4 hours — each reply extends reach. Without engagement, the loop stalls.
+
+example_instantiations:
+  dallas_tx_30_square:
+    project: "30-square asphalt shingle roof"
+    project_size: "30-square roof (3,000 sqft)"
+    city: "Dallas, TX"
+    line_items:
+      - { label: "asphalt shingles (30-yr architectural)", amount: "$4,200" }
+      - { label: "synthetic underlayment + ice/water shield (eaves)", amount: "$1,050" }
+      - { label: "drip edge + step flashing + pipe boots", amount: "$620" }
+      - { label: "ridge vents (continuous)", amount: "$480" }
+      - { label: "labor — tear-off + install", amount: "$5,850" }
+      - { label: "permit", amount: "$180" }
+      - { label: "dump fees", amount: "$420" }
+      - { label: "contractor overhead + warranty administration", amount: "$1,400" }
+    total: "$14,200"
+    per_square_cost: "$473"
+    sqft_unit_cost: "$4.73"
+    materials_subtotal: "$6,350"
+    running_total: "$12,600"   # after labor added (pre-overhead)
+    floor_warning: "Anyone bidding under $11K on a 30-square DFW roof is cutting corners somewhere."
+    compliance_overlay: "Prices reflect Dallas-Fort Worth metro 2026. Decking replacement billed separately if needed."
+    notes: "Primary TX hail-belt market. Strong for voluntary-aging buyers. High comment volume expected on city-CTA."
+
+  columbus_oh_24_square:
+    project: "24-square asphalt shingle roof"
+    project_size: "24-square roof (2,400 sqft)"
+    city: "Columbus, OH"
+    line_items:
+      - { label: "asphalt shingles (30-yr architectural)", amount: "$3,360" }
+      - { label: "synthetic underlayment + ice/water shield", amount: "$840" }
+      - { label: "drip edge + flashing + pipe boots", amount: "$490" }
+      - { label: "ridge vents", amount: "$380" }
+      - { label: "labor — tear-off + install", amount: "$4,680" }
+      - { label: "permit", amount: "$160" }
+      - { label: "dump fees", amount: "$330" }
+      - { label: "contractor overhead + warranty", amount: "$1,160" }
+    total: "$11,400"
+    per_square_cost: "$475"
+    sqft_unit_cost: "$4.75"
+    materials_subtotal: "$5,070"
+    running_total: "$9,750"
+    floor_warning: "Anyone bidding under $9K on a 24-square Columbus roof is cutting corners."
+    compliance_overlay: "Prices reflect Columbus OH metro 2026. Decking extra if damaged."
+    notes: "Midwest voluntary-aging buyer. Less storm urgency — lean into 'how do I budget for this' frame."
+
+  florida_hurricane_zone_30_square:
+    project: "30-square asphalt shingle roof (hurricane-rated)"
+    project_size: "30-square roof (3,000 sqft)"
+    city: "Tampa, FL"
+    line_items:
+      - { label: "impact-resistant asphalt shingles (130mph rated)", amount: "$5,400" }
+      - { label: "synthetic underlayment + peel-and-stick ice/water", amount: "$1,350" }
+      - { label: "drip edge + hurricane straps + flashing", amount: "$980" }
+      - { label: "ridge vents (code-compliant)", amount: "$520" }
+      - { label: "labor — tear-off + install + re-nailing per FL code", amount: "$7,200" }
+      - { label: "permit (Hillsborough County)", amount: "$290" }
+      - { label: "dump fees", amount: "$480" }
+      - { label: "contractor overhead + warranty", amount: "$1,780" }
+    total: "$18,000"
+    per_square_cost: "$600"
+    sqft_unit_cost: "$6.00"
+    materials_subtotal: "$8,250"
+    running_total: "$15,930"
+    floor_warning: "Florida code requires hurricane-rated shingles. Anyone bidding under $14K in Tampa is missing specs."
+    compliance_overlay: "Prices reflect Tampa Bay FL metro 2026. FL building code requirements included. CILB license required."
+    notes: |
+      FL variant requires impact-resistant shingles + FL building code nailing schedule.
+      Mention Citizens Insurance compliance for FL viewers — premium savings on IR shingles
+      relevant in the FL market. AOB: never push pre-adjuster — FL 2026 hard gate.
+
+ab_queue:
+  - hook: "How much does a 30-square asphalt roof cost in {city}? Let me break it down."
+    model: veo3_1
+    duration: 8
+    notes: "control — specific city + square footage hook"
+  - hook: "I added up every line item on a $14,200 roof. Here's where the money actually goes."
+    model: kling3_0
+    duration: 6
+    notes: "total-first hook — reveals the number up front, creates curiosity about the breakdown"
+  - hook: "If your roofer's quote has fewer than 6 line items — ask why."
+    model: seedance1_5
+    duration: 6
+    notes: "skeptic hook — speaks to homeowners who suspect they're being low-balled"
+  - hook: "30-square roof, $14,200. Let me show you exactly where every dollar goes."
+    model: veo3_1
+    duration: 8
+    notes: "specificity-first variant — total before the promise, curiosity on the breakdown"
+
+notes_for_render:
+  - "ALWAYS use precise dollar amounts — $14,200 beats '$around 14K' every single time"
+  - "Line items MUST add to the displayed total — viewers WILL add the math"
+  - "Cap total runtime at 35s. Longer = retention drop even for cost-breakdown"
+  - "The city-CTA beat is non-negotiable for comment volume — DreamHomeReno proof: 1,074 comments"
+  - "On-screen dollar amounts: bold + money-green (#39FF14) emphasis on numbers"
+  - "If rendering for a real client, get them to verify ALL numbers before AIGC labeling and upload"
+  - "'Decking replacement' is variable — NEVER include it in the total; list it as 'extra if needed'"
+  - "Floor warning must be geo-appropriate — adjust the threshold by market"
+  - "Active comment replies on city drops required within 4h — each reply extends organic reach"

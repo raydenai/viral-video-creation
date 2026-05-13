@@ -1,0 +1,308 @@
+framework: electrical-smart-panel-tour
+version: 0.1
+description: |
+  PREMIUM WHITE-SPACE ad — SPAN / Lumin smart panel POV walkthrough. 5 beats,
+  23s. "This is what your electrical panel will look like in 5 years." Almost
+  no electrician runs ads in this category in 2026 — early-mover lane.
+
+  Eaton invested $75M into SPAN in early 2026, taking it officially out of
+  early-adopter phase. SPAN is the only UL 3141 PCS-certified smart panel
+  (NEC 2023 Article 220 Energy Management System provision). It lets a 100A
+  home run EV + heat pump without a service upgrade — the core use case.
+
+  Use when: contractor installs SPAN or Lumin and wants to capture the
+  tech-forward EV owner / solar household audience that is 12-18 months ahead
+  of mainstream adoption. Premium positioning — this is the differentiation
+  play that separates tech-forward contractors from commodity electricians.
+
+  Don't use for: 30C EV charger angle (use electrical-ev-charger-install),
+  panel upgrade commodity positioning (use electrical-panel-upgrade),
+  contractors who do not install SPAN or Lumin — accuracy check required.
+
+  PRICING ACCURACY NOTE: SPAN hardware $3,500, installed $6,500-10,000.
+  Lumin hardware $2,100-2,900, installed $3,000-5,000. Verify current pricing
+  before render — smart panel pricing is volatile. FranklinWH aPower battery
+  integration with SPAN must be verified available in client's region.
+
+source: notes/research-electrical-2026.md §3 (smart panels), §6.6 + notes/electrical-TAKEAWAYS.md
+vertical: electrical
+sub_niche: smart-panel
+ticket_tier: premium
+buyer_journey_phase: researching
+default_aspect: "9:16"
+default_model: veo3_1
+default_duration: 6
+default_quality: high
+
+# Variables to swap per render:
+#   {client_business_name}  — contractor name for the CTA beat
+#   {client_license_num}    — required overlay per electrical-license-overlay-checklist.md
+#   {state_abbr}            — for license overlay
+#   {panel_brand}           — SPAN or Lumin (primary brand being promoted)
+#   {installed_price}       — actual installed price for the primary panel brand
+#   {battery_brand}         — FranklinWH / Tesla Powerwall 3 / Enphase IQ 5P
+
+target_persona:
+  primary:
+    age_range: "35-55"
+    income: "$150K+ HHI"
+    home_value: "$600K+"
+    description: "Tech-forward homeowner with EV, solar panels, or whole-home battery — wants unified energy control"
+    trigger: "has EV + solar, frustrated that they can't see circuit-level load; watching Tesla Powerwall / Enphase content; early smart-home adopter"
+    primary_block: "$5-25K price tag + 'is this really necessary if I already have solar monitoring'"
+    decision_lag: "1-6 months — this is a considered purchase, not a panic buy"
+    jtbd: "Give me visibility and control over my home's energy — this is aspirational tech, not anxiety-driven"
+    media_habit: "YouTube deep dives, tech subreddits, EV owner forums, TikTok tech creators"
+  secondary:
+    age_range: "40-60"
+    description: "Pre-EV buyer who is building their 'EV-ready home' and wants to future-proof the electrical system in one move"
+    trigger: "EV on order, also getting solar — wants to buy once and not rewire again in 3 years"
+
+beats:
+  - id: 1
+    name: hook-future-frame
+    duration: 3
+    role: |
+      Future-frame hook. Creator-style, confident, NOT corporate.
+      "This is what your electrical panel will look like in 5 years."
+      The SPAN panel is visible in the background — the product IS the
+      set. Lead with the panel behind the electrician, not face-to-cam
+      in front of a wall. The tech must be visible from frame one.
+    prompt_template: |
+      {style_anchor}. Direct-to-camera mid-shot of a tech-savvy
+      licensed electrician in a modern, clean interior — wearing a
+      branded shirt, holding a smartphone confidently. Behind them,
+      clearly visible on the wall: a sleek SPAN smart panel with
+      multiple LED circuit indicators glowing green and gray.
+      The panel looks nothing like a traditional breaker box —
+      clean industrial design, illuminated status board aesthetic.
+      Soft natural light from a window to the left. Voiceover,
+      confident and slightly amazed: "This is what your electrical
+      panel will look like in five years." Caption animates in
+      word-by-word. Photorealistic, magazine-quality interior,
+      shallow depth of field on the panel LEDs.
+    caption: "This is what your electrical panel will look like in 5 years."
+    onscreen_text: "SPAN smart panel · UL 3141 certified"
+
+  - id: 2
+    name: reveal-panel-app-live-toggle
+    duration: 5
+    role: |
+      The product reveal. This is the POV moment: SPAN panel close-up,
+      then the app on the phone, then a live circuit toggle where the
+      panel LED responds in real-time to the app tap. The live-toggle
+      demo is the hook within the beat — it makes the product tangible.
+      32 controllable circuits. Real-time energy graph. App from anywhere.
+    prompt_template: |
+      {style_anchor}. Macro montage sequence, each shot 1-1.5 seconds:
+      (1) SPAN panel face-on — 32 circuit LED indicators visible,
+      green for circuits drawing load, gray for off circuits, circuit
+      labels printed and legible. Camera slow push-in. (2) Cut to a
+      phone screen showing the SPAN app — live energy graph animating,
+      watts per circuit visible. (3) Thumb taps the "Dryer" circuit
+      in the app — switches to OFF. (4) Cut back to the panel — the
+      dryer circuit LED switches from green to gray in real time.
+      Slight pause on the synchronized response. Voiceover: "Thirty-two
+      controllable circuits. Real-time energy monitoring. App control
+      from anywhere — including the airport." Screen glow, shallow DOF,
+      clean modern interior. Photorealistic tech lifestyle aesthetic.
+    caption: "32 controllable circuits. Real-time energy monitoring. App control from anywhere."
+    onscreen_text: "SPAN app — toggle any circuit from anywhere"
+
+  - id: 3
+    name: demo-killer-use-cases
+    duration: 8
+    role: |
+      Show the two killer use cases back-to-back — don't just state them.
+      USE CASE 1: "Turn off the dryer from the airport." Lifestyle shot —
+      person at airport gate, taps phone, dryer notification confirms off.
+      USE CASE 2: "Run EV + heat pump on a 100A service without a panel
+      upgrade." This is the NEC 2023 Article 220 EMS provision — SPAN's
+      load-management algorithm prioritizes loads to stay under the service
+      limit. This use case directly competes with the panel-upgrade pitch.
+    prompt_template: |
+      {style_anchor}. Two use-case sequences:
+      USE CASE 1 (3 seconds): Homeowner at a busy airport gate, boarding
+      pass visible, tapping the SPAN app on their phone. Notification
+      appears: "Dryer circuit — OFF." Cut to a home interior — dryer
+      drum spins down and stops. Energy graph line drops. Clean, modern
+      airport aesthetic. Lifestyle magazine quality.
+      USE CASE 2 (5 seconds): Home interior cutaway showing: EV in
+      the garage with Level 2 charger active, mini-split heat pump
+      thermostat running, induction range on. All simultaneously.
+      Cut to the SPAN app showing total load at 97A on a 100A service —
+      the load management algorithm dynamically allocating amps.
+      On-screen text: "100A service. EV + heat pump + induction range.
+      No service upgrade needed." Voiceover: "Turn off the dryer from
+      the airport. Or run your EV and heat pump simultaneously on a
+      one-hundred-amp service — the panel manages the load automatically."
+      Photorealistic, lifestyle-magazine quality.
+    caption: "Turn off the dryer from the airport. Run EV + heat pump on 100A service."
+    onscreen_text: "NEC 2023 Article 220 EMS — load management algorithm"
+
+  - id: 4
+    name: proof-investment-credibility
+    duration: 4
+    role: |
+      The credibility beat. Eaton's $75M SPAN investment is the mainstream
+      signal — this is not vaporware. UL 3141 PCS certification is the only
+      such certification in the industry. FranklinWH battery integration rounds
+      out the ecosystem picture. Make the financial and technical validation
+      feel like a news beat, not a spec sheet.
+    prompt_template: |
+      {style_anchor}. Split-frame layout — left panel and right panel:
+      LEFT: Tablet displaying a clean tech news headline: "Eaton invests
+      $75M in SPAN Smart Panel — 2026" with SPAN logo. News-article
+      aesthetic, not stock photo. RIGHT: Close-up of the UL 3141 certification
+      badge molded into the SPAN panel housing, clearly readable. Below the
+      split: brief lifestyle shot of a FranklinWH aPower battery unit next
+      to the SPAN panel — the ecosystem visualization. Voiceover:
+      "Eaton invested seventy-five million dollars in SPAN this year.
+      It's the only UL 3141 PCS-certified smart panel. FranklinWH
+      integrates natively. This is mainstream infrastructure now, not
+      a prototype." Financial-news aesthetic, clean and confident.
+    caption: "Eaton invested $75M in SPAN. UL 3141 certified. Only PCS-certified smart panel."
+    onscreen_text: "Eaton · UL 3141 · FranklinWH native integration"
+
+  - id: 5
+    name: cta-early-adopter-consult
+    duration: 3
+    role: |
+      Early-adopter CTA. "Smart panel consult — we install SPAN, Lumin,
+      and FranklinWH." Positions the contractor as a tech-forward authority,
+      not a commodity electrician. Low-friction comment keyword CTA.
+      License overlay required.
+    prompt_template: |
+      {style_anchor}. Electrician from beat 1 at a modern desk with a
+      SPAN brochure, Lumin brochure, and a tablet showing a 3D smart panel
+      render. Clean minimalist home-office aesthetic. Soft window light.
+      Direct gaze at camera, confident smile. Voiceover: "Comment SMART
+      for your smart panel consult. We install SPAN, Lumin, and FranklinWH.
+      {client_business_name}." Logo bug bottom-right. State license #
+      small text bottom-left: "{state_abbr} License #{client_license_num}".
+      Photorealistic, professional, tech-forward.
+    caption: "Smart panel consult. SPAN · Lumin · FranklinWH. Comment 'SMART'. ↓"
+    onscreen_text: "{client_business_name} · {state_abbr} License #{client_license_num}"
+
+default_style_anchor: |
+  Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal
+  documentary feel. Vertical 9:16 framing. Warm natural light during day,
+  tungsten work-light for interior B-roll. Conversational, no "Hey guys" openers.
+
+audio:
+  mode: voiceover_plus_subtle_music
+  music_vibe: "modern tech-forward — subtle synth pads + clean digital tones, forward-looking but warm. NOT corporate or generic. Voiceover dominates."
+  caption_style:
+    font: "Helvetica Bold"
+    size: 72
+    color: "white"
+    stroke_color: "black"
+    stroke_width: 6
+    position: "center-bottom"
+    margin_bottom: 240
+    number_emphasis: true
+    pop_on_word: true
+  sfx_cues:
+    - beat: 2
+      cue: "soft digital toggle click + LED switch hum"
+    - beat: 3
+      cue: "notification chime (airport use case) + energy-flow digital whoosh"
+    - beat: 4
+      cue: "news-alert chime + subtle certification stamp sound"
+
+post_production:
+  apply_polish: true
+  polish_layers:
+    - L1
+    - L2   # clean digital whoosh on cuts — tech-forward pace
+    - L3   # -14 LUFS
+
+compliance:
+  ai_disclosure_required: true
+  fact_check_required: true
+  state_license_overlay: required
+  product_pricing_accuracy: required   # SPAN $3,500 hw/$6,500-10K installed; Lumin $2,100-2,900/$3,000-5,000 — verify at render time
+  trademark_accuracy: required   # SPAN, Lumin, FranklinWH — use trademarks accurately; no exclusivity claim without dealer agreement
+  ul3141_claim_accuracy: required   # "Only UL 3141 certified" — verify this remains accurate at render time
+  eaton_investment_claim: required   # "$75M Eaton investment" — attribute to 2026 source; verify recency at render time
+  generac_trademark_block: enforced
+  no_medical_claims: enforced
+  aigc_disclosure_applied: required
+  meta_mars_review_before_paid: required
+  franklinwh_regional_availability: required   # verify FranklinWH available in client's region before claiming integration
+
+distribution:
+  primary_platforms: ["instagram_reels", "tiktok", "facebook_feed", "youtube_shorts"]
+  geo_targeting: "national — not geo-constrained like generator"
+  optimization_target: "lead form submits + comment keyword SMART"
+  cpl_target_meta_form: "$80-200"
+  hook_variants_required: 4
+  notes: |
+    White-space framework — almost no electrician ads running this in 2026.
+    Early-mover window is 2026-2027 before competitors catch up.
+    Target EV owners + solar households first — highest propensity to buy.
+    Meta + TikTok outperform Facebook-only for this tech-forward demo.
+
+example_instantiations:
+  span_california:
+    state_abbr: "CA"
+    client_business_name: "Golden State Smart Electric"
+    client_license_num: "CA C-10 #112233"
+    panel_brand: "SPAN"
+    installed_price: "$9,500"
+    battery_brand: "FranklinWH aPower"
+    target_personas:
+      - "Bay Area homeowner with Tesla Model Y and SunPower solar who wants one app for everything"
+      - "LA pre-EV buyer building an EV-ready home and wants to avoid two separate upgrades"
+    notes: "CA Title 24 load calculation required for panel work — mention in CTA for credibility."
+
+  lumin_texas:
+    state_abbr: "TX"
+    client_business_name: "Lone Star Smart Panels"
+    client_license_num: "TDLR ME-99887"
+    panel_brand: "Lumin"
+    installed_price: "$4,500"
+    battery_brand: "Tesla Powerwall 3"
+    target_personas:
+      - "Austin tech-worker homeowner with EV and solar who remembers Uri 2021"
+      - "Houston early adopter who wants to manage loads during ERCOT demand-response events"
+    notes: "Lumin works alongside existing panel — no panel swap required. Strong angle for Lumin is 'no disruption, no rewiring.'"
+
+  span_northeast:
+    state_abbr: "MA"
+    client_business_name: "Commonwealth Smart Electric"
+    client_license_num: "MA EL-55678A"
+    panel_brand: "SPAN"
+    installed_price: "$11,000"
+    battery_brand: "Enphase IQ 5P"
+    target_personas:
+      - "Boston-area homeowner with Mass Save heat pump rebate + solar — wants the full smart-home stack"
+      - "Tech-forward buyer who Googled 'SPAN panel installer near me'"
+    notes: "MA is strong smart panel market — high home values, high EV penetration, Mass Save incentive stack. Premium positioning works here."
+
+notes_for_render:
+  - "Pricing must be verified at render time — smart panel pricing volatile in 2026"
+  - "'Only UL 3141 certified panel' — verify SPAN still holds sole UL 3141 PCS cert at render time"
+  - "Show actual SPAN app interface if licensed; generic mockups reduce trust with tech buyers"
+  - "Eaton $75M claim — attribute source (SmartHomeExplorer 2026) and verify recency"
+  - "FranklinWH regional availability must be confirmed before claiming native integration"
+  - "Early-mover window: 2026-2027. After that, competitors will have caught up."
+  - "Cross-post WITHOUT IG watermark to avoid 30-50% TikTok reach penalty"
+
+ab_queue:
+  - hook: "This is what your electrical panel will look like in 5 years."
+    model: veo3_1
+    duration: 8
+    notes: "control — future-frame hook"
+  - hook: "Run your EV and heat pump on a 100-amp service. Here's how."
+    model: kling3_0
+    duration: 6
+    notes: "use-case hook — the panel-upgrade alternative angle"
+  - hook: "Eaton bet $75 million that this is the future of your home's electrical system."
+    model: veo3_1
+    duration: 6
+    notes: "investment-credibility hook — financial-news framing"
+  - hook: "I turned off my dryer from the airport. Here's what's on my wall."
+    model: seedance1_5
+    duration: 5
+    notes: "lifestyle hook — first-person relatable use case; feels like UGC"

@@ -1,0 +1,195 @@
+framework: kitchen-financing-explainer
+description: |
+  Objection-handler ad — directly addresses the #1 buyer block (money) by
+  showing exactly how financing works. Most homeowners assume $50K out of
+  pocket; this video disarms that. 5 beats, 25s. CRITICAL: every claim
+  must be substantiated with on-screen disclaimer (APR + state license)
+  per Meta's MARS landing-page rules. THIS FRAMEWORK PAUSES AD ACCOUNTS
+  IF COMPLIANCE FAILS — review compliance section twice.
+
+vertical: kitchen-remodeling
+sub_niche: full-remodel
+ticket_tier: high
+buyer_journey_phase: converting
+default_aspect: "9:16"
+default_model: veo3_1
+default_duration: 6
+default_quality: high
+
+target_persona:
+  age_range: "35-60"
+  income: "$100K-$200K HHI (creditworthy but not cash-rich)"
+  home_value: "$400K-$800K"
+  trigger: "got a quote, sticker shock, started Googling 'how do people afford a kitchen remodel'"
+  primary_block: "money out of pocket / fear of debt"
+  decision_lag: "2-4 weeks once financing is understood"
+
+beats:
+  - id: 1
+    name: hook-myth-bust
+    duration: 3
+    role: |
+      Direct, face-to-camera. Founder/owner of the remodel company.
+      Authentic, NOT actor-y. Caption frames the myth.
+    prompt_template: |
+      {style_anchor}. Mid-shot of a friendly 40-something kitchen
+      remodel business owner in a clean office, white-button-down,
+      slightly-rumpled-but-trustworthy. Direct gaze at camera, soft
+      smile. Bookshelf of design books behind them. Window light.
+      Photorealistic, documentary portrait style.
+    caption: "Most homeowners think kitchen remodels cost $50K out of pocket."
+
+  - id: 2
+    name: problem-reveal-truth
+    duration: 5
+    role: |
+      Continue the explainer — same setup, but now they pull out a
+      tablet or sheet of paper showing the financing math. The reveal is
+      a calm "but it doesn't have to be." Show the math frame the
+      financing comparison.
+    prompt_template: |
+      {style_anchor}. Same character now leaning forward, holding a
+      tablet showing a clean financing breakdown — visible rows: "Loan
+      amount", "Monthly payment", "Term", "APR". They tap the tablet
+      thoughtfully. Camera slow push-in on the screen. Photorealistic,
+      same office setting, soft window light.
+    caption: "But here's how it actually works."
+
+  - id: 3
+    name: demo-the-math
+    duration: 10
+    role: |
+      ON-SCREEN TEXT BEAT (longer duration). Big legible numbers fill
+      the frame: "$0 down · Example: $250/mo · No prepayment penalty."
+      Underneath in smaller (still legible) text: "Example based on
+      $50,000 financed at 8.99% APR over 240 months. Subject to credit
+      approval. [Lender Name] NMLS #XXXXX."  THIS IS THE REGULATED FRAME.
+    prompt_template: |
+      {style_anchor}. Clean white background with brand-colored accents.
+      Large bold typographic display: top line "$0 down", middle line
+      "$250/month example payment", bottom line "No prepayment penalty."
+      Each line animates in cleanly. Bottom of frame fine-print disclaimer
+      reserved space (will be overlaid in post). Minimalist motion graphics
+      design, professional fintech aesthetic. Photorealistic if rendered
+      as physical signage; cleanest if motion-graphics native.
+    caption: "$0 down · $250/mo example · No prepayment penalty."
+    overlay_required:
+      - position: "bottom"
+        font_size: 28
+        text: "Example: $50,000 financed at 8.99% APR over 240 months. OAC. [Lender] NMLS #XXXXX. {state_licenses}."
+
+  - id: 4
+    name: proof-real-customer
+    duration: 4
+    role: |
+      Real customer beat. Smith family standing in their finished
+      kitchen. Caption: "Smith family financed their $45K kitchen with
+      us last quarter." Substantiate (release + actual financing
+      documented).
+    prompt_template: |
+      {style_anchor}. Mid-shot of a 40-something couple in their
+      finished kitchen, leaning on the island, casual smiles, soft
+      golden window light. Coffee mugs in hand. Photorealistic,
+      documentary portrait style.
+    caption: "The Smiths financed their $45K kitchen last quarter."
+
+  - id: 5
+    name: cta-financing-breakdown
+    duration: 3
+    role: |
+      CTA — "Free financing breakdown. Comment 'NUMBERS' to receive yours."
+      The offer is informational, not transactional — lower friction.
+    prompt_template: |
+      {style_anchor}. Tablet on a clean wood desk showing the financing
+      tool, founder's hand resting on it. Soft window light. Brand
+      logo subtly visible in corner. Photorealistic.
+    caption: "Free financing breakdown. Comment 'NUMBERS'."
+
+audio:
+  mode: voiceover_required
+  voiceover_required: true                    # face-to-camera demands VO
+  voiceover_script: |
+    Beat 1: "Most homeowners think kitchen remodels cost $50,000 out of pocket."
+    Beat 2: "But here's how it actually works."
+    Beat 3: "Zero down. Example payment of $250 a month. No prepayment penalty."
+    Beat 4: "The Smiths financed their $45K kitchen with us last quarter."
+    Beat 5: "Comment NUMBERS and we'll send your free financing breakdown."
+  music_vibe: "low-key warm instrumental — guitar + piano, trust-building, NOT salesy"
+  music_file: music/trust-building-soft-instrumental.mp3
+  caption_style:
+    font: "Inter Bold"
+    size: 76
+    color: "white"
+    stroke_color: "black"
+    stroke_width: 6
+    position: "center-bottom"
+    margin_bottom: 280                         # Lifted to leave room for required disclaimer
+  sfx_cues:
+    - beat: 2
+      cue: "subtle tablet tap"
+    - beat: 3
+      cue: "soft typographic-reveal whoosh per line"
+
+post_production:
+  apply_polish: true
+  polish_layers:
+    - L1
+    - L2   # Whoosh softer (-12dB) — explainer tone
+    - L3   # -14 LUFS
+  burn_in_disclaimer:
+    enabled: true
+    text: "Example: {financed_amount} at {APR}% APR over {term_months} months. OAC. {lender_name} NMLS #{nmls}. Licensed in: {state_list}."
+    position: "bottom"
+    font_size: 24
+    color: "white"
+    background: "rgba(0,0,0,0.6)"
+    visible_during: "entire video"
+
+compliance:
+  CRITICAL_REVIEW: |
+    This framework requires legal review per output. Each variant must
+    have its specific APR, term, and lender details substantiated. The
+    APR overlay is REGULATED — wrong number = ad-account suspension AND
+    consumer-protection liability.
+  before_after_disclosure: not_applicable
+  contractor_license_overlay: required        # state license # required for "we did this"
+  homeowner_release_on_file: required         # for beat 4 customer
+  testimonial_substantiation: required        # Smith family must exist + have signed release
+  financing_apr_disclaimer: REQUIRED          # bottom-of-screen during entire video
+  lender_nmls_overlay: required               # NMLS # of the actual lender
+  state_license_overlay: required             # contractor license # in caption + visible
+  meta_mars_review: required                  # Meta MARS validates landing page matches video claim
+  truth_in_lending_act: review                # APR claims trigger TILA disclosure rules
+  aigc_disclosure_applied: required
+
+distribution:
+  primary_platforms: ["facebook_feed", "instagram_reels"]
+  notes: "TikTok ads are restricted for financing claims — use organic only on TikTok, paid only on Meta. Google ads have separate financing-claim restrictions; review pre-launch."
+  hook_variants_required: 3                   # Lower variant count due to compliance review cost
+  cpl_target_meta_form: "$45-80"             # Conversion-stage ad, lower CPL
+  cpl_target_meta_landing: "$100-160"
+
+style_anchors:
+  default_aesthetic_ref: "trustworthy authentic — clean office, soft window light, founder-direct, no glitz"
+
+ab_queue:
+  - hook: "Most homeowners think kitchen remodels cost $50K out of pocket."
+    model: veo3_1
+    duration: 12
+    notes: "control — myth-bust hook"
+  - hook: "Here's how the Smiths financed their $45K kitchen."
+    model: veo3_1
+    duration: 12
+    notes: "case-study hook"
+  - hook: "$250 a month for the kitchen of your dreams."
+    model: veo3_1
+    duration: 10
+    notes: "WARNING: this hook leads with a payment claim — extra compliance review required"
+
+required_inputs:
+  - financed_amount: "actual loan amount used in example"
+  - APR: "actual APR offered by lender"
+  - term_months: "actual term"
+  - lender_name: "lender entity name"
+  - nmls: "lender NMLS #"
+  - state_list: "comma-separated state license #s"

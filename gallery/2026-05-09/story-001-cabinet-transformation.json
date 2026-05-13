@@ -1,0 +1,56 @@
+{
+  "story_id": "story-001-cabinet-transformation",
+  "framework": "transformation",
+  "timestamp": "2026-05-09T05:04:00+00:00",
+  "duration_seconds": 30.04,
+  "shot_render_ids": [
+    "render-001",
+    "render-002",
+    "render-003",
+    "render-004",
+    "render-005"
+  ],
+  "shot_count": 5,
+  "captions_burned": [
+    {
+      "start": 0.5,
+      "end": 5.5,
+      "text": "I was making $200K..."
+    },
+    {
+      "start": 6.5,
+      "end": 11.5,
+      "text": "...but I was dying inside."
+    },
+    {
+      "start": 12.5,
+      "end": 17.5,
+      "text": "Year one was brutal."
+    },
+    {
+      "start": 18.5,
+      "end": 23.5,
+      "text": "Then everything changed."
+    },
+    {
+      "start": 24.5,
+      "end": 29.5,
+      "text": "Now I run a 7-figure shop."
+    }
+  ],
+  "music_path": null,
+  "voiceover_path": null,
+  "credits_total": 82.5,
+  "local_path": "/Users/sezars/projects/agency-ai-system/projects/viral-video-creation/gallery/2026-05-09/story-001-cabinet-transformation.mp4",
+  "rating": 3,
+  "notes": "Pilot story. Scene-driven (no character continuity). Captions burned via ffmpeg drawtext. 720x1280 9:16 24fps. First proof of end-to-end story pipeline. [Claude story rating 5/10: cuts work, captions help, color progression is intentional and effective; uneven shot quality (esp. render-004) plus silent audio caps it; would not be shippable as-is, would be at 7/10 with audio scoring + render-004 regenerated.]",
+  "self_thumbstop": 0.3,
+  "predicted_hold_15s": 0.45,
+  "vbench_axes": {
+    "subject_consistency": 4,
+    "motion_smoothness": 3,
+    "imaging_quality": 4,
+    "physics_plausibility": 3,
+    "creativity": 3
+  }
+}

@@ -1,0 +1,56 @@
+# Mercilessnature.com — wildlife awareness / nature PSA content.
+# Internal brand. Theme: nature is indifferent, not malevolent;
+# travelers must respect signs, ripples, silence.
+
+client_slug: mercilessnature
+client_name: "Merciless Nature"
+website: mercilessnature.com
+archetype: internal_brand
+
+gbp_url: null
+gbp_place_id: null
+
+brand:
+  logo: clients/mercilessnature/logo.png       # TBD — needs to be added
+  primary_color: "#1A2E1A"                     # dark forest — wild, primal
+  secondary_color: "#C5443A"                   # blood red — danger signal
+  font_heading: "Inter Bold"
+  font_body: "Inter Regular"
+  voice_tone: "calm, ominous, educational — narrator who's seen what happens"
+  cta_text: "Save this before your next solo trip"
+  cta_url: mercilessnature.com
+
+content_targets:
+  reels_per_month: 6
+  posts_per_month: 12
+  funnel_mix: {top: 6, mid: 1, bottom: 0}      # awareness-only brand — no bottom funnel
+  post_format_default: auto
+  avoid_content_types: ["B1", "B2", "B3", "B4", "M5"]  # no commercial / lead-magnet content
+  posting_cadence: weekly_drip
+  preferred_days: [Wed, Sat]                   # weekend travel-planning peak
+  posting_window_local: "19:00-22:00"
+  timezone: "America/Chicago"
+
+testimonials: []                               # not a testimonial-driven brand
+
+cost_ceiling:
+  monthly_credits_max: 1200
+  monthly_dollar_max: 200
+
+revision_policy:
+  rounds_included: 3
+  extra_round_credit_budget: 80
+
+performance_targets:
+  reels_save_rate_floor: 0.030                 # save-bait is the entire game
+  posts_engagement_floor: 0.025
+
+# Mercilessnature-specific:
+# Hard rules carried over from prior production (2026-05-10):
+# - NO photorealistic predation scenes (cuts to black on impact)
+# - Stylized fable cuts allowed (Pinocchio-Monstro silhouette aftermath)
+# - Always AIGC-disclosed (watermark + mp4 metadata)
+# - Travel-safety PSA framing only — no shock-content positioning
+# Existing gallery: gallery/2026-05-10-last-step/ (photoreal),
+#                   gallery/2026-05-10-last-step-stylized/ (Pixar fable),
+#                   gallery/2026-05-10-last-step-mixed/ (mixed-media)

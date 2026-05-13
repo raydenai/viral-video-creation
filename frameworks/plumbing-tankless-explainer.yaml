@@ -1,0 +1,241 @@
+framework: plumbing-tankless-explainer
+version: 0.1
+description: |
+  Education-first tankless water heater explainer. $600 federal tax credit
+  (IRA § 25C, ENERGY STAR gas UEF ≥0.95). North America CAGR 10.2%
+  (Grand View Research). Disarms the "but my tank works fine" objection.
+  Demonstrates endless hot water with live proof. 5 beats, 25s.
+
+  Distinct from plumbing-water-heater-replacement.yaml — that framework
+  targets the symptomatic buyer (heater already failing). This framework
+  targets the upgrade-curious buyer who hasn't had a failure yet. Lead with
+  the myth-bust ("Most homeowners think tankless costs $8K") and the full
+  20-year math, including the tank-replacement-at-year-12 cost most buyers
+  forget to factor in.
+
+  White-space lane: most plumbers do not run explainer content on tankless.
+  10.2% CAGR = growing installed base + growing competitor differentiation
+  opportunity. Pair with plumbing-water-heater-replacement.yaml in a 2-touch
+  awareness → conversion funnel.
+
+  COMPLIANCE: $600 federal credit disclaimer is MANDATORY whenever the
+  credit is claimed in paid or organic content.
+
+vertical: plumbing
+sub_niche: tankless-water-heater
+ticket_tier: mid               # $2,800-5,500 installed; 2-3x tank premium
+buyer_journey_phase: comparing
+default_aspect: "9:16"
+default_model: veo3_1
+default_duration: 6
+default_quality: basic
+
+# Variables to swap per render:
+#   {tankless_price}       — actual installed tankless price, e.g. "4,200"
+#   {fuel_savings_20yr}    — 20-year fuel savings estimate, e.g. "3,800"
+#   {tax_credit}           — "$600" (IRA § 25C, ENERGY STAR gas UEF ≥0.95)
+#   {tank_replacement_cost} — cost of one tank replacement during tankless lifespan, e.g. "1,600"
+#   {net_advantage}        — net savings over 20 years
+#   {customer_name}        — real customer surname
+
+default_style_anchor: |
+  Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal
+  documentary feel. Vertical 9:16 framing. Warm natural light during day,
+  tungsten work-light for interior B-roll. Conversational, no "Hey guys" openers.
+
+target_persona:
+  primary:
+    age_range: "35-60"
+    description: "Homeowner researching water heater replacement, considering tankless upgrade"
+    trigger: "tank heater failing, heard about tankless savings, saw tax credit mention"
+    primary_block: "sticker shock on upfront cost + confusion about real savings"
+    decision_speed: "2-30 days"
+
+beats:
+  - id: 1
+    name: hook-myth
+    duration: 3
+    role: |
+      Myth-bust hook. "Most homeowners think tankless costs $8K."
+      Directly address the #1 misconception.
+    prompt_template: |
+      {style_anchor}. Direct-to-camera close-up of friendly plumber
+      in clean polo, holding a tankless brochure. Slightly rumpled
+      but trustworthy. Behind them: a installed tankless unit on
+      the wall. Soft workshop light. Text overlay: "Most homeowners
+      think tankless costs $8K. It doesn't." Photorealistic,
+      documentary portrait.
+    caption: "Most homeowners think tankless costs $8K. It doesn't."
+
+  - id: 2
+    name: demo-real-math
+    duration: 10
+    role: |
+      ON-SCREEN TEXT BEAT. The full math: upfront + 20yr fuel +
+      $600 federal tax credit + lifespan difference. This is the
+      payload that outperforms generic upgrade ads.
+    prompt_template: |
+      {style_anchor}. Clean motion-graphic sequence on white
+      background with brand color accents. Line 1: "Tankless
+      installed: ${tankless_price}". Line 2: "20-year fuel savings:
+      ~${fuel_savings_20yr}". Line 3: "Federal tax credit:
+      ${tax_credit} (ENERGY STAR ≥0.95 UEF gas)". Line 4:
+      "Tank replacement at year 12: +${tank_replacement_cost}".
+      Line 5: "Net 20-year advantage: ${net_advantage}". Each
+      line animates in. Green highlight on savings. Professional
+      fintech aesthetic.
+    caption: "Tankless ${tankless_price} · Save ~${fuel_savings_20yr} · ${tax_credit} credit · Net advantage: ${net_advantage}"
+
+  - id: 3
+    name: proof-badge
+    duration: 4
+    role: |
+      Authority badge. ENERGY STAR certification. UEF ≥0.95.
+      This substantiates the tax credit claim.
+    prompt_template: |
+      {style_anchor}. Close-up of an ENERGY STAR badge on a
+      tankless unit box. Cut to the unit's spec label showing
+      "UEF 0.95" circled in yellow highlighter. Technician's
+      hand points to it. Photorealistic, macro lens, clean
+      product shot.
+    caption: "ENERGY STAR certified · UEF ≥0.95 · Qualifies for ${tax_credit} federal credit"
+
+  - id: 4
+    name: proof-customer
+    duration: 4
+    role: |
+      Real customer with endless hot water. Shows the lifestyle
+      benefit, not just the math.
+    prompt_template: |
+      {style_anchor}. Wide shot of a modern bathroom: teenager
+      in shower (steam visible), washing machine running, kitchen
+      tap on — all simultaneously. Digital display on tankless
+      unit reads "120°F — Flow: 3.2 GPM". Family moving through
+      morning routine without conflict. Warm, soft light.
+      Photorealistic, lifestyle aesthetic.
+    caption: "Endless hot water. Whole family. Zero cold showers."
+
+  - id: 5
+    name: cta-consult
+    duration: 3
+    role: |
+      Soft CTA. Free consultation + tax-credit eligibility check.
+      Lower friction than "buy now."
+    prompt_template: |
+      {style_anchor}. Plumber back at desk, holding tablet with
+      financing calculator. Soft smile. Window light. Brand logo
+      subtly visible. Photorealistic, warm, trustworthy.
+    caption: "Free tankless consult + tax-credit check. Comment 'TANKLESS' to book."
+
+audio:
+  mode: voiceover_required
+  voiceover_required: true
+  voiceover_script: |
+    Beat 1: "Most homeowners think tankless costs eight thousand dollars. It doesn't."
+    Beat 2: "Tankless installed: {tankless_price}. Twenty-year fuel savings: about {fuel_savings_20yr}. Federal tax credit: {tax_credit}. Tank replacement at year twelve: plus {tank_replacement_cost}. Net twenty-year advantage: {net_advantage}."
+    Beat 3: "Energy Star certified. UEF point-nine-five or higher. That's what qualifies for the federal credit."
+    Beat 4: "Endless hot water. Whole family. Zero cold showers."
+    Beat 5: "Comment TANKLESS for your free consult plus tax-credit eligibility check."
+  music_vibe: "low-key warm instrumental — guitar + piano, trust-building, educational"
+  music_file: music/trust-building-soft-instrumental.mp3
+  caption_style:
+    font: "Inter Bold"
+    size: 72
+    color: "white"
+    stroke_color: "black"
+    stroke_width: 6
+    position: "center-bottom"
+    margin_bottom: 280
+  sfx_cues:
+    - beat: 2
+      cue: "soft typographic-reveal whoosh per line"
+    - beat: 3
+      cue: "badge stamp + approval chime"
+    - beat: 4
+      cue: "shower running + gentle family ambience"
+
+post_production:
+  apply_polish: true
+  polish_layers:
+    - L1
+    - L2   # Softer whoosh (-12dB)
+    - L3   # -14 LUFS
+
+compliance:
+  ai_disclosure_required: true
+  fact_check_required: true             # all math must be defensible; regional fuel rates must be used
+  state_license_overlay: required
+  aigc_disclosure_applied: required
+  federal_credit_disclaimer: required   # MANDATORY whenever tax credit is claimed: "ENERGY STAR-certified gas tankless, UEF ≥0.95. Consult your tax advisor."
+  homeowner_release_on_file: optional
+  educational_content_safe_harbor: applies
+  tax_credit_disclaimer: |
+    "$600 federal tax credit applies to ENERGY STAR-certified gas tankless
+    water heaters with UEF ≥0.95 only per IRA § 25C (Eccotemp 2026).
+    Consult your tax advisor. Credit valid through 2026."
+
+distribution:
+  primary_platforms: ["facebook_feed", "instagram_reels", "tiktok", "youtube_shorts"]
+  notes: "White-space educational content. Run year-round. Pair with water-heater-replacement framework for funnel depth. 10.2% CAGR North America = growing demand."
+  hook_variants_required: 4
+  cpl_target_meta_form: "$60-120"
+
+style_anchors:
+  default_aesthetic_ref: "trustworthy educational — real products, real math, clean install shots, no stock B-roll"
+
+example_instantiations:
+  austin_rinnai_install:
+    tankless_price: "4,200"
+    fuel_savings_20yr: "3,800"
+    tax_credit: "$600"
+    tank_replacement_cost: "1,600"
+    net_advantage: "$1,800 net savings over 20 years vs staying on tank"
+    customer_name: "Rodriguez"
+    notes: "Rinnai RU199eN UEF 0.96 — qualifies for federal credit"
+  denver_navien_install:
+    tankless_price: "3,900"
+    fuel_savings_20yr: "3,200"
+    tax_credit: "$600"
+    tank_replacement_cost: "1,500"
+    net_advantage: "$1,400 net savings over 20 years"
+    customer_name: "Kim"
+    notes: "Navien NPE-240A2 UEF 0.97 — qualifies for federal credit"
+  chicago_noritz_install:
+    tankless_price: "4,800"
+    fuel_savings_20yr: "4,400"
+    tax_credit: "$600"
+    tank_replacement_cost: "1,800"
+    net_advantage: "$2,000 net savings over 20 years"
+    customer_name: "Patel"
+    notes: "Noritz NRC98-DV UEF 0.96 — qualifies for federal credit; Chicago pre-1940 homes intersect with LCRR/LCRI repipe timing"
+
+ab_queue:
+  - hook: "Most homeowners think tankless costs $8K. It doesn't."
+    model: veo3_1
+    duration: 6
+    notes: "control — myth-bust hook"
+  - hook: "Endless hot water + $600 tax credit. Here's the real math."
+    model: veo3_1
+    duration: 8
+    notes: "benefit + math hook"
+  - hook: "We saved the {customer_name}s $3,800 in fuel over 20 years."
+    model: seedance1_5
+    duration: 6
+    notes: "case-study hook"
+  - hook: "Your tank water heater is costing you $200/year more than it should."
+    model: veo3_1
+    duration: 6
+    notes: "cost-leak hook"
+
+required_inputs:
+  - tankless_price: "actual installed tankless price"
+  - fuel_savings_20yr: "actual or representative 20-year fuel savings"
+  - tax_credit: "$600 federal tax credit for qualifying units"
+  - tank_replacement_cost: "cost of one tank replacement during tankless lifespan"
+  - net_advantage: "net savings over 20 years (fuel + credit + avoided replacement - tankless price)"
+
+notes_for_render:
+  - "Math must be defensible — use actual regional fuel rates."
+  - "$600 tax credit ONLY for ENERGY STAR gas tankless UEF ≥0.95. Verify product qualification before claiming."
+  - "10.2% CAGR North America (Grand View Research) — mention in long-form captions if platform allows."
+  - "Tank replacement at year 12 is a conservative assumption — most tanks fail 10-15 years."

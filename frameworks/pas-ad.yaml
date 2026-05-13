@@ -1,0 +1,149 @@
+framework: pas-ad
+version: 0.1
+description: |
+  Problem → Agitate → Solution → Proof → CTA. The classic direct-response
+  copywriting framework, ad-native. Use for COLD-TRAFFIC ads where the audience
+  doesn't know the brand. Story arcs (transformation/hook-story) assume known
+  characters; PAS earns trust beat-by-beat from a stranger.
+
+  Critical 2026 distinction: this is NOT a story arc. Each beat does ONE
+  copywriting job. The audience is mid-scroll on TikTok/IG/Meta and they need
+  a clear path to "I want this" inside 30s.
+default_aspect: "9:16"
+default_model: veo3_1
+default_duration: 6
+default_quality: high  # ads should always be high quality (cost is flat anyway)
+
+intended_use: ad
+recommended_platforms: [tiktok, meta, youtube_shorts]
+ai_disclosure_required: true  # ALL ad-intent renders must run through lab/disclose.py before launch
+
+beats:
+  - id: 1
+    name: problem
+    pas_phase: problem
+    duration: 4
+    role: "Name the audience's pain in 4 seconds. SPECIFIC, not generic. Visualize the moment the pain happens, not a metaphor."
+    prompt_template: |
+      {style_anchor}. Visual depiction of {pain_subject} — the moment of friction, NOT a metaphor. Tight framing on the consequence (e.g. cracked phone screen, leaking faucet, chipped cabinet). Subject is the problem, not a person reacting to it.
+    caption: "{problem_text}"
+    notes: |
+      The problem must be visually self-evident in 4s. 'Your kitchen is dated'
+      is too abstract. 'You can't read a recipe at the kitchen island after
+      4pm because the only light is overhead' is shootable.
+
+  - id: 2
+    name: agitate
+    pas_phase: agitate
+    duration: 4
+    role: "Twist the knife. Show a SECOND consequence the viewer hadn't thought of. Cost dimension, time dimension, social dimension."
+    prompt_template: |
+      {style_anchor}. Visual depiction of the second-order consequence — the cost / shame / lost time / damaged outcome that compounds the problem from beat 1. Slightly tighter framing or harsher light to signal escalation.
+    caption: "{agitate_text}"
+    notes: |
+      Agitation works when the SECOND consequence is one the viewer hadn't
+      explicitly considered. 'Your dated kitchen knocks $30K off your resale
+      value, and 4 of 10 buyers walk past your listing without booking a
+      tour because the photos look 1990s.'
+
+  - id: 3
+    name: solution
+    pas_phase: solution
+    duration: 6
+    role: "Reveal the fix. Show the product/service IN USE — process, not pitch. The solution should be obvious from what's on screen."
+    prompt_template: |
+      {style_anchor}. {character_or_object} actively using/applying/installing the solution. Hands-on, mid-action. The solution is what's on screen, not described.
+    caption: "{solution_text}"
+    notes: |
+      This is the "show, don't tell" beat. Veo + Higgsfield are great at
+      hands-doing-things; lean into macro/3-quarter framing of the action.
+
+  - id: 4
+    name: proof
+    pas_phase: proof
+    duration: 6
+    role: "Concrete evidence. ONE number or ONE before/after, not a list of stats. Specific, surprising, verifiable."
+    prompt_template: |
+      {style_anchor}. Hero shot of the after-state. Subject in its post-fix configuration. Composition leaves room at frame-bottom for a large overlay caption with a single number.
+    caption: "{proof_number_text}"
+    notes: |
+      Number delivered via burned caption — Veo writes garbled text in the
+      visual itself. Examples: '+$47K resale value', '12-min install',
+      '18 months of independent testing', '94% would buy again'.
+
+  - id: 5
+    name: cta
+    pas_phase: cta
+    duration: 4
+    role: "Single instruction. Specific. Low-friction. Match platform conventions (no 'link in bio' on TikTok)."
+    prompt_template: |
+      {style_anchor}. Subject in calm hero framing. Slight slow push-in or locked-off. No motion competing with the caption overlay.
+    caption: "{cta_text}"
+    notes: |
+      Good CTA captions:
+      - 'DM "<keyword>" to get the spec sheet'
+      - 'Save this for your next quote'
+      - 'Comment <emoji> if you want the breakdown'
+      Bad CTA captions on TikTok 2026:
+      - 'Link in bio' (algo demotes)
+      - 'Visit our website' (low conversion)
+      - 'Shop now' (no specificity)
+
+audio:
+  mode: subtitles_plus_music
+  music_vibe: "tension-resolve cinematic build, drum-led, drop on beat 4 number reveal"
+  music_file: music/pas-tension-resolve.mp3
+  caption_style:
+    font: "Helvetica Bold"
+    size: 64
+    color: "white"
+    stroke_color: "black"
+    stroke_width: 5
+    position: "center-bottom"
+    margin_bottom: 240
+  beat_4_caption_style:
+    font: "Helvetica Black"
+    size: 96
+    color: "white"
+    stroke_color: "black"
+    stroke_width: 8
+    position: "center-center"
+
+niches_this_works_for:
+  - cabinet-makers (resale value pain)
+  - hvac (energy bill pain)
+  - dental (smile-confidence pain)
+  - legal (specific case-loss fear)
+  - fitness-coach (visible transformation pain)
+  - cyber/security SaaS (breach-cost pain)
+
+niches_this_does_not_work_for:
+  - lifestyle / aesthetic content (no problem-pain to anchor)
+  - brand-awareness for emerging brands (PAS demands a known buyer-state)
+  - artistic / experimental video
+
+example_filled_in:
+  niche: cabinet-maker
+  shotlist:
+    beat_1_problem:
+      hook_archetype: loss-aversion
+      visual_archetype: stakes
+      pas_phase: problem
+      caption: "Your kitchen knocks $30K off your resale value."
+      prompt: "Cinematic 35mm. Tight macro on a dated kitchen cabinet door — yellowed laminate, chipped corner, brass pull from 1989. Cold fluorescent overhead light, harsh shadows."
+    beat_2_agitate:
+      pas_phase: agitate
+      caption: "And 4 of 10 buyers won't even book a tour."
+      prompt: "Cinematic 35mm. Wide shot of an outdated kitchen with a Realtor lockbox visible — empty space, no people. Same cold light, slightly more desaturated."
+    beat_3_solution:
+      pas_phase: solution
+      caption: "Restoration — not refinishing. Original finish stays intact."
+      prompt: "Cinematic 35mm. Macro close-up of weathered hands buffing oxidized cabinet finish back to glow with a soft cloth and oil. The original wood grain is visible — preserved, not stripped. Warm tungsten work light."
+    beat_4_proof:
+      pas_phase: proof
+      caption: "+$47,000 resale value. 18 months of testing."
+      prompt: "Cinematic 35mm. Wide hero shot of the restored kitchen at golden hour. Dust motes drifting through tall windows. Negative space at frame-center for the big number caption."
+    beat_5_cta:
+      pas_phase: cta
+      caption: 'DM "RESTORE" for the side-by-side comparison.'
+      prompt: "Cinematic 35mm. Slow push-in on a restored oak cabinet door. Subject in hero framing, room for caption."

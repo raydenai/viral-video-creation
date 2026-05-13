@@ -1,0 +1,190 @@
+framework: roofing-no-doorknocker-promise
+description: |
+  Anti-storm-chaser trust positioning ad. Direct counter-narrative to
+  the most-hated industry behavior. Best for established local
+  contractors with 50+ Google reviews. 5 beats, 20s.
+
+vertical: roofing
+sub_niche: anti-scam-positioning
+ticket_tier: high
+buyer_journey_phase: researching
+default_aspect: "9:16"
+default_model: veo3_1
+default_duration: 6
+default_quality: high
+
+target_persona:
+  primary:
+    age_range: "35-70"
+    description: "Homeowner in hail-belt, storm-chaser fatigue, values local trust"
+    trigger: "storm chasers already knocking, saw news about roofing scams, wants local contractor"
+    primary_block: "fear of being scammed by out-of-state roofers"
+    decision_speed: "7-30 days"
+
+beats:
+  - id: 1
+    name: hook-pledge
+    duration: 3
+    role: |
+      Direct counter-positioning. "We don't knock on doors after
+      storms. Here's why." Immediate pattern interrupt.
+    prompt_template: |
+      {style_anchor}. Direct-to-camera close-up of roofing company
+      owner in branded polo, standing in front of their local
+      office (sign visible). Calm, confident, authoritative.
+      Background: local streetscape, not stock footage. Text
+      overlay: "We don't knock on doors after storms. Here's why."
+      Photorealistic, documentary portrait, natural light.
+    caption: "We don't knock on doors after storms. Here's why."
+
+  - id: 2
+    name: problem-fraud
+    duration: 5
+    role: |
+      The fraud reality. Storm chasers cost Texas homeowners
+      $4B/year. NICB data. This is why the pledge matters.
+    prompt_template: |
+      {style_anchor}. Motion graphic sequence: map of Texas with
+      "$4 BILLION" in large type. Cut to news headlines about
+      roofing scams. Cut to a door-knocker with out-of-state
+      plates, no local office. Red warning overlays. On-screen
+      text: "Storm chasers cost Texas homeowners $4B a year in
+      fraud claims." Photorealistic + motion graphic, stark.
+    caption: "Storm chasers cost Texas homeowners $4B a year in fraud claims."
+
+  - id: 3
+    name: contrast-walk-away
+    duration: 5
+    role: |
+      The action step. "If a roofer shows up at your door
+      uninvited, walk away." Empower the homeowner.
+    prompt_template: |
+      {style_anchor}. Homeowner at door, looking skeptical at a
+      door-knocker holding a clipboard (face blurred). Homeowner
+      shakes head, closes door gently. Cut to same homeowner
+      smiling, opening door for a local contractor in a branded
+      truck. Text: "We come when YOU call." Photorealistic,
+      natural light, contrasting emotions.
+    caption: "If a roofer shows up at your door uninvited, walk away. We come when YOU call."
+
+  - id: 4
+    name: proof-trust
+    duration: 4
+    role: |
+      Trust signals. Google Guaranteed badge, license #, years
+      in business, review count. This is the proof stack.
+    prompt_template: |
+      {style_anchor}. Clean motion graphic on white background:
+      trust badges animate in — Google Guaranteed logo, "{years_in_business}
+      years local", "{review_count} Google reviews", "Lic. #{license_number}",
+      "{city} owned & operated". Each badge pops in with a soft
+      chime. Professional, clean, fintech aesthetic.
+    caption: "{years_in_business} years local · {review_count} reviews · Lic. #{license_number}"
+
+  - id: 5
+    name: cta-inspection
+    duration: 3
+    role: |
+      Soft CTA. "Free inspection — booked online, on your timeline."
+      No pressure, no door-knocking.
+    prompt_template: |
+      {style_anchor}. Laptop on a kitchen counter showing online
+      booking page. Finger clicks "Book Free Inspection" button.
+      Soft window light. Clean UI, brand colors. Photorealistic,
+      warm, inviting.
+    caption: "Free inspection — booked online, on your timeline. Link in bio."
+
+audio:
+  mode: voiceover_required
+  voiceover_required: true
+  voiceover_script: |
+    Beat 1: "We don't knock on doors after storms. Here's why."
+    Beat 2: "Storm chasers cost Texas homeowners four billion dollars a year in fraud claims."
+    Beat 3: "If a roofer shows up at your door uninvited, walk away. We come when you call."
+    Beat 4: "{years_in_business} years local. {review_count} Google reviews. Lic. number {license_number}."
+    Beat 5: "Free inspection, booked online, on your timeline. Link in bio."
+  music_vibe: "trust-building — acoustic guitar + warm bass, local-business feel, NOT corporate"
+  music_file: music/trust-building-local-business.mp3
+  caption_style:
+    font: "Inter Bold"
+    size: 76
+    color: "white"
+    stroke_color: "black"
+    stroke_width: 6
+    position: "center-bottom"
+    margin_bottom: 260
+  sfx_cues:
+    - beat: 2
+      cue: "news-alert chime + low drone"
+    - beat: 3
+      cue: "door close + gentle chime"
+    - beat: 4
+      cue: "badge pop + approval chime per badge"
+    - beat: 5
+      cue: "soft mouse click"
+
+post_production:
+  apply_polish: true
+  polish_layers:
+    - L1
+    - L2   # Softer whoosh (-12dB)
+    - L3   # -14 LUFS
+
+compliance:
+  before_after_disclosure: not_applicable
+  contractor_license_overlay: required
+  state_license_overlay: required
+  aigc_disclosure_applied: required
+  review_substantiation: |
+    {review_count} must be actual Google review count. Do not
+    inflate. {years_in_business} must be verifiable.
+  fact_check_required: true
+
+distribution:
+  primary_platforms: ["facebook_feed", "instagram_reels", "youtube_shorts"]
+  notes: "Best for established roofers with 50+ reviews. Requires real local presence to substantiate. Do not run for new or out-of-state contractors."
+  hook_variants_required: 3
+  cpl_target_meta_form: "$40-120"
+
+style_anchors:
+  default_aesthetic_ref: "local-business authentic — real office, real owner, real reviews, no stock B-roll"
+
+example_instantiations:
+  - years_in_business: "23"
+    review_count: "847"
+    license_number: "RCAT-123456"
+    city: "Dallas"
+  - years_in_business: "17"
+    review_count: "612"
+    license_number: "CCC-98765"
+    city: "Tampa"
+  - years_in_business: "31"
+    review_count: "1,203"
+    license_number: "ROC-445566"
+    city: "Phoenix"
+
+ab_queue:
+  - hook: "We don't knock on doors after storms. Here's why."
+    model: veo3_1
+    duration: 6
+    notes: "control — contrarian positioning"
+  - hook: "Storm chasers cost homeowners $4B a year. We don't do that."
+    model: veo3_1
+    duration: 6
+    notes: "fraud-stat hook"
+  - hook: "{review_count} reviews. {years_in_business} years. Zero door-knocks."
+    model: seedance1_5
+    duration: 5
+    notes: "proof-stack hook"
+
+required_inputs:
+  - years_in_business: "actual years in business"
+  - review_count: "actual Google review count"
+  - license_number: "state roofing contractor license #"
+  - city: "local city for geo-targeting"
+
+notes_for_render:
+  - "Requires established local presence. New contractors cannot credibly run this framework."
+  - "Review count and years must be accurate. False claims = consumer-protection liability + review platform penalties."
+  - "The 'no door-knocker' promise must be actual company policy."
+  - "Best deployed pre-storm and post-storm as trust anchor."

@@ -1,0 +1,285 @@
+framework: electrical-arc-fault-explainer
+version: 0.1
+description: |
+  NEC 2023 AFCI authority ad. Educational + code-cited. 5 beats, 23s.
+  "If you think AFCI breakers are just for bedrooms, watch this." AFCI
+  expanded under NEC 2023 to ALL living rooms, bedrooms, hallways, family
+  rooms, sunrooms, closets, laundry, and finished basements — not just
+  bedrooms. Arc faults are the leading cause of residential fires (NFPA).
+  This is the authority-play framework: code knowledge = trust.
+
+  Use when: top-of-funnel awareness and mid-funnel consideration for
+  licensed electrical contractors in jurisdictions that have adopted
+  NEC 2023. Pairs with panel-upgrade framework — AFCI audit frequently
+  surfaces panel-upgrade need. Runs year-round.
+
+  Don't use for: clients in jurisdictions still on NEC 2020 (verify at
+  nfpa.org before citing NEC 2023 AFCI rooms). Do not use 30C angle —
+  that's electrical-ev-charger-install only.
+
+  COMPLIANCE CRITICAL: NEC 2023 AFCI room expansion is the authority
+  backbone of this ad. Misciting the code edition — especially in states
+  still on NEC 2020 — tanks credibility via comments. Jurisdiction caveat
+  is mandatory in the on-screen overlay (beat 2). 7 states still on
+  NEC 2020 as of 2026.
+
+source: notes/research-electrical-2026.md §3, §6.5, §9 + notes/electrical-TAKEAWAYS.md
+vertical: electrical
+sub_niche: arc-fault-safety
+ticket_tier: mid
+buyer_journey_phase: researching-to-considering
+default_aspect: "9:16"
+default_model: veo3_1
+default_duration: 6
+default_quality: basic
+
+# Variables to swap per render:
+#   {client_business_name}  — contractor name for the CTA beat
+#   {client_license_num}    — required overlay per electrical-license-overlay-checklist.md
+#   {state_abbr}            — for license overlay
+#   {nec_edition}           — "2023" or "2020" — must match jurisdiction
+#   {jurisdiction}          — state or county name for caveat overlay
+
+target_persona:
+  primary:
+    age_range: "35-65"
+    description: "Safety-conscious homeowner or one that received an inspection report flagging AFCI gaps in a bedroom or finished basement"
+    trigger: "home inspection flagged AFCI gaps; heard about arc faults after a neighbor had a fire; buying an older home with original wiring"
+    primary_block: "confusion about what AFCI actually does + 'my house is fine — I have smoke detectors' complacency"
+    decision_lag: "2-8 weeks once the code gap is made real"
+    jtbd: "Protect my house from the thing I didn't know was a risk — safety-driven, not aspirational"
+  secondary:
+    age_range: "28-45"
+    description: "Home buyer doing pre-purchase due diligence who got a home inspection report with electrical notes"
+    trigger: "'recommend AFCI evaluation' flag in the inspection report"
+
+beats:
+  - id: 1
+    name: hook-afci-myth-bust
+    duration: 3
+    role: |
+      Pattern interrupt. Lead with the AFCI breaker in hand — not face-to-cam
+      without a prop. The hook reframes a widespread misconception: "If you
+      think AFCI breakers are just for bedrooms, watch this." This is the
+      authority play — the electrician knows something the viewer doesn't.
+      Do not start with "Hey guys." Start mid-thought.
+    prompt_template: |
+      {style_anchor}. Direct-to-camera close-up of a licensed electrician
+      in a clean branded uniform, holding a white-button AFCI breaker up
+      toward the camera — the TEST button and "AFCI" label clearly visible.
+      Background: a residential panel open behind them, organized wiring
+      visible. Slight raised eyebrow, calm and confident. Voiceover:
+      "If you think AFCI breakers are just for bedrooms — watch this."
+      Caption animates word-by-word. Tungsten work-light, naturalistic
+      film grain, shallow depth of field on the breaker. Photorealistic
+      documentary style.
+    caption: "If you think AFCI breakers are just for bedrooms, watch this."
+    onscreen_text: "AFCI — not just bedrooms anymore"
+
+  - id: 2
+    name: context-nec-2023-expansion
+    duration: 5
+    role: |
+      The authority reveal. NEC 2023 expanded AFCI to cover ALL of these
+      rooms — list them on-screen one by one with checkmarks as each room's
+      B-roll plays. Code citation on-screen adds 20-30% engagement vs.
+      uncited claims. Include the jurisdiction caveat in small text at the
+      bottom of this beat — mandatory.
+    prompt_template: |
+      {style_anchor}. Clean motion graphic on a dark background with brand-
+      color accents. Header text: "NEC 2023 — AFCI Required In:" Rooms
+      animate in with green checkmarks, one per second, each with a brief
+      one-second B-roll clip of that room behind the overlay:
+      "Kitchens ✓" — kitchen B-roll; "Family rooms ✓" — family room;
+      "Hallways ✓" — hallway; "Sunrooms ✓" — sunroom; "Closets ✓" —
+      walk-in closet; "Laundry rooms ✓" — laundry room; "Finished
+      basements ✓" — finished basement. Small caveat text at bottom:
+      "Verify your state's NEC edition at nfpa.org — 7 states on NEC 2020."
+      Voiceover: "Under NEC 2023, AFCI is now required in kitchens, family
+      rooms, hallways, sunrooms, closets, laundry rooms, and finished
+      basements — not just bedrooms." Professional educational aesthetic.
+    caption: "NEC 2023: AFCI required in kitchens, family rooms, hallways, sunrooms, closets, laundry, finished basements."
+    onscreen_text: "Verify NEC edition: nfpa.org · 7 states still on NEC 2020"
+
+  - id: 3
+    name: danger-reveal-arc-fault-science
+    duration: 8
+    role: |
+      The danger reveal. Arc faults are the leading cause of residential
+      fires per NFPA — cite the source on-screen. Show what an arc fault
+      actually looks like (macro spark, safe/controlled). Thermal imaging
+      of loose connection heat-buildup = the visual that converts fence-
+      sitters. This is what justifies the entire ad.
+    prompt_template: |
+      {style_anchor}. Slow-motion macro close-up of two copper wire ends
+      with a tiny blue-white electrical arc visible between them — safe,
+      controlled, laboratory context (NOT a burning house). Hold for two
+      seconds. Cut to a thermal imaging camera view showing heat buildup
+      in red and orange at a loose wire connection behind an outlet
+      escutcheon — clearly not visible to the naked eye. Cut to clean
+      on-screen statistic text: "Arc faults cause 51,000 home fires per
+      year (NFPA)." Then secondary line: "AFCI breakers detect them
+      before ignition." Voiceover: "An arc fault is an unintended
+      electrical discharge that generates heat. You can't see it, hear it,
+      or smell it until it's too late. AFCI breakers detect the unique
+      electrical signature before the fire starts." Photorealistic
+      scientific visualization, not gratuitous.
+    caption: "Arc faults: 51,000 home fires/year (NFPA). AFCI detects them before ignition."
+    onscreen_text: "Source: NFPA — arc faults = leading cause of residential electrical fires"
+
+  - id: 4
+    name: proof-install-demo
+    duration: 4
+    role: |
+      Show the fix. Electrician upgrading a standard breaker to an AFCI
+      breaker — the entire swap takes 15 minutes per breaker. The TEST
+      button press confirming function is the trust-builder. Make the
+      install look clean and organized — the panel interior should be
+      tidy, labeled, professionally done.
+    prompt_template: |
+      {style_anchor}. Close-up montage of electrician's gloved hands:
+      (1) removing a standard single-pole breaker from a clean panel,
+      (2) snapping in a new AFCI breaker — white TEST button clearly
+      visible, "AFCI" label legible, (3) pressing the TEST button —
+      breaker trips cleanly with a click, confirming arc-fault detection
+      circuit is active, (4) resetting the breaker. Panel interior is
+      organized, circuit labels printed and legible, permit tag visible
+      on the panel door. On-screen text: "15 minutes per breaker."
+      Voiceover: "A retrofit AFCI breaker swap takes about fifteen
+      minutes. We test every one before we leave." Work-light, macro
+      lens, photorealistic.
+    caption: "15-minute per-breaker retrofit. Tested before we leave."
+    onscreen_text: "Existing panel · existing wiring · no rewire required"
+
+  - id: 5
+    name: cta-free-audit
+    duration: 3
+    role: |
+      Soft CTA. "Free AFCI audit" is the offer — not a sale. The audit
+      surfaces the gap and creates the lead. Keep it educational in tone:
+      "We'll check your panel against NEC 2023 — no obligation." Include
+      state license # overlay. This pairs well with the panel-upgrade
+      framework as the AFCI audit often surfaces a panel-upgrade need.
+    prompt_template: |
+      {style_anchor}. Electrician at a front door with a clipboard and
+      shoe covers on, slight friendly smile, homeowner visible in the
+      background opening the door. Clean residential exterior, soft
+      natural light. Voiceover: "Comment AFCI for your free audit.
+      We'll check your panel against NEC 2023 — no obligation.
+      {client_business_name}." Logo bug bottom-right. State license #
+      small text bottom-left: "{state_abbr} License #{client_license_num}".
+      Photorealistic documentary warmth.
+    caption: "Free AFCI audit. Comment 'AFCI' to book. ↓"
+    onscreen_text: "{client_business_name} · {state_abbr} License #{client_license_num}"
+
+default_style_anchor: |
+  Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal
+  documentary feel. Vertical 9:16 framing. Warm natural light during day,
+  tungsten work-light for interior B-roll. Conversational, no "Hey guys" openers.
+
+audio:
+  mode: voiceover_plus_subtle_music
+  music_vibe: "authoritative but accessible — low strings + subtle piano, educational documentary pace. Voiceover must dominate."
+  caption_style:
+    font: "Helvetica Bold"
+    size: 72
+    color: "white"
+    stroke_color: "black"
+    stroke_width: 6
+    position: "center-bottom"
+    margin_bottom: 240
+    pop_on_word: true
+  sfx_cues:
+    - beat: 1
+      cue: "soft breaker click at the end of the hook"
+    - beat: 2
+      cue: "gentle checkmark pop per room — quiet, not cartoonish"
+    - beat: 3
+      cue: "brief electric arc snap + thermal camera beep"
+    - beat: 4
+      cue: "breaker snap-in click + TEST trip click + reset click"
+
+post_production:
+  apply_polish: true
+  polish_layers:
+    - L1
+    - L2   # softer whoosh (-12dB) — explainer tone
+    - L3   # -14 LUFS
+
+compliance:
+  ai_disclosure_required: true
+  fact_check_required: true
+  state_license_overlay: required
+  NEC_jurisdiction_caveat: required   # HARD REQUIREMENT — 7 states still on NEC 2020; must appear in beat 2 overlay
+  nfpa_source_attribution: required   # "Arc faults cause 51,000 home fires/year" must cite NFPA on-screen
+  generac_trademark_block: enforced
+  no_medical_claims: enforced
+  aigc_disclosure_applied: required
+  educational_content_safe_harbor: applies
+  meta_mars_review_before_paid: required
+
+distribution:
+  primary_platforms: ["facebook_feed", "instagram_reels", "tiktok", "youtube_shorts"]
+  optimization_target: "lead form submits + comment keyword AFCI"
+  cpl_target_meta_form: "$30-70"
+  cpl_target_google_search: "$80-180"
+  hook_variants_required: 4
+  notes: "Run year-round — code-compliance content is evergreen. Pair with panel-upgrade framework: 'Your AFCI audit showed you need a panel upgrade — here's why and what it costs.'"
+
+example_instantiations:
+  california_nec2023:
+    state_abbr: "CA"
+    client_business_name: "Golden State Electric"
+    client_license_num: "CA C-10 #556677"
+    nec_edition: "2023"
+    jurisdiction: "California"
+    target_personas:
+      - "LA homeowner who got a 4-point inspection flag for bedroom-only AFCI"
+      - "Bay Area home buyer doing pre-purchase electrical due diligence"
+
+  florida_nec2023:
+    state_abbr: "FL"
+    client_business_name: "Sunshine Code Electric"
+    client_license_num: "FL EC-13008877"
+    nec_edition: "2023"
+    jurisdiction: "Florida"
+    target_personas:
+      - "Tampa homeowner listing their house who needs to pass a 4-point inspection"
+      - "First-time buyer closing on a 1990s-era home in Sarasota"
+
+  texas_nec2020:
+    state_abbr: "TX"
+    client_business_name: "Lone Star Electric Safety"
+    client_license_num: "TDLR ME-33445"
+    nec_edition: "2020"
+    jurisdiction: "Texas (NEC 2020)"
+    target_personas:
+      - "Houston homeowner whose inspector flagged a bedroom without AFCI"
+    notes: "TX on NEC 2020 — beat 2 must say 'NEC 2020' not 'NEC 2023'. AFCI bedroom requirement IS in NEC 2020; the expanded room list is NEC 2023. Adjust voiceover accordingly."
+
+notes_for_render:
+  - "MUST verify jurisdiction's NEC edition before citing — 7 states on NEC 2020 in 2026"
+  - "Jurisdiction caveat overlay in beat 2 is mandatory — its absence is a compliance gap"
+  - "NEC code citation on-screen adds 20-30% engagement vs. uncited claims"
+  - "Arc fault spark footage must be safe/controlled — never show actual house fires"
+  - "NFPA statistic must be attributed on-screen: '51,000 home fires/year (NFPA)'"
+  - "Pair with panel-upgrade framework: AFCI audit commonly surfaces 100A → 200A need"
+  - "Comment DM responder for 'AFCI' keyword must be active before publishing"
+
+ab_queue:
+  - hook: "If you think AFCI breakers are just for bedrooms, watch this."
+    model: veo3_1
+    duration: 8
+    notes: "control — myth-bust hook"
+  - hook: "NEC 2023 just expanded AFCI to 6 more rooms in your house."
+    model: veo3_1
+    duration: 6
+    notes: "code-change news-peg hook"
+  - hook: "This 15-minute install is the leading prevention for residential fires."
+    model: seedance1_5
+    duration: 6
+    notes: "prevention-framing hook — NFPA stat anchor"
+  - hook: "Is your panel still bedroom-only AFCI? That's now a code violation."
+    model: veo3_1
+    duration: 6
+    notes: "compliance-urgency hook — triggers inspection anxiety"

@@ -1,0 +1,266 @@
+framework: hvac-maintenance-contract
+version: "1.0"
+description: |
+  Annual membership offer ad. THE white-space framework for HVAC. Maintenance
+  contracts carry the highest LTV-to-CAC ratio of any HVAC sub-niche with near-zero
+  creative saturation — almost no contractor runs dedicated membership ads. They sell
+  it at the truck and leave the highest-LTV play empty. Targets Persona C
+  (maintenance-lapper) and post-emergency retargeting audiences. 12-25% of repair
+  customers convert to membership post-touchpoint; member homes show 40-60% fewer
+  emergency calls. Without membership conversion, paid HVAC doesn't achieve positive
+  LTV at scale. Build this framework first for every HVAC client.
+
+vertical: hvac
+sub_niche: maintenance-contract
+ticket_tier: low
+buyer_journey_phase: planning
+default_aspect: "9:16"
+default_model: veo3_1
+default_duration: 6
+default_quality: high
+
+target_persona:
+  primary:
+    age_range: "35-65"
+    description: "Homeowner who had an HVAC touchpoint in the last 90 days OR pre-season anxiety buyer"
+    trigger: "Neighbor's system died, heat wave forecast, vacation coming, skipped last tune-up"
+    primary_block: "Forgetting to schedule + perceived low value of maintenance ('it's running fine')"
+    decision_speed: "1-2 weeks"
+    ltv_note: "Membership LTV: $250/yr × 4-yr avg retention + 8-18% repair-upsell rate = strongest LTV/CAC in HVAC"
+  secondary:
+    age_range: "30-55"
+    description: "Recent emergency-repair customer — retarget within 48-72h of completed repair visit"
+    trigger: "Just paid for an emergency repair; now open to 'never again' message"
+    conversion_rate: "12-25% post-repair touchpoint conversion to membership"
+
+beats:
+  - id: 1
+    name: hook-price-simplicity
+    duration: 3
+    role: |
+      Lead with the membership price and value proposition in one sentence.
+      Simple, bold, no fluff. "$19/month. Two visits a year. We call you."
+      This is the white-space offer almost no HVAC contractor runs as
+      a dedicated ad. Typography-led beat with motion graphic immediacy.
+      "We call you" is the insight — it removes the homeowner's effort entirely.
+    prompt_template: |
+      Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal
+      documentary feel. Vertical 9:16 framing. Warm natural light during day,
+      tungsten work-light for interior B-roll. Conversational, no "Hey guys" openers.
+      Bold typographic motion graphic on a deep charcoal background with subtle warm
+      undertone — not cold corporate black. Large white serif-weight number
+      "${monthly_price}" drops into frame first, followed by "/month" in a lighter
+      weight. Then two lines animate in beneath with a subtle whoosh each: "Two visits
+      a year." then "We call you." Brand accent color underlines the final phrase.
+      The frame holds for a half-beat — the simplicity is the message. Clean,
+      premium, not fussy. High contrast, legible on a phone screen in sunlight.
+    caption: "${monthly_price}/month. Two visits a year. We call you."
+    onscreen_text: "${monthly_price}/mo · 2 visits/yr · We call you"
+
+  - id: 2
+    name: contrast-the-alternative
+    duration: 5
+    role: |
+      Contrast what happens without a membership: most homeowners forget
+      tune-ups and pay for it in July. Split frame — neglected unit on the
+      left, serviced unit on the right. Data on-screen: "40-60% more emergency
+      calls." This is not fear-mongering — it's calibrated truth.
+    prompt_template: |
+      Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal
+      documentary feel. Vertical 9:16 framing. Warm natural light during day,
+      tungsten work-light for interior B-roll. Conversational, no "Hey guys" openers.
+      Split vertical frame. Left half: an outdoor AC condenser unit covered in a
+      winter's worth of cottonwood fuzz and debris, side panel slightly askew,
+      the refrigerant lines showing wear — a macro lens reveals the dirty coil fins
+      clogged and bent. The visual language is neglect without being alarmist.
+      Right half: the same model condenser, clean, coils clear, panels properly
+      seated, a small maintenance inspection sticker from the current year visible
+      on the access panel. Between the two frames, a diagonal split line. On-screen
+      text overlay at center: "40-60% more emergency calls without regular tune-ups."
+      Photorealistic, shallow DOF, documentary comparison.
+    caption: "Most homeowners forget tune-ups → 40-60% more emergency calls."
+    onscreen_text: "No membership → 40-60% more emergencies"
+
+  - id: 3
+    name: demo-value-stack
+    duration: 8
+    role: |
+      The value-stack beat. Show what's included — not as a list of features
+      but as a branded membership card or app screen with animated checkmarks.
+      Each checkmark hits with a small pop. Priority scheduling is the emotional
+      differentiator: when July hits, they don't wait.
+    prompt_template: |
+      Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal
+      documentary feel. Vertical 9:16 framing. Warm natural light during day,
+      tungsten work-light for interior B-roll. Conversational, no "Hey guys" openers.
+      Close-up of a clean branded membership card lying on a warm wood desk, held
+      slightly angled by a hand, soft afternoon window light casting a gentle
+      reflection off the card surface. Above the card, a motion-graphic checklist
+      overlay animates in — each item appearing with a satisfying soft pop:
+      "Spring A/C Tune-Up ✓" — "Fall Heating Tune-Up ✓" — "Priority Scheduling
+      (no waiting in July) ✓" — "15% Off All Repairs ✓" — "No After-Hours
+      Surcharges ✓". Each checkmark is the brand accent color. The card design is
+      clean and premium — membership feels like a good decision, not a coupon.
+      Photorealistic + motion-graphic hybrid.
+    caption: "Spring tune-up · Fall tune-up · Priority scheduling · 15% off repairs · No surcharges."
+    onscreen_text: |
+      Spring A/C Tune-Up ✓
+      Fall Heating Tune-Up ✓
+      Priority Scheduling ✓
+      15% Off Repairs ✓
+      No After-Hours Surcharges ✓
+
+  - id: 4
+    name: proof-catch-moment
+    duration: 4
+    role: |
+      Real proof beat. "We caught a $4,000 issue with a $19 visit." Specific,
+      believable, high-stakes. Shows the membership pays for itself in one
+      visit. Technician and homeowner looking at the component together — this
+      is the "trusted advisor" moment that drives the membership close.
+    prompt_template: |
+      Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal
+      documentary feel. Vertical 9:16 framing. Warm natural light during day,
+      tungsten work-light for interior B-roll. Conversational, no "Hey guys" openers.
+      Medium shot of an HVAC technician crouching next to an open furnace panel
+      in a utility room or basement, work-light clipped to the cabinet above.
+      A homeowner (40s) crouches beside them, both looking at a cracked heat
+      exchanger — the technician points to the crack with a gloved finger, the
+      homeowner's expression shifts from neutral to concerned recognition.
+      This is not a horror-show visual — it's the calm "I'm glad we found this"
+      moment. On-screen text overlay: "Caught a ${catch_amount} issue. During a
+      ${monthly_price}/month membership visit." Small subtitle: "Cracked heat
+      exchangers leak CO — not something to miss." Photorealistic, tungsten
+      work-light atmosphere, documentary intimacy.
+    caption: "We caught a ${catch_amount} issue with a ${monthly_price} membership visit."
+    onscreen_text: "${catch_amount} issue caught · ${monthly_price}/mo membership"
+
+  - id: 5
+    name: cta-lock-slot
+    duration: 3
+    role: |
+      Low-friction CTA. "Lock your slot — link in bio. Cancel anytime."
+      Removes the commitment anxiety. The scarcity is light: "slots fill
+      before summer" is real and verifiable. Link in bio drives to a
+      simple membership signup page, not a phone number — this persona
+      fills forms.
+    prompt_template: |
+      Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal
+      documentary feel. Vertical 9:16 framing. Warm natural light during day,
+      tungsten work-light for interior B-roll. Conversational, no "Hey guys" openers.
+      A tablet resting on a clean kitchen counter shows the membership enrollment
+      page — a simple form with a "Join for ${monthly_price}/month" button visible.
+      A hand reaches in from the right and hovers over the button. Soft late-
+      afternoon window light falls across the counter surface, catching the tablet
+      glass edge in a thin rim of warmth. Brand logo subtly visible in the tablet's
+      browser tab. On-screen text overlay: "Lock your slot. Cancel anytime."
+      Contractor license number in small clean type at the bottom of frame.
+      Photorealistic, inviting, no pressure.
+    caption: "Lock your slot. Cancel anytime. Link in bio."
+    onscreen_text: "Join for ${monthly_price}/mo · Cancel anytime · Lic. {license_number}"
+
+default_style_anchor: |
+  Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal
+  documentary feel. Vertical 9:16 framing. Warm natural light during day,
+  tungsten work-light for interior B-roll. Conversational, no "Hey guys" openers.
+
+audio:
+  mode: voiceover_required
+  voiceover_required: true
+  voiceover_script: |
+    Beat 1: "{monthly_price} a month. Two visits a year. We call you."
+    Beat 2: "Most homeowners forget tune-ups. That leads to 40 to 60 percent more emergency calls."
+    Beat 3: "Spring tune-up. Fall tune-up. Priority scheduling. 15 percent off repairs. No after-hours surcharges."
+    Beat 4: "We caught a {catch_amount} dollar issue during a {monthly_price} dollar membership visit."
+    Beat 5: "Lock your slot. Cancel anytime. Link in bio."
+  music_vibe: "warm hopeful instrumental — acoustic guitar + light piano, reassuring, NOT salesy or urgent"
+  music_file: music/warm-hopeful-acoustic.mp3
+  caption_style:
+    font: "Inter Bold"
+    size: 76
+    color: "white"
+    stroke_color: "black"
+    stroke_width: 6
+    position: "center-bottom"
+    margin_bottom: 260
+  sfx_cues:
+    - beat: 1
+      cue: "each text line drops in with a subtle soft pop — not a bang, a tap"
+    - beat: 2
+      cue: "soft error-tone on dirty unit side; clean chime on serviced unit side"
+    - beat: 3
+      cue: "gentle satisfying pop on each checkmark animate-in"
+    - beat: 4
+      cue: "technician tap on cracked component — subtle metallic clink"
+    - beat: 5
+      cue: "warm chime as hand hovers over the Join button"
+
+post_production:
+  apply_polish: true
+  polish_layers:
+    - L1
+    - L2   # Whoosh softer (-12dB) — educational soft-sell tone
+    - L3   # -14 LUFS
+
+compliance:
+  ai_disclosure_required: true
+  fact_check_required: true          # "40-60% fewer emergency calls" must cite real industry data (BDR, ServiceTitan) or client's own records
+  state_license_overlay: required    # License number in caption + on-screen — required on all HVAC ads
+  membership_terms_review: required  # "Cancel anytime" claim must match actual membership contract terms
+  aigc_disclosure_applied: required
+  no_medical_claims: not_applicable
+  membership_price_accuracy: required  # {monthly_price} must exactly match the actual membership price offered
+  catch_amount_substantiation: required  # {catch_amount} must come from actual service record — do not invent
+
+distribution:
+  primary_platforms: ["facebook_feed", "instagram_reels", "tiktok", "youtube_shorts"]
+  notes: |
+    Build retargeting audience of all emergency-repair leads from last 90 days
+    before launching cold traffic. Post-repair retargeting converts at 12-25%.
+    Cold traffic converts lower (~3-5%) but builds the member base over time.
+    Run pre-season Q2 (April-May) and Q4 (October) for cold awareness.
+    This is the highest-LTV framework — always on, always retargeting.
+  hook_variants_required: 4
+  cpl_target_meta_form: "$20-50"
+  optimization_target: "membership signups"
+  ltv_note: "Membership LTV calculation: ($monthly_price × 12 × 4yr retention) + (repair upsell at 15% off) + (replacement referral) = 6:1+ LTV:CAC when paired with emergency retargeting"
+
+example_instantiations:
+  - name: "Entry-tier $19/month — Mid-market contractor"
+    variables:
+      monthly_price: "19"
+      catch_amount: "4,000"
+      license_number: "CO-HVAC-XXXXXX"
+    beat_1_caption: "$19/month. Two visits a year. We call you."
+    beat_4_caption: "We caught a $4,000 issue with a $19 membership visit."
+    beat_5_onscreen: "Join for $19/mo · Cancel anytime · Lic. CO-HVAC-XXXXXX"
+    notes: "Lowest entry point — maximizes conversion rate. Best for retargeting emergency leads within 48h."
+
+  - name: "Mid-tier $24/month — Premium market with extra perks"
+    variables:
+      monthly_price: "24"
+      catch_amount: "3,200"
+      license_number: "TX-HVAC-XXXXXX"
+    beat_1_caption: "$24/month. Two visits a year. We call you."
+    beat_4_caption: "We caught a $3,200 issue with a $24 membership visit."
+    beat_5_onscreen: "Join for $24/mo · Cancel anytime · Lic. TX-HVAC-XXXXXX"
+    notes: "Mid-tier — test against $19 tier for LTV uplift vs. conversion rate trade-off"
+
+  - name: "Premium $29/month — White-glove market with filter delivery"
+    variables:
+      monthly_price: "29"
+      catch_amount: "5,100"
+      license_number: "MA-CSL-XXXXXX"
+    beat_1_caption: "$29/month. Two visits a year. Filters delivered. We call you."
+    beat_4_caption: "We caught a $5,100 cracked heat exchanger on a $29 membership visit."
+    beat_5_onscreen: "Join for $29/mo · Cancel anytime · Lic. MA-CSL-XXXXXX"
+    notes: "Premium tier — add filter delivery to beat 1 for differentiation. Massachusetts market skews premium."
+
+notes_for_render:
+  - "This is the FIRST framework to build for every HVAC client. Highest LTV-to-CAC. Near-zero saturation."
+  - "Build the retargeting audience from emergency-repair leads BEFORE launching cold traffic. Post-repair 12-25% conversion is the easy win."
+  - "'Cancel anytime' must match the actual membership contract. If there's a minimum term, say so — honesty here avoids chargebacks."
+  - "{catch_amount} must come from an actual service record — verify with client. Invented numbers destroy trust when challenged in comments."
+  - "Beat 3 value stack: if client membership doesn't include all listed perks, remove those lines before rendering"
+  - "Cracked heat exchanger in beat 4 is a carbon monoxide risk — this is a real safety story, not manufactured fear"
+  - "Proof-led hook variant: 'We caught a $4,000 issue with a $19 membership visit.' on seedance1_5 6s as render #5"

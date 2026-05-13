@@ -1,0 +1,117 @@
+framework: product-demo
+version: 0.1
+description: |
+  TikTok 2026 winner pattern: PAYOFF FIRST, context after. The opposite of
+  story arcs. The first 3 seconds show the product working / the result —
+  not setup. The brain decides "is this worth watching?" by frame 3, and
+  the answer must be "yes, that thing on screen is amazing".
+
+  Why this beats PAS for some niches: PAS earns trust beat-by-beat over 30s.
+  Product-Demo gambles everything on the first 3s. Works when:
+    - The product's RESULT is visually impressive on its own (cool, satisfying,
+      surprising) — e.g. self-cleaning surface, instant-fold furniture,
+      time-lapse compression
+    - The buyer is curious-led, not pain-led
+    - You've already proven via PAS that the product solves a known pain
+
+  Don't use for: complex services, narrative storytelling, character-driven content.
+default_aspect: "9:16"
+default_model: veo3_1
+default_duration: 4  # CRUCIAL — payoff lives in seconds 0-3
+default_quality: high
+
+intended_use: ad
+recommended_platforms: [tiktok, instagram_reels, youtube_shorts]
+ai_disclosure_required: true
+
+beats:
+  - id: 1
+    name: payoff
+    pas_phase: solution  # treats the demo itself as the solution
+    duration: 4
+    role: "THE PAYOFF. Show the product doing its thing in the FIRST 3 SECONDS. No setup, no pain, no character. Just the moment of result."
+    prompt_template: |
+      {style_anchor}. Tight macro of {product} mid-action — the moment that proves it works. Action visible from frame 0. {motion_hint}. Locked-off camera or extremely slow micro-push so the product motion is the entire visual interest.
+    caption: "{payoff_caption}"
+    notes: |
+      The shot must be self-evident. If the viewer needs context to understand
+      what's happening, this framework fails. Examples:
+        - Time-lapse: paint applied to a wall, dries in 0.5s on screen
+        - Reveal: hand wipes a surface; before-state on left, after on right
+        - Mechanism: cross-section showing the inside doing its thing
+        - Compression: a 2-hour install compressed into 4s
+
+  - id: 2
+    name: detail
+    pas_phase: proof
+    duration: 4
+    role: "Macro detail of WHY it works. The mechanism, the texture, the engineering choice. Pulls the curious viewer one layer deeper."
+    prompt_template: |
+      {style_anchor}. Extreme macro on the surface/mechanism/material that makes the payoff possible. Lighting reveals texture. Subject fills frame.
+    caption: "{detail_caption}"
+    notes: |
+      This beat earns the click for the viewer who's intrigued by beat 1.
+      Show what their eye couldn't see at normal scale.
+
+  - id: 3
+    name: scale
+    pas_phase: proof
+    duration: 6
+    role: "Pull back to show the result IN CONTEXT. Now the viewer sees the impact at room/space/life scale."
+    prompt_template: |
+      {style_anchor}. Wide shot of the result in its real-world setting. Where the product LIVES — on a counter, in a kitchen, on a wall, in a bag. Natural light, lived-in framing.
+    caption: "{scale_caption}"
+    notes: |
+      This is the "I can see this in my own life" beat. Don't over-style it.
+      Slightly imperfect setting > perfect studio.
+
+  - id: 4
+    name: cta
+    pas_phase: cta
+    duration: 4
+    role: "Single CTA. Same rules as PAS — specific, low-friction, platform-appropriate."
+    prompt_template: |
+      {style_anchor}. Calm hero framing of the product. Slight slow push-in or locked-off. Caption-friendly composition.
+    caption: "{cta_caption}"
+
+audio:
+  mode: subtitles_plus_music
+  music_vibe: "kinetic, beat-led, modern. ASMR-able sound effects on beat 1 (the payoff moment) often outperform music for the first 1.5s — silence-then-pop is the 2026 pattern."
+  music_file: music/product-demo-kinetic.mp3
+  caption_style:
+    font: "Helvetica Bold"
+    size: 64
+    color: "white"
+    stroke_color: "black"
+    stroke_width: 5
+    position: "center-bottom"
+    margin_bottom: 240
+
+niches_this_works_for:
+  - kitchen-remodel (cabinet finish reveal, countertop installs)
+  - tech / gadgets (mechanism reveal, time-lapse)
+  - home-cleaning (before/after)
+  - dental (self-cleaning, alignment time-lapse)
+  - skincare (texture macro, results time-lapse)
+  - SaaS (product UI in motion — only if motion is genuinely impressive)
+
+niches_this_does_not_work_for:
+  - service businesses with no visible "product moment" (legal, consulting)
+  - narrative-led brands (storytelling > demo)
+  - high-trust complex sales (need PAS or transformation)
+
+example_filled_in:
+  niche: cabinet-maker
+  shotlist:
+    beat_1_payoff:
+      caption: "Watch what 80 hours of restoration looks like in 4 seconds."
+      prompt: "Cinematic 35mm, photoreal documentary feel. Vertical 9:16. Tight macro on a single cabinet door, time-lapse compression: yellowed/chipped finish at frame 0 transforms via accelerated buffing motion to glowing oak grain by frame 3.5. Hand visible, motion-blurred. Warm tungsten work light, dust particles drifting."
+    beat_2_detail:
+      caption: "The original UV seal stays intact — that's why it lasts 30 years."
+      prompt: "Cinematic 35mm. Extreme macro on oak grain surface, shallow DOF, soft cloth visible at frame edge applying oil. The wood grain catches light, oil glistening between the ridges."
+    beat_3_scale:
+      caption: "All 47 cabinets restored — kitchen value up $47K."
+      prompt: "Cinematic 35mm. Wide hero shot of the finished kitchen at golden hour, lived-in feel — fruit bowl on counter, single coffee mug. Restored oak cabinets fill the upper third of frame."
+    beat_4_cta:
+      caption: 'Save this for your next quote.'
+      prompt: "Cinematic 35mm. Slow push-in on a restored oak cabinet door, soft natural window light, hero framing."

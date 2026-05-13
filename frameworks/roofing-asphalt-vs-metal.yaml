@@ -1,0 +1,300 @@
+framework: roofing-asphalt-vs-metal
+version: 0.1
+description: |
+  First-person material-comparison head-to-head. "I'm a roofer. Here's the honest
+  answer to 'asphalt or metal' — and which one I put on my own house." Polarizing
+  format drives comments from both camps. Targets voluntary-replacement researchers
+  (6-18 month deliberate funnel) and premium-upgrade considerers (metal/solar/FORTIFIED).
+
+  Why it works: Polarizing comparisons force comment engagement — metal fans and asphalt
+  fans both show up. The "what I put on MY house" reveal is the authority credibility
+  spike — a roofer walking the talk out-converts any testimonial. Lifetime cost math
+  reframes the premium from "expensive" to "smarter over 30 years."
+
+  FORTIFIED + Class 4 insurance discount angle is the 2026 white space — up to 35%
+  premium reduction in AL/MS/FL, up to 52% wind-portion savings in LA, and most
+  roofers aren't talking about it yet.
+
+  Funnel: Voluntary aging (primary) + premium metal/solar upgrade (secondary).
+  Hook pattern: authority + polarizing comparison + ROI math.
+
+  Source: notes/research-roofing-2026.md §3C, §5a, §5b, §7E; notes/roofing-TAKEAWAYS.md
+
+vertical: roofing
+sub_niche: material-comparison
+sub_funnel: voluntary-aging         # primary; also metal-upgrade
+buyer_journey_phase: comparing      # 6-18 months into research
+ticket_tier: mid-high               # asphalt $9-16K, metal $25-40K, solar $45-75K
+geographic_fit: all                 # hail-belt extra relevant for Class 4 discount angle
+default_aspect: "9:16"
+default_model: veo3_1
+default_duration: 8
+default_quality: basic
+
+# Variables to swap per render:
+#   {roofer_name}         — "I'm [Name]" (first-person authority)
+#   {city}                — for price localization
+#   {asphalt_cost}        — e.g. "$14,000"
+#   {metal_cost}          — e.g. "$32,000"
+#   {asphalt_lifespan}    — "20-25 years"
+#   {metal_lifespan}      — "50+ years"
+#   {breakeven_years}     — "~17 years" (metal break-even math)
+#   {insurance_state}     — for FORTIFIED / Class 4 discount mention
+#   {insurance_discount}  — "up to 35%" (state-specific)
+#   {cta_keyword}         — "ROI" or "METAL" for DM-responder trigger
+
+target_persona:
+  primary:
+    age_range: "38-65"
+    description: "Homeowner with a 15-22 year old roof who is actively comparing replacement options. Has likely already gotten 1-2 quotes and is Googling the long-term math."
+    trigger: "Insurance renewal just came (saw the premium); or roofer during inspection mentioned metal as an upgrade; or neighbor just got metal."
+    primary_block: "Metal sticker shock — '$32K vs $14K, seems obvious which one to pick'"
+    search_intent: "'asphalt vs metal roof' / 'is metal roof worth it' / 'how long does asphalt roof last'"
+  secondary:
+    age_range: "35-55"
+    description: "Homeowner in hail-belt who just got hit and is deciding whether to upgrade while the insurance is paying for tear-off anyway"
+    trigger: "Hail event + existing roof 15+ years old — upgrade window"
+
+beats:
+  - id: 1
+    name: hook-authority-polarizing
+    duration: 3
+    role: |
+      First-person authority opener — "I'm a roofer" signals insider knowledge.
+      Immediately tease the reveal ("what I put on MY house") — creates curiosity gap.
+      Polarizing so both asphalt AND metal camps lean in. No "Hey guys."
+    prompt_template: |
+      {style_anchor}. Direct-to-camera tight medium close-up. Contractor in work attire
+      (clean, professional — not a sales shirt). Behind: a roof edge or truck.
+      Confident delivery, slight smile. No text animation competing — this beat is all face.
+    caption: "I'm a roofer. Honest answer to 'asphalt or metal' — and what I put on my own house."
+    onscreen_text: "Asphalt vs Metal — honest roofer answer"
+
+  - id: 2
+    name: asphalt-case
+    duration: 5
+    role: |
+      Make the fair case for asphalt first. Specific prices, specific lifespan. "Every
+      roofer installs it. Easy to get repaired. Lower upfront cost." Don't strawman it —
+      the viewer who is leaning asphalt needs to feel heard before the pivot.
+    prompt_template: |
+      {style_anchor}. Close-up B-roll of asphalt shingles being laid — installer's
+      hands setting a shingle strip with a nail gun. Good craftsmanship, warm light.
+      Cut to a finished asphalt roof from a moderate angle (not telephoto — no before/after
+      angle mismatch). Price overlay animates: "{asphalt_cost}".
+    caption: "Asphalt: {asphalt_cost} on a 30-square roof. Lasts {asphalt_lifespan}. Every roofer installs it. Easy."
+    onscreen_text: "Asphalt: {asphalt_cost} | {asphalt_lifespan}"
+
+  - id: 3
+    name: metal-case-with-roi-math
+    duration: 5
+    role: |
+      Make the case for metal with specific ROI math. 50+ year lifespan + insurance
+      discount math is the frame nobody is using. "Half the insurance premium in
+      hail country" is the hook within this beat.
+      FORTIFIED / Class 4 reference is the white-space 2026 play.
+    prompt_template: |
+      {style_anchor}. Close-up of standing-seam metal panels being clicked into place
+      on a roof — satisfying mechanical lock. Pull back to reveal a completed metal
+      roof with dramatic ridgeline. Price overlay: "{metal_cost}". Then animate a
+      simple ROI calculation: 50+ years / half the insurance cost in hail country.
+    caption: "Metal: {metal_cost}. Lasts 50+ years. Class 4 hail-rated — up to {insurance_discount} off your insurance in {insurance_state}."
+    onscreen_text: "Metal: {metal_cost} | 50+ years | {insurance_discount} insurance discount"
+    fortified_note: |
+      FORTIFIED Roof certification (IBHS): up to 35% premium reduction AL/MS/FL.
+      Louisiana: 20-52% off wind portion + up to $5K tax deduction.
+      Class 4 impact-resistant shingles also earn 15-25% typical discount.
+      DO NOT claim FORTIFIED designation unless an IBHS Evaluator has certified the install.
+
+  - id: 4
+    name: reveal-and-breakeven-math
+    duration: 4
+    role: |
+      The reveal: "I put standing-seam metal on my own house." Then the 17-year
+      break-even math. This is the decisive beat — the roofer walking the talk.
+      Show the actual math on-screen so viewers can pause and read it.
+    prompt_template: |
+      {style_anchor}. Hero shot of a standing-seam metal roof from a drone angle or
+      from the ground looking up — clearly residential. Slide in a simple on-screen
+      math breakdown:
+        Metal: {metal_cost}
+        Asphalt: {asphalt_cost} (now) + {asphalt_cost} (in ~22 years) = ~double
+        Break-even: ~{breakeven_years}
+      Contractor appears in the lower frame, pointing up at the roof.
+    caption: "I put metal on my house. Break-even math: {breakeven_years}. After that — pure savings."
+    onscreen_text: |
+      Metal: {metal_cost}
+      Asphalt x2 over 50 years = ~{asphalt_cost_doubled}
+      Break-even: ~{breakeven_years}
+
+  - id: 5
+    name: cta-roi-calculator
+    duration: 3
+    role: |
+      Comment-driving CTA. "ROI" keyword triggers DM with the calculator.
+      The CTA must invite BOTH camps — asphalt people and metal people.
+      Ends with an opinion-eliciting question to drive comments.
+    prompt_template: |
+      {style_anchor}. Direct-to-camera return. Contractor, relaxed, slight smile.
+      CTA badge at bottom. Ends with: "Which camp are you — asphalt or metal?
+      Drop it in the comments."
+    caption: "Comment 'ROI' and I'll send you the 30-year cost calculator I use with every client."
+    onscreen_text: "Comment ROI → free calculator | Asphalt or Metal? 👇"
+
+default_style_anchor: |
+  Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal
+  documentary feel. Vertical 9:16 framing. Warm natural light during day,
+  tungsten work-light for interior B-roll. Conversational, no "Hey guys" openers.
+
+audio:
+  mode: voiceover_required
+  voiceover_required: true
+  voiceover_script: |
+    Beat 1: "I'm a roofer. You asked 'asphalt or metal?' — here's the honest answer.
+    And I'll tell you which one I put on my own house."
+    Beat 2: "Asphalt: around {asphalt_cost} for a standard 30-square roof. Lasts
+    twenty to twenty-five years. Every roofer in the country installs it. Easy to
+    repair. This is the safe choice — and there's nothing wrong with it."
+    Beat 3: "Metal: around {metal_cost}. Lasts fifty-plus years. Class 4 hail-rated,
+    which means up to {insurance_discount} off your homeowner's insurance in {insurance_state}.
+    Half the insurance premium in hail country — that's real money every year."
+    Beat 4: "My house? Standing-seam metal. Here's the math: at {asphalt_cost} for
+    asphalt, you're replacing it twice in fifty years. The break-even on metal is
+    about {breakeven_years}. After that — the metal roof is pure savings."
+    Beat 5: "Comment 'ROI' and I'll send you the thirty-year cost calculator I use
+    with every client. And drop in the comments — asphalt camp or metal camp?"
+  music_vibe: "confident documentary underscore — builds through beat 3 on the metal reveal, peaks on beat 4"
+  caption_style:
+    font: "Helvetica Bold"
+    size: 72
+    color: "white"
+    stroke_color: "black"
+    stroke_width: 6
+    position: "center-bottom"
+    margin_bottom: 240
+    pop_on_word: true
+    number_emphasis: true
+  number_callout_style:
+    color: "#39FF14"    # money green on dollar amounts
+
+post_production:
+  apply_polish: true
+  polish_layers:
+    - L1
+    - L2
+    - L3   # -14 LUFS
+
+compliance:
+  ai_disclosure_required: true
+  fact_check_required: true          # dollar amounts and lifespan claims must be defensible
+  state_license_overlay: false       # not required unless making service claim in paid ad
+  no_deductible_waiver_language: true
+  no_insurance_fraud_implication: true
+  no_warranty_overstatement: true    # "lasts 50+ years" must be material-spec based, not blanket warranty
+  homeowner_release_on_file: not_applicable
+  aigc_disclosure_applied: required
+  comment_keyword_handler_required: true   # "Comment ROI" requires automated DM responder
+  fortified_claim_gate: |
+    DO NOT claim FORTIFIED designation in any ad unless the specific install has been
+    certified by an IBHS-accredited Evaluator. Reference the program educationally only.
+    Cannot claim "FORTIFIED certified" without the certification. Use: "FORTIFIED-eligible
+    materials" or "IBHS-rated" only.
+  class4_rating_note: |
+    Post-2025 IBHS standard update: use IBHS "Excellent" or "Good" rating language,
+    not UL 2218 Class 4 language alone — unless product is dual-rated. Reference:
+    IBHS updated resilient construction standards (effective 2026).
+  insurance_discount_footnote: |
+    Insurance discounts are state-specific. "Up to 35%" is accurate for AL/MS/FL
+    FORTIFIED Roof certification. Louisiana wind-portion savings are 20-52%.
+    Always add state-specific footnote in the caption or on-screen.
+  pricing_geo_disclaimer: true   # add "prices reflect [city/region] [year]" overlay
+
+distribution:
+  primary_platforms: ["tiktok", "instagram_reels", "youtube_shorts", "facebook_feed"]
+  hook_variants_required: 4
+  optimization_target: "comments + saves (comparison format drives both)"
+  cpl_target_meta_form: "$40-100"
+  cpl_target_tiktok: "$30-70"
+  break_even_cpl: "$450"   # $10K avg ticket; higher for metal ($25-40K ticket = even more headroom)
+  best_deploy_window: "Year-round; peaks during roofing season (spring + summer)"
+
+example_instantiations:
+  texas_hail_belt:
+    roofer_name: "Mike"
+    city: "Dallas"
+    state: "Texas"
+    asphalt_cost: "$14,200"
+    metal_cost: "$31,500"
+    asphalt_lifespan: "20-25 years"
+    metal_lifespan: "50+ years"
+    breakeven_years: "17 years"
+    asphalt_cost_doubled: "$28,400"
+    insurance_state: "Texas"
+    insurance_discount: "up to 25%"
+    compliance_overlay: "Prices reflect DFW metro 2026. Insurance discounts vary by carrier and policy."
+    notes: |
+      TX hail-belt variant. Class 4 shingles are especially relevant — DFW 4-6 major hail events/yr.
+      Metal's hail-resistance advantage is uniquely tangible here. FORTIFIED reference strongest in TX.
+
+  alabama_fortified_white_space:
+    roofer_name: "James"
+    city: "Huntsville"
+    state: "Alabama"
+    asphalt_cost: "$12,800"
+    metal_cost: "$28,000"
+    asphalt_lifespan: "20-25 years"
+    metal_lifespan: "50+ years"
+    breakeven_years: "15 years"
+    asphalt_cost_doubled: "$25,600"
+    insurance_state: "Alabama"
+    insurance_discount: "up to 35%"
+    compliance_overlay: "Prices reflect North AL 2026. FORTIFIED Roof certification required for discount eligibility."
+    notes: |
+      AL is the strongest FORTIFIED market — 35% premium reduction available. This is
+      prime white-space: most roofers in AL still aren't leading with FORTIFIED math.
+      Reference Ridgeline Construction model (Huntsville market leader on FORTIFIED).
+
+  ohio_voluntary_aging:
+    roofer_name: "Dave"
+    city: "Columbus"
+    state: "Ohio"
+    asphalt_cost: "$13,500"
+    metal_cost: "$29,000"
+    asphalt_lifespan: "20-25 years"
+    metal_lifespan: "50+ years"
+    breakeven_years: "16 years"
+    asphalt_cost_doubled: "$27,000"
+    insurance_state: "Ohio"
+    insurance_discount: "15-20%"
+    compliance_overlay: "Prices reflect Columbus metro 2026. Insurance discounts vary by carrier."
+    notes: |
+      Ohio voluntary-aging replacement funnel. Less storm urgency — lean into the 50-year
+      longevity and "replace it once in your lifetime" angle. Good for long-form YouTube Shorts.
+
+ab_queue:
+  - hook: "I'm a roofer. Honest answer to 'asphalt or metal' — and what's on MY house."
+    model: veo3_1
+    duration: 8
+    notes: "control — first-person reveal with authority"
+  - hook: "Metal roofs cost 3x more. Here's when they actually pay off."
+    model: seedance1_5
+    duration: 6
+    notes: "cost-skeptic entry point — speaks to sticker-shock audience"
+  - hook: "Spend $2K more on this roof upgrade and knock $400 off your insurance every year. Here's the math."
+    model: veo3_1
+    duration: 8
+    notes: "FORTIFIED / Class 4 insurance-math angle — premium white space"
+  - hook: "I put metal on my own house. Here's why — and the math that convinced me."
+    model: kling3_0
+    duration: 6
+    notes: "softer reveal frame — for audiences less familiar with the comparison"
+
+notes_for_render:
+  - "Dollar amounts must be geo-accurate — verify with the client before publishing"
+  - "FORTIFIED discount percentages are state-specific — use state footnote always"
+  - "Do NOT claim FORTIFIED without certification from an IBHS Evaluator"
+  - "Post-2025: use IBHS Excellent/Good rating language, not 'UL 2218 Class 4' alone"
+  - "The 'break-even math' on-screen must add up correctly — viewers WILL check"
+  - "Comment ROI responder must be live before posting"
+  - "'Lasts 50+ years' must reference material manufacturer spec — not a contractor warranty claim"
+  - "Solar shingle variant: add GAF Timberline Solar ($15-20/sqft, Class 4 hail, nailable install) vs Tesla Solar Roof ($20-25/sqft, 2-12 month wait) to beat 3 for Funnel C renders"

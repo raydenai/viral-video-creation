@@ -1,0 +1,220 @@
+framework: plumbing-emergency-clog
+version: 0.1
+description: |
+  Pure urgency emergency ad. The drain-reveal money shot framework.
+  Targets panic buyers: clogged toilet, backed-up sink, no drainage.
+  0-90 minute decision window. Brutalist directness. 5 beats, 20s.
+
+  70-80% of all plumbing demand is urgent (Linxup 2026). The clogged-
+  toilet-Sunday-night buyer is NOT researching — they're tapping the
+  first LSA result that picks up in 90 seconds. Trust signals (license #,
+  upfront price, response time) must appear by beat 2. Do NOT open with
+  any greeting. First frame IS the gross problem. Roger Wakefield built
+  595K TikTok followers on this exact formula.
+
+vertical: plumbing
+sub_niche: emergency-clog
+ticket_tier: low             # $180-489 avg; $100-350 flat-rate emergency
+buyer_journey_phase: panic
+default_aspect: "9:16"
+default_model: veo3_1
+default_duration: 5
+default_quality: basic
+
+# Variables to swap per render:
+#   {license_number}   — state plumbing contractor license #
+#   {response_time}    — verifiable average response time, e.g. "30 minutes"
+#   {phone_number}     — 24/7 dispatch number
+
+default_style_anchor: |
+  Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal
+  documentary feel. Vertical 9:16 framing. Warm natural light during day,
+  tungsten work-light for interior B-roll. Conversational, no "Hey guys" openers.
+
+target_persona:
+  primary:
+    age_range: "25-65"
+    description: "Homeowner with active clog, standing water, or backed-up drain"
+    trigger: "clogged toilet on Sunday night, kitchen sink won't drain, shower backing up"
+    primary_block: "fear of flooding + being overcharged + shame"
+    decision_speed: "30-90 minutes"
+
+beats:
+  - id: 1
+    name: hook-gross-reveal
+    duration: 3
+    role: |
+      Cold-open on the gross problem. NO intro. Start mid-action.
+      Roger Wakefield pattern: the grossness is the asset.
+    prompt_template: |
+      {style_anchor}. Extreme close-up of murky water rising in a
+      toilet bowl. Cut to standing water in a kitchen sink with
+      dishes floating. Cut to shower drain with hair clump visible.
+      Fast cuts, 1 second each. Voiceover starts on frame 1.
+      Photorealistic, harsh bathroom light, unflinching.
+    caption: "You won't believe what was clogging this drain..."
+
+  - id: 2
+    name: agitate-urgency
+    duration: 4
+    role: |
+      Amplify the problem. Show what happens if they wait.
+      Water damage, smell, family frustration.
+    prompt_template: |
+      {style_anchor}. Split frame: left shows water seeping under
+      bathroom baseboard (dark stain spreading); right shows a
+      frustrated homeowner on hold with a phone, clock showing
+      "17 min wait time". Photorealistic, tungsten bathroom light,
+      handheld documentary feel.
+    caption: "Waiting makes it worse. Most plumbers make you wait."
+
+  - id: 3
+    name: proof-truck
+    duration: 5
+    role: |
+      Trust + speed. Branded van, uniformed tech, license #.
+      "Same day. Licensed. Upfront price."
+    prompt_template: |
+      {style_anchor}. Branded plumbing van pulling up to house.
+      Technician in clean uniform with tool bag stepping out.
+      Close-up of van door showing "Lic. #{license_number}" and
+      "Same-Day Service". Homeowner opening door with relief.
+      Golden hour light. Photorealistic, documentary.
+    caption: "Same day. Licensed. Upfront price. Lic. #{license_number}."
+
+  - id: 4
+    name: demo-fix
+    duration: 5
+    role: |
+      The money shot. Extraction + reveal. Camera runs DURING
+      the work, not after cleanup. The grossness is the asset.
+    prompt_template: |
+      {style_anchor}. POV of drain snake feeding into a clogged
+      pipe. Tension builds. Then — extraction reveal: the clog
+      mass comes out (hair + grease + wipes). Slow-motion on the
+      reveal. Cut to water draining freely, vortex visible.
+      Technician gives thumbs-up. Photorealistic, work-light,
+      macro lens.
+    caption: "Fixed in under an hour. Water flowing free."
+
+  - id: 5
+    name: cta-call
+    duration: 3
+    role: |
+      Brutalist CTA. Phone number + license # + "we're 30 min away."
+      No funnel. They need to call NOW.
+    prompt_template: |
+      {style_anchor}. Bold typographic on dark background: "Call now.
+      We're {response_time} away." Phone number in large white type.
+      License number at bottom. Brand color accent. Clean motion
+      graphic, high contrast, minimal.
+    caption: "Call now. We're {response_time} away. {phone_number}"
+
+audio:
+  mode: voiceover_required
+  voiceover_required: true
+  voiceover_script: |
+    Beat 1: "You won't believe what was clogging this drain."
+    Beat 2: "Waiting makes it worse. Most plumbers make you wait."
+    Beat 3: "Same day. Licensed. Upfront price. Lic. number {license_number}."
+    Beat 4: "Fixed in under an hour. Water flowing free."
+    Beat 5: "Call now. We're {response_time} away. {phone_number}."
+  music_vibe: "urgent low drone + percussive tick, building to resolve"
+  music_file: music/urgency-low-drone-percussive.mp3
+  caption_style:
+    font: "Inter Bold"
+    size: 76
+    color: "white"
+    stroke_color: "black"
+    stroke_width: 6
+    position: "center-bottom"
+    margin_bottom: 260
+  sfx_cues:
+    - beat: 1
+      cue: "water gurgle + bubble pop"
+    - beat: 2
+      cue: "phone hold music + water drip"
+    - beat: 3
+      cue: "van door slide + soft chime"
+    - beat: 4
+      cue: "drain snake motor + water vortex whoosh"
+
+post_production:
+  apply_polish: true
+  polish_layers:
+    - L1
+    - L2   # Hard cuts with whoosh — maintains urgency
+    - L3   # -14 LUFS
+
+compliance:
+  ai_disclosure_required: true          # AIGC label required at upload (TikTok C2PA, Meta MARS)
+  fact_check_required: true             # response times + pricing claims must be verifiable
+  state_license_overlay: required       # license # must appear in frame for any licensed-claim ad copy
+  aigc_disclosure_applied: required
+  no_fear_mongering: true               # show real problem only; do not exaggerate damage risk
+  pricing_transparency: |
+    "Upfront price" claim must be substantiated. If flat-rate pricing is used,
+    show the rate card on screen. If T&M, say "upfront estimate after diagnosis."
+  homeowner_release_on_file: required   # required if real homeowner appears in B-roll
+
+style_anchors:
+  default_aesthetic_ref: "brutalist direct-response — real clogs, real trucks, real techs, no stock footage, no shame"
+
+distribution:
+  primary_platforms: ["facebook_feed", "instagram_reels", "tiktok", "youtube_shorts"]
+  hook_variants_required: 4
+  cpl_target_meta_form: "$30-100"
+  cpl_target_google_lsa: "$30-100"
+  notes: "Emergency volume play. Run LSA + Meta retargeting. Retarget viewers with leak-detection and water-heater frameworks within 48h."
+
+example_instantiations:
+  austin_sewer_clog:
+    license_number: "C36-123456"
+    response_time: "30 minutes"
+    phone_number: "(512) 555-0134"
+    clog_type: "main sewer line"
+    gross_reveal: "a fistful of wet wipes and hardened grease — solid mass, 6-inch diameter"
+    ticket: "$247"
+  houston_kitchen_drain:
+    license_number: "LIC-PLB-98765"
+    response_time: "25 minutes"
+    phone_number: "(713) 555-0189"
+    clog_type: "kitchen drain"
+    gross_reveal: "a grease plug the color of old motor oil — 14 inches of solidified cooking fat"
+    ticket: "$189 flat-rate"
+  phoenix_shower_drain:
+    license_number: "MPL-445566"
+    response_time: "20 minutes"
+    phone_number: "(602) 555-0167"
+    clog_type: "shower drain"
+    gross_reveal: "roots — actual tree roots, half an inch thick, packed solid in the P-trap"
+    ticket: "$219"
+
+ab_queue:
+  - hook: "You won't believe what was clogging this drain..."
+    model: veo3_1
+    duration: 6
+    notes: "control — gross-reveal hook"
+  - hook: "Drain snake extraction reveal — slow-mo payoff."
+    model: seedance1_5
+    duration: 6
+    notes: "visual-led hook"
+  - hook: "Same day. Licensed. Upfront price."
+    model: veo3_1
+    duration: 5
+    notes: "trust-signals hook"
+  - hook: "$1,600 in 3 hours — here's the job."
+    model: veo3_1_lite
+    duration: 6
+    notes: "money-first hook — trade-recruit + homeowner pricing anchor"
+
+required_inputs:
+  - license_number: "state plumbing contractor license #"
+  - response_time: "verifiable average response time"
+  - phone_number: "24/7 dispatch phone number"
+
+notes_for_render:
+  - "Run camera DURING extraction, not after cleanup. The grossness is the asset."
+  - "Roger Wakefield built 595K TikTok followers on this exact formula."
+  - "License # must be visible in beat 3 AND beat 5."
+  - "Response time must be verifiable — false claims = consumer-protection liability."

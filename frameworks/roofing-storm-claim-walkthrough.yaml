@@ -1,0 +1,195 @@
+framework: roofing-storm-claim-walkthrough
+description: |
+  Step-by-step post-storm insurance claim guide. Targets storm-funnel
+  buyers in their highest-anxiety window. Educational + anti-scam.
+  Builds trust by teaching the process. 5 beats, 21s.
+
+vertical: roofing
+sub_niche: storm-insurance-claim
+ticket_tier: high
+buyer_journey_phase: panic
+default_aspect: "9:16"
+default_model: veo3_1
+default_duration: 6
+default_quality: high
+
+target_persona:
+  primary:
+    age_range: "35-70"
+    description: "Homeowner in hail-belt or hurricane zone, post-storm anxiety, filing first insurance claim"
+    trigger: "hail or wind event just hit area, neighbor got a new roof, door-knockers already canvassing"
+    primary_block: "fear of being scammed + confusion about claim process + 'will insurance cover this'"
+    decision_speed: "0-90 days"
+
+beats:
+  - id: 1
+    name: hook-storm-action
+    duration: 3
+    role: |
+      Immediate post-storm hook. "If hail hit your area this week,
+      do these 5 things in order. Number 1 is the one most
+      homeowners skip."
+    prompt_template: |
+      {style_anchor}. Overhead shot of hailstones on a driveway,
+      dents visible on a car hood. Cut to homeowner looking up
+      at their roof with concern. Text overlay: "If hail hit your
+      area this week, do these 5 things in order. Number 1 most
+      homeowners skip." Photorealistic, storm light, documentary.
+    caption: "If hail hit your area this week, do these 5 things in order."
+
+  - id: 2
+    name: step-1-document
+    duration: 4
+    role: |
+      Step 1: Document damage immediately. Phone photos,
+      timestamped. NOT after the contractor sees it.
+    prompt_template: |
+      {style_anchor}. Close-up of a smartphone camera app taking
+      photos of hail dents on a roof shingle, gutter dings, and
+      damaged AC fins. Timestamp visible on screen. Homeowner
+      walking around property systematically. Bright daylight.
+      Photorealistic, handheld documentary feel.
+    caption: "1. Document damage NOW — before any contractor touches it."
+
+  - id: 3
+    name: steps-2-3-insurance
+    duration: 6
+    role: |
+      Steps 2-3: Call YOUR insurance, not the door-knocker. Get
+      claim # before any inspection.
+    prompt_template: |
+      {style_anchor}. Split frame: left shows a homeowner on phone
+      with insurance company, policy document in hand, writing
+      down claim number; right shows a door-knocker at the door
+      with a red X over them. On-screen text: "2. Call YOUR
+      insurance first. 3. Get claim # before any inspection."
+      Photorealistic, natural indoor light.
+    caption: "2. Call YOUR insurance first. 3. Get claim # before any inspection."
+
+  - id: 4
+    name: steps-4-5-contractor
+    duration: 5
+    role: |
+      Steps 4-5: Pick a LOCAL contractor present at adjuster visit.
+      Never sign AOB before that meeting.
+    prompt_template: |
+      {style_anchor}. Sequence: local contractor truck with same-
+      area license plates, contractor shaking hands with adjuster
+      on the roof, homeowner reviewing paperwork (NO signature
+      yet). Red X over "AOB" document. Text: "4. Local contractor
+      at adjuster visit. 5. Never sign AOB before that meeting."
+      Photorealistic, daytime, documentary.
+    caption: "4. Local contractor present at adjuster visit. 5. Never sign AOB before that."
+
+  - id: 5
+    name: cta-checklist
+    duration: 3
+    role: |
+      Save-bait CTA. "Save this. Comment 'STORM' for our free
+      1-page checklist." Positions as helper, not seller.
+    prompt_template: |
+      {style_anchor}. Bold typographic on dark background: "Save
+      this. Comment STORM for free checklist." Animated save icon
+      + comment bubble. Brand color accent. Clean motion graphic.
+    caption: "Save this. Comment 'STORM' for our free 1-page checklist."
+
+audio:
+  mode: voiceover_required
+  voiceover_required: true
+  voiceover_script: |
+    Beat 1: "If hail hit your area this week, do these five things in order. Number one is the one most homeowners skip."
+    Beat 2: "Step one: document damage now, before any contractor touches it."
+    Beat 3: "Step two: call your insurance first. Step three: get your claim number before any inspection."
+    Beat 4: "Step four: pick a local contractor, present at the adjuster visit. Step five: never sign an AOB before that meeting."
+    Beat 5: "Save this. Comment STORM for our free one-page checklist."
+  music_vibe: "calm authoritative — acoustic guitar + subtle strings, reassuring, NOT salesy"
+  music_file: music/calm-authoritative-acoustic.mp3
+  caption_style:
+    font: "Inter Bold"
+    size: 76
+    color: "white"
+    stroke_color: "black"
+    stroke_width: 6
+    position: "center-bottom"
+    margin_bottom: 260
+  sfx_cues:
+    - beat: 1
+      cue: "hail on roof + wind gust"
+    - beat: 2
+      cue: "camera shutter clicks"
+    - beat: 3
+      cue: "phone dial + pen writing"
+    - beat: 4
+      cue: "handshake + paper rustle"
+
+post_production:
+  apply_polish: true
+  polish_layers:
+    - L1
+    - L2   # Softer whoosh (-12dB) — calm authority
+    - L3   # -14 LUFS
+
+compliance:
+  before_after_disclosure: not_applicable
+  contractor_license_overlay: required
+  state_license_overlay: required
+  aigc_disclosure_applied: required
+  aob_disclaimer: |
+    Never encourage Assignment of Benefits (AOB) pre-adjuster.
+    Florida regulatory tightening 2026. Messaging should explicitly
+    say wait for adjuster.
+  deductible_waiver: |
+    Never use "free roof" or "we'll cover your deductible" language.
+    Felony in TX (2019 law), illegal in FL/CO/many states.
+  fact_check_required: true
+  educational_content_safe_harbor: applies
+
+distribution:
+  primary_platforms: ["facebook_feed", "instagram_reels", "tiktok", "youtube_shorts"]
+  notes: "Deploy within 0-7 days post-storm in hail-belt/hurricane zones. Geo-target affected zip codes. This is the highest-trust storm-funnel ad format."
+  hook_variants_required: 4
+  cpl_target_meta_form: "$50-180"
+
+style_anchors:
+  default_aesthetic_ref: "calm authority — real storm damage, real homeowners, helpful tone, NO storm-chaser energy"
+
+example_instantiations:
+  - storm_type: "hail"
+    city: "Dallas"
+    license_number: "RCAT-123456"
+  - storm_type: "wind"
+    city: "Oklahoma City"
+    license_number: "ROC-98765"
+  - storm_type: "hurricane"
+    city: "Tampa"
+    license_number: "CCC-445566"
+
+ab_queue:
+  - hook: "If hail hit your area this week, do these 5 things in order."
+    model: veo3_1
+    duration: 6
+    notes: "control — storm + order hook"
+  - hook: "Number 1 most homeowners skip after a storm."
+    model: veo3_1
+    duration: 5
+    notes: "curiosity-gap hook"
+  - hook: "Don't sign anything until the adjuster leaves."
+    model: kling3_0
+    duration: 5
+    notes: "warning hook — anti-scam"
+  - hook: "We don't knock on doors. But since they knocked on yours..."
+    model: veo3_1
+    duration: 6
+    notes: "trust-positioning hook"
+
+required_inputs:
+  - storm_type: "hail, wind, or hurricane"
+  - city: "affected city for geo-targeting"
+  - license_number: "state roofing contractor license #"
+
+notes_for_render:
+  - "Deploy within 0-7 days post-storm. Delay = lost opportunity."
+  - "Never use storm-chaser energy. Calm authority outperforms urgency in post-storm windows."
+  - "AOB language is fail-closed in FL 2026. Never encourage pre-adjuster signing."
+  - "Deductible-waiver language = felony in TX. Never use."
+  - "License # must be visible in all beats for trust."

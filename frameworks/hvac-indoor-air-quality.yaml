@@ -1,0 +1,302 @@
+framework: hvac-indoor-air-quality
+version: "1.0"
+description: |
+  Indoor Air Quality (IAQ) health-language upsell ad. White-space lane.
+  57% of homeowners rate IAQ equal to energy efficiency in importance
+  (Lennox via JBWarranties 2026). Average homeowner IAQ spend: $800 (+25%
+  vs 2019). Almost no HVAC contractors run dedicated health-language ads —
+  they lead with specs (MERV, CFM) rather than outcomes (sleep, allergies,
+  wildfire smoke). This framework leads with health, shows the coil mold
+  problem (the conversion pivot), and offers a free assessment as the CTA.
+  Compliance requires strict no-medical-claims discipline — "may help reduce
+  allergens" is safe; "cures asthma" is FTC risk.
+
+vertical: hvac
+sub_niche: indoor-air-quality
+ticket_tier: mid
+buyer_journey_phase: researching
+default_aspect: "9:16"
+default_model: veo3_1
+default_duration: 6
+default_quality: high
+
+target_persona:
+  primary:
+    age_range: "28-55"
+    description: "Health-conscious homeowner — allergy sufferers, parents of young children, wildfire-smoke-affected regions, anyone who noticed their AC smells"
+    trigger: "Wildfire smoke season, spring allergy flare, new baby, respiratory concern, AC dirty-sock smell noticed"
+    primary_block: "Doesn't know IAQ upgrades exist / assumes a filter swap is enough"
+    decision_speed: "2-4 weeks once triggered by a health event"
+    spend_note: "Avg homeowner IAQ spend $800 (+25% vs 2019); upsell add-on to HVAC service — rarely a standalone sale"
+  secondary:
+    age_range: "35-65"
+    description: "Homeowner who recently had HVAC service and is now open to upgrades"
+    trigger: "Tech mentioned dirty coils or bad filter during recent service call"
+
+beats:
+  - id: 1
+    name: hook-health-not-specs
+    duration: 3
+    role: |
+      Lead with HEALTH, not specs. No MERV numbers, no CFM ratings.
+      "Wildfire smoke is in your house. Your filter isn't catching it."
+      The visual reinforces the invisible threat — particulate floating
+      in sunbeams, a child's subtle cough. The hook must be felt before
+      it's understood. First word cannot be "Hey" or "So."
+    prompt_template: |
+      Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal
+      documentary feel. Vertical 9:16 framing. Warm natural light during day,
+      tungsten work-light for interior B-roll. Conversational, no "Hey guys" openers.
+      Interior living room shot, late morning. Slanted sunbeams cut through slightly
+      parted curtains, and in those beams — visible, floating, numerous — are dust
+      and particulate particles drifting in slow suspension. The room itself looks
+      normal, lived-in, not dirty: a couch, a bookshelf, a small plant. In the
+      background, slightly out of focus, a child (age 7-8) is sitting on the couch
+      reading, and they raise a hand to their face in a subtle, unconscious nose-rub
+      gesture. The visual is simultaneously beautiful (the golden light) and subtly
+      unsettling (what's floating in it). Camera holds still. No dramatic music,
+      no urgency — just the quiet truth. Photorealistic, documentary stillness.
+    caption: "Wildfire smoke is in your house. Your filter isn't catching it."
+    onscreen_text: "Your filter isn't catching it."
+
+  - id: 2
+    name: problem-filter-and-coil
+    duration: 6
+    role: |
+      The problem reveal. Two truths on screen: cheap filter comparison
+      (fiberglass vs. MERV 13) and coil mold — the "dirty socks smell"
+      culprit. The coil mold visual is the conversion pivot. Most homeowners
+      have never seen what's inside their air handler. This is the moment
+      they understand the gap between "it's running" and "it's clean."
+    prompt_template: |
+      Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal
+      documentary feel. Vertical 9:16 framing. Warm natural light during day,
+      tungsten work-light for interior B-roll. Conversational, no "Hey guys" openers.
+      Split vertical frame with a thin dividing line. Left half: a standard 1-inch
+      fiberglass filter pulled from a return-air grille — held up to a bright light,
+      you can see light passing through it easily, showing how porous it is. The
+      filter surface has a thin grey dust coating but light passes through large
+      gaps in the media. Label text overlay: "Standard filter — particles pass right
+      through." Right half: a 4-inch MERV 13 pleated filter — dense, thick accordion
+      pleats, held up the same way, and no light passes through. Label: "MERV 13 —
+      captures PM2.5, mold spores, fine smoke." Below the split frame: macro close-up
+      of an evaporator coil (inside the air handler) — the fins visible under a
+      work-light flashlight, coated in a thin black/grey biological growth (mold,
+      Cladosporium-type). Technician's flashlight beam illuminates the growth. No
+      label — the visual speaks. Photorealistic, macro lens on coil mold, documentary.
+    caption: "Your filter vs. what you actually need. And this — coil mold — is why your AC smells."
+    onscreen_text: "Standard filter: particles pass through · MERV 13: blocks PM2.5 + mold"
+
+  - id: 3
+    name: solution-install-montage
+    duration: 6
+    role: |
+      The solution. Show what an IAQ upgrade looks like — MERV 13 install,
+      UV-C germicidal lamp inside the air handler, smart thermostat auto-
+      reminder trigger. Each clip is tight and professional. The install
+      takes 45 minutes, not a whole day — reassure the viewer about the
+      disruption level. Show the work, not just the product.
+    prompt_template: |
+      Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal
+      documentary feel. Vertical 9:16 framing. Warm natural light during day,
+      tungsten work-light for interior B-roll. Conversational, no "Hey guys" openers.
+      Fast four-cut montage, each clip 1.3 seconds, each a tight action shot:
+      Shot 1 — Technician slides a fresh MERV 13 filter into a horizontal
+      air handler filter slot, the pleated accordion expanding as it seats —
+      close-up on the filter media and gloved hands;
+      Shot 2 — Inside an open air handler access panel: a UV-C germicidal lamp
+      (cylindrical, purple-tinted quartz tube) being mounted on a metal bracket
+      between the coil and the blower section — the technician turns it on and a
+      blue-purple glow emanates inside the unit;
+      Shot 3 — Smart thermostat screen (Ecobee or similar) showing a new
+      "Filter maintenance due" reminder being set via the touchscreen — date
+      populated, finger tapping Confirm;
+      Shot 4 — Technician closes the air handler access panel, presses it shut,
+      and affixes a new maintenance inspection sticker. The unit looks clean
+      and complete. Photorealistic, clinical-competence aesthetic.
+    caption: "MERV 13 + UV-C lamp + smart reminder. Install takes 45 minutes."
+    onscreen_text: "MERV 13 · UV-C lamp · Smart trigger · 45-min install"
+
+  - id: 4
+    name: proof-monitor-reading
+    duration: 4
+    role: |
+      The proof beat. Air-quality monitor readings drop on screen after install.
+      Before/after numbers. Specific, verifiable, satisfying to see. The homeowner
+      hand tapping the screen communicates satisfaction without words.
+      COMPLIANCE: Numbers must be representative of actual install outcomes —
+      do not guarantee specific readings or present as individual results.
+    prompt_template: |
+      Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal
+      documentary feel. Vertical 9:16 framing. Warm natural light during day,
+      tungsten work-light for interior B-roll. Conversational, no "Hey guys" openers.
+      Close-up of an AirThings Wave or Awair Element air quality monitor sitting
+      on a kitchen counter surface, the round display face visible. The screen
+      shows two metrics cycling in sequence: first the PM2.5 reading ticks down
+      from {before_aqi} µg/m³ to {after_aqi} µg/m³ — the number animates like a
+      digital counter rolling backward; then a green smiling face icon appears.
+      Then the VOC reading ticks from {before_voc} ppb down to {after_voc} ppb,
+      same animation. A hand enters frame from the left and taps the screen once,
+      satisfied — no further interaction needed. Shallow DOF on the monitor
+      face, a kitchen in warm afternoon light blurred behind it. On-screen text
+      overlay: "Air quality: {before_aqi} → {after_aqi}. Same afternoon."
+      Photorealistic, screen-glow warm, documentary intimacy.
+    caption: "Air quality: {before_aqi} → {after_aqi}. In one afternoon."
+    onscreen_text: "PM2.5: {before_aqi} → {after_aqi} · VOC: {before_voc} → {after_voc}"
+
+  - id: 5
+    name: cta-free-assessment
+    duration: 3
+    role: |
+      Soft CTA. Free IAQ assessment — not a sales call framing. Health-
+      conscious buyers need low-pressure entry. The tech at the door visual
+      is warm and non-threatening. "Comment AIR" drives to an automated
+      DM that books the assessment. No hard sell.
+    prompt_template: |
+      Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal
+      documentary feel. Vertical 9:16 framing. Warm natural light during day,
+      tungsten work-light for interior B-roll. Conversational, no "Hey guys" openers.
+      Front door of a modest suburban home, mid-morning light. An HVAC technician
+      (30s, professional, shoe covers already on, carrying an air quality monitor
+      and tablet) stands at the open door, exchanging a warm brief word with the
+      homeowner who has just opened it — the homeowner's posture is relaxed and
+      welcoming, not guarded. The natural door-light catches the technician's
+      company polo and the logo on the air quality meter case. This is the
+      "trusted professional in your home" visual — non-intrusive, no pressure,
+      genuinely helpful. On-screen: "Free IAQ assessment — comment AIR to book."
+      Contractor license number in small clean type at bottom of frame.
+      Photorealistic, warm documentary.
+    caption: "Free IAQ assessment. Comment 'AIR' to book."
+    onscreen_text: "Free IAQ Assessment · Comment AIR · Lic. {license_number}"
+
+default_style_anchor: |
+  Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal
+  documentary feel. Vertical 9:16 framing. Warm natural light during day,
+  tungsten work-light for interior B-roll. Conversational, no "Hey guys" openers.
+
+audio:
+  mode: voiceover_required
+  voiceover_required: true
+  voiceover_script: |
+    Beat 1: "Wildfire smoke is in your house. Your filter isn't catching it."
+    Beat 2: "Your standard filter lets particles through. And this — coil mold — is what makes your AC smell like dirty socks."
+    Beat 3: "MERV 13 filter. UV-C lamp. Smart reminder. Install takes forty-five minutes."
+    Beat 4: "Air quality: {before_aqi} to {after_aqi}. Same afternoon."
+    Beat 5: "Comment AIR for your free indoor air quality assessment."
+  music_vibe: "warm cinematic — piano + ambient pads, health-conscious and hopeful, NOT clinical or alarming"
+  music_file: music/cinematic-warm-health.mp3
+  caption_style:
+    font: "Inter Bold"
+    size: 76
+    color: "white"
+    stroke_color: "black"
+    stroke_width: 6
+    position: "center-bottom"
+    margin_bottom: 260
+  sfx_cues:
+    - beat: 1
+      cue: "silence then soft ambient room tone — no dramatic sting; the quiet is the point"
+    - beat: 2
+      cue: "filter fabric rustle; flashlight click on coil mold reveal"
+    - beat: 3
+      cue: "filter slot click, UV lamp power-on hum, thermostat confirm beep, panel latch click"
+    - beat: 4
+      cue: "soft digital counter decrement tones; satisfied tap chime"
+    - beat: 5
+      cue: "gentle doorbell chime variant — welcoming, not alarming"
+
+post_production:
+  apply_polish: true
+  polish_layers:
+    - L1
+    - L2   # Whoosh softer (-14dB) — health tone is calm, not urgent
+    - L3   # -14 LUFS
+
+compliance:
+  CRITICAL_REVIEW: |
+    NO MEDICAL CLAIMS. This is the hardest compliance line in IAQ advertising.
+    The FTC Section 5 standard applies: ads must not make health claims that
+    cannot be substantiated. Approved language: "may help reduce allergens,"
+    "may improve air quality," "captures particulates including mold spores."
+    Prohibited language: "cures asthma," "eliminates allergies," "medically
+    proven," "treats respiratory illness," "guaranteed to reduce symptoms."
+    AQI numbers in beat 4 must be labeled as representative — not guaranteed
+    individual results.
+  ai_disclosure_required: true
+  fact_check_required: true             # AQI numbers must be labeled as representative results, not guaranteed
+  no_medical_claims: REQUIRED           # No claims that IAQ upgrades treat, cure, or prevent any medical condition
+  health_language_review: required      # Beat 1 "may help reduce" language vs. "eliminates" — review every variant
+  state_license_overlay: required       # License number in caption + on-screen burn-in
+  aigc_disclosure_applied: required
+  comment_keyword_handler_required: true  # "Comment AIR" requires automated DM responder before launch
+  aqi_results_representative_label: required  # Beat 4 numbers must be labeled as representative, not individual guaranteed results
+
+distribution:
+  primary_platforms: ["facebook_feed", "instagram_reels", "tiktok", "youtube_shorts"]
+  notes: |
+    Highest white-space opportunity in HVAC. Run year-round in wildfire regions
+    (West Coast, Mountain West, Great Plains smoke corridor). Run spring-peaked
+    everywhere else (allergy season). Coil mold hook variant ('Does your AC
+    smell like dirty socks? Here's why.') tests well in summer when the smell
+    is most salient.
+  hook_variants_required: 4
+  cpl_target_meta_form: "$40-80"
+  optimization_target: "IAQ assessment bookings → upsell to MERV 13 + UV-C install"
+
+example_instantiations:
+  - name: "Wildfire smoke hook — West Coast / Mountain West"
+    variables:
+      before_aqi: "142"
+      after_aqi: "28"
+      before_voc: "680"
+      after_voc: "210"
+      license_number: "CA-CSLB-XXXXXX"
+    beat_1_caption: "Wildfire smoke is in your house. Your filter isn't catching it."
+    beat_4_caption: "Air quality: 142 → 28. In one afternoon."
+    beat_4_onscreen: "PM2.5: 142 → 28 µg/m³ · VOC: 680 → 210 ppb"
+    beat_5_onscreen: "Free IAQ Assessment · Comment AIR · Lic. CA-CSLB-XXXXXX"
+    notes: "Primary hook for California, Oregon, Washington, Colorado markets — wildfire smoke is a tangible year-round concern. Geo-target to ZIP codes in wildfire-affected counties."
+
+  - name: "Dirty socks / coil mold hook — Summer deploy"
+    variables:
+      before_aqi: "118"
+      after_aqi: "19"
+      before_voc: "520"
+      after_voc: "180"
+      license_number: "TX-HVAC-XXXXXX"
+    beat_1_caption: "Does your AC smell like dirty socks? Here's exactly why — and how to fix it."
+    beat_1_prompt_override: |
+      Replace particulate-in-sunbeams visual with: a woman (30s) walking past
+      a hallway supply vent and stopping, wrinkling her nose slightly — the universal
+      "something smells wrong" micro-expression. She turns toward the vent.
+      The unspoken question: what is making that smell? Documentary handheld.
+    beat_4_caption: "Air quality: 118 → 19. Same afternoon."
+    beat_5_onscreen: "Free IAQ Assessment · Comment AIR · Lic. TX-HVAC-XXXXXX"
+    notes: "Summer-primary hook per UpFrog 2026 playbook — coil mold smell is most salient in hot months. High save rate on this hook."
+
+  - name: "Allergy / new parent hook — Spring deploy"
+    variables:
+      before_aqi: "95"
+      after_aqi: "15"
+      before_voc: "410"
+      after_voc: "150"
+      license_number: "MA-CSL-XXXXXX"
+    beat_1_caption: "Pollen season is here. Your filter may not be stopping it from coming through your vents."
+    beat_1_prompt_override: |
+      Replace smoke particulate visual with: close-up of a small child (3-4)
+      sneezing into a tissue while sitting on the living room floor playing. Parent
+      (30s) in background looks up from a laptop, concerned. The same warm sunbeam
+      cut through the air above the child, carrying visible pollen/particulate.
+      Same slow push-in, same documentary stillness.
+    beat_4_caption: "Air quality: 95 → 15. In one afternoon."
+    beat_5_onscreen: "Free IAQ Assessment · Comment AIR · Lic. MA-CSL-XXXXXX"
+    notes: "Spring deploy — March through May. Target parents with young children and known allergy demographics. 'May help reduce' language is essential here — no medical claims."
+
+notes_for_render:
+  - "Lead with health language (wildfire smoke, allergies, dirty socks smell, sleep quality, humidity) — NEVER lead with specs (MERV rating, CFM, µg/m³). Specs come after the emotional hook."
+  - "Coil mold visual in beat 2 is the conversion pivot — it's the thing homeowners have never seen that makes them take action. Do not skip or soften it."
+  - "Beat 4 AQI numbers must be labeled 'representative results — individual results may vary' in the burn-in disclaimer or post-production overlay."
+  - "NO MEDICAL CLAIMS. The line is: 'may help reduce allergens' = safe; 'cures asthma' = FTC risk. Review every caption variant before render graduates."
+  - "'Comment AIR' requires a DM automation (ManyChat or equivalent) to be live before paid traffic runs — otherwise the CTA creates frustrated unanswered comments."
+  - "Wildfire regions: run year-round. Allergy regions: peak March-May. Coil mold hook: peak June-August when the smell is most salient."
+  - "UV-C lamp in beat 3: verify the specific model is EPA-registered for in-duct use (some consumer-grade UV lamps are not). Only show and recommend EPA-registered units."

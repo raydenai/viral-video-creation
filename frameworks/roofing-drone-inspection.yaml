@@ -1,0 +1,300 @@
+framework: roofing-drone-inspection
+version: 0.1
+description: |
+  Technology-authority hook. POV drone footage interlaced with iPad/tablet AI inspection
+  report callouts. "This drone found $14,000 of damage the insurance adjuster missed.
+  Here's what to ask for." Positions the contractor as a 2026 tech-forward operator in
+  a trade where drone+AI inspection is becoming standard — but most roofers still present
+  it as a novelty.
+
+  Why it works: Tech-enabled authority + dollar-amount specificity + actionable insider
+  knowledge. The "$14K the adjuster missed" hook is a concrete loss-aversion trigger.
+  Drone footage is TABLE STAKES for roofing video in 2026 — but drone-music-videos
+  with no verbal hook floor at <3K views. The verbal hook leads; drone is B-roll.
+
+  ANTI-PATTERN BLOCKED: This framework enforces the verbal-hook-first rule. The drone
+  hook is spoken before any footage appears. Drone footage enters at beat 2 as support,
+  never as the lead.
+
+  EagleView Assess, Hover, SkyeBrowse, GAF QuickMeasure — 2026 AI platforms that
+  flag hail bruising, granule loss, and lifted shingles in 60 seconds. FAA projects
+  18% annual growth in drone inspection services. NRCA-projected 349K construction
+  labor shortage in 2026 makes drone+AI workflows non-optional.
+
+  Funnel: Storm / insurance (adjuster-supplement angle) + voluntary aging (discovery angle).
+  Hook pattern: tech-authority + dollar-amount specificity + proof-of-mechanism.
+
+  Source: notes/research-roofing-2026.md §5c, §7F, §11; notes/roofing-TAKEAWAYS.md
+
+vertical: roofing
+sub_niche: technology-credibility
+sub_funnel: storm-claim            # primary (adjuster supplement); also voluntary-aging discovery
+buyer_journey_phase: panic         # storm funnel; or research for voluntary-aging
+ticket_tier: mid                   # $9-25K; but drone inspection generates supplement claims
+geographic_fit: all                # hail-belt especially; hurricane-zone; universal
+default_aspect: "9:16"
+default_model: veo3_1
+default_duration: 8
+default_quality: basic             # slightly higher than basic to render drone footage cleanly
+
+# Variables to swap per render:
+#   {damage_amount}       — "$14,000" (specific dollar; never round)
+#   {adjuster_item_count} — e.g. "3 items"
+#   {drone_item_count}    — e.g. "11 items"
+#   {drone_platform}      — "EagleView Assess", "Hover", "SkyeBrowse", "GAF QuickMeasure"
+#   {inspection_time}     — "12 minutes" (vs multi-crew + ladder = hours)
+#   {city}                — for geo hook localization
+#   {cta_offer}           — "Free drone inspection — we share the report whether you hire us or not."
+
+target_persona:
+  primary:
+    age_range: "35-65"
+    description: "Homeowner post-storm who has already had an adjuster visit but suspects the payout undervalues the damage. Or homeowner considering a roofer and evaluating which contractor uses the best tools."
+    trigger: "Got an insurance estimate that seems low; or adjuster visit felt rushed (30 minutes for a 3,000 sqft roof)"
+    primary_block: "Doesn't know they can request a supplemental claim; or doesn't know drone inspections exist"
+    search_intent: "'insurance adjuster missed damage' / 'roof inspection drone' / 'supplement insurance claim roof'"
+  secondary:
+    age_range: "30-55"
+    description: "Homeowner with aging roof who wants a thorough inspection before deciding to replace — no storm, just due diligence"
+    trigger: "Roof is 15+ years old; wants documentation; contractor differentiator matters"
+
+beats:
+  - id: 1
+    name: hook-dollar-amount-adjuster-miss
+    duration: 3
+    role: |
+      Verbal hook first — spoken before drone footage appears. Loss-aversion trigger:
+      the adjuster missed money that belongs to the homeowner. Specific dollar amount
+      (never round). The "here's how" creates the curiosity gap.
+      ANTI-PATTERN RULE: No drone footage in beat 1. Verbal hook only.
+    prompt_template: |
+      {style_anchor}. Direct-to-camera medium close-up. Contractor in field gear (drone
+      remote controller visible in hand or nearby). Calm but pointed delivery — not
+      alarming. No competing B-roll in this beat. The face and the number are everything.
+      Bold on-screen: "ADJUSTER MISSED: {damage_amount}".
+    caption: "This drone found {damage_amount} of damage the insurance adjuster missed. Here's how."
+    onscreen_text: "ADJUSTER MISSED: {damage_amount}"
+
+  - id: 2
+    name: process-drone-ai-scan
+    duration: 5
+    role: |
+      Show the drone flying. Show the AI platform flagging anomalies on-screen.
+      Name the specific detection capabilities: hail bruising, granule loss, lifted shingles.
+      Inspection time vs traditional crew is the credibility stat.
+    prompt_template: |
+      {style_anchor}. Drone's-eye POV descending toward a residential roof — close enough
+      to see shingle texture, granule loss visible. Cut to over-shoulder shot of a contractor
+      holding an iPad showing the drone inspection software interface with colored flag
+      markers on a roof aerial view (EagleView Assess / Hover style UI — generic, not
+      brand-specific unless licensed). Callout overlays animate in: "hail bruising detected",
+      "granule loss zone", "lifted shingle at ridge". Time stamp: "{inspection_time}".
+    caption: "AI flags hail bruising, granule loss, and lifted shingles in {inspection_time}. The adjuster took 25 minutes — on foot."
+    onscreen_text: "AI detection: {inspection_time} | Traditional: hours"
+
+  - id: 3
+    name: reveal-side-by-side-report
+    duration: 6
+    role: |
+      The evidence payoff. Side-by-side: adjuster's report (sparse, few items, low dollar)
+      vs drone scan report (comprehensive, line items, higher dollar). This is the
+      "proof-of-mechanism" beat the 2026 algorithm rewards — showing the work.
+    prompt_template: |
+      {style_anchor}. Split-frame or sequential cut. Left/first: adjuster's insurance
+      report form on an iPad — {adjuster_item_count} items visible, modest total.
+      Right/second: drone inspection report on a different iPad — {drone_item_count}
+      items, color-coded damage callouts, dollar values overlaid. Slow zoom on the
+      total comparison. The gap is the story. Voiceover explains item counts.
+    caption: "Adjuster report: {adjuster_item_count} items. Drone scan: {drone_item_count} items — a {damage_amount} difference."
+    onscreen_text: |
+      Adjuster: {adjuster_item_count} items
+      Drone scan: {drone_item_count} items
+      Gap: {damage_amount}
+
+  - id: 4
+    name: teach-what-to-ask-for
+    duration: 4
+    role: |
+      Actionable education. "If your adjuster didn't bring a drone — or didn't use
+      AI imaging — you are leaving money on your roof." Tell the homeowner exactly
+      what to request: a supplemental inspection using AI-assisted drone imaging.
+      This is the save-bait beat — viewers save it for the next adjuster interaction.
+    prompt_template: |
+      {style_anchor}. Contractor back on camera, slightly closer framing. Deliberate,
+      educational tone. Behind: a drone on a truck tailgate (subtle authority prop).
+      On-screen: "Ask for: AI drone inspection report + supplement claim option."
+    caption: "If your adjuster didn't bring a drone — you may be leaving money on your roof. Ask for a supplemental inspection."
+    onscreen_text: "Ask for: AI drone inspection + supplemental claim"
+
+  - id: 5
+    name: cta-free-inspection-no-obligation
+    duration: 3
+    role: |
+      Offer that mirrors the value of the content. "Free drone inspection — we share
+      the report whether you hire us or not." This zero-commitment CTA converts because
+      it removes the sales pressure that storm-funnel buyers fear most.
+      Save-bait close: "Save this for after your next adjuster visit."
+    prompt_template: |
+      {style_anchor}. Direct-to-camera return. Contractor relaxed, confident.
+      Drone visible in background as a passive authority signal.
+      CTA badge animates at bottom: "Free Drone Inspection — No Pressure."
+    caption: "Free drone inspection — we share the full report whether you hire us or not. Save this for after your adjuster visit."
+    onscreen_text: "Free Drone Inspection → Report Shared Either Way"
+
+default_style_anchor: |
+  Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal
+  documentary feel. Vertical 9:16 framing. Warm natural light during day,
+  tungsten work-light for interior B-roll. Conversational, no "Hey guys" openers.
+
+audio:
+  mode: voiceover_required
+  voiceover_required: true
+  voiceover_script: |
+    Beat 1: "This drone found {damage_amount} of damage that the insurance adjuster
+    missed. Let me show you exactly how."
+    Beat 2: "The AI flags hail bruising, granule loss, and lifted shingles in
+    {inspection_time}. The adjuster spent 25 minutes on foot. He missed eleven items."
+    Beat 3: "Adjuster report: {adjuster_item_count} line items. Our drone scan:
+    {drone_item_count} line items. That gap was worth {damage_amount} in supplement
+    coverage this homeowner almost never filed."
+    Beat 4: "If your adjuster didn't use AI drone imaging — you may be leaving money
+    on your roof. Ask specifically for a supplemental inspection and a drone-assisted
+    damage report. You have the right to request it."
+    Beat 5: "Free drone inspection — we share the full report with you whether you
+    hire us or not. Save this for after your next adjuster visit."
+  music_vibe: "tech-documentary underscore — builds steadily, slight rise on beat 3 reveal, resolved on beat 5"
+  caption_style:
+    font: "Helvetica Bold"
+    size: 72
+    color: "white"
+    stroke_color: "black"
+    stroke_width: 6
+    position: "center-bottom"
+    margin_bottom: 240
+    pop_on_word: true
+    number_emphasis: true
+  number_callout_style:
+    color: "#39FF14"    # money green on dollar gap amount
+  sfx_cues:
+    - beat: 2
+      cue: "soft AI-scan ping tone as each flag marker appears on the iPad"
+    - beat: 3
+      cue: "comparison reveal swoosh between adjuster and drone reports"
+    - beat: 4
+      cue: "save-bait chime — gentle, not alarming"
+
+post_production:
+  apply_polish: true
+  polish_layers:
+    - L1
+    - L2
+    - L3   # -14 LUFS
+
+compliance:
+  ai_disclosure_required: true
+  fact_check_required: true              # dollar amounts must reflect real or representative case
+  state_license_overlay: false
+  no_deductible_waiver_language: true
+  no_insurance_fraud_implication: true   # CRITICAL — framing is "you deserve what you're owed," not "scam the insurer"
+  no_warranty_overstatement: true
+  homeowner_release_on_file: required    # drone footage of real houses requires homeowner consent
+  drone_homeowner_release_template: "notes/legal/roofing-homeowner-release-template.md"
+  aigc_disclosure_applied: required
+  before_after_timestamp_required: true  # "Project inspected [Month YYYY]" on any real case footage
+  supplement_claim_framing_note: |
+    Supplement claims framing must position the homeowner as recovering legitimate owed
+    value — NOT as coaching fraud. "You have the right to request" is correct framing.
+    "Here's how to make your claim bigger" is insurance-fraud-adjacent language — never use.
+    FTC scrutiny on misleading insurance-recovery advertising.
+  platform_notes:
+    eagleview_branding: "EagleView Assess, Hover, SkyeBrowse, GAF QuickMeasure are real platforms.
+      Do not display a real platform's UI unless licensed. Use generic representative UI or blur brand."
+
+distribution:
+  primary_platforms: ["tiktok", "instagram_reels", "youtube_shorts", "facebook_feed"]
+  hook_variants_required: 4
+  optimization_target: "saves + profile-visit-to-inspection-booking (high-intent funnel)"
+  cpl_target_meta_form: "$40-100"
+  cpl_target_tiktok: "$30-80"
+  break_even_cpl: "$450"
+  best_deploy_window: "0-30 days post-storm event (supplement-claim window); also year-round credibility building"
+  geo_targeting_note: |
+    Hail-belt states (TX, OK, KS, NE, CO, MN) for storm-funnel variant.
+    Hurricane zone (FL) for wind/hurricane-damage angle.
+    Universal for voluntary-aging discovery angle — lead with "what your roofer's inspection misses."
+
+example_instantiations:
+  texas_hail_supplement_claim:
+    damage_amount: "$14,200"
+    adjuster_item_count: "3 items"
+    drone_item_count: "11 items"
+    drone_platform: "EagleView Assess"
+    inspection_time: "12 minutes"
+    city: "Dallas"
+    state: "Texas"
+    cta_offer: "Free drone inspection — we share the full report whether you hire us or not."
+    compliance_overlay: "Project inspected DFW 2026. Supplement claim results vary. Not a guarantee of coverage."
+    notes: |
+      DFW primary market. Supplement claims are common after hail events — adjusters
+      frequently miss hail bruising on architectural shingles. This case study is
+      representative of common outcomes in the TX hail belt. Verify dollar amounts
+      against real case before publishing.
+
+  florida_hurricane_wind_damage:
+    damage_amount: "$19,800"
+    adjuster_item_count: "4 items"
+    drone_item_count: "14 items"
+    drone_platform: "Hover"
+    inspection_time: "15 minutes"
+    city: "Tampa"
+    state: "Florida"
+    cta_offer: "Free drone inspection — full report shared within 24 hours, no obligation."
+    compliance_overlay: "Project inspected Tampa Bay FL 2026. AOB restrictions apply. See FL Dept Financial Services."
+    notes: |
+      FL hurricane-zone variant. Hurricane wind damage often includes lifted flashing,
+      popped fasteners, and valley damage the adjuster misses. AOB framing hard gate — never
+      push AOB. Supplement claim language only: "you have the right to request."
+
+  ohio_voluntary_aging_discovery:
+    damage_amount: "$8,600"
+    adjuster_item_count: "not applicable"
+    drone_item_count: "8 items"
+    drone_platform: "GAF QuickMeasure"
+    inspection_time: "10 minutes"
+    city: "Columbus"
+    state: "Ohio"
+    hook_variant: "We ran a drone inspection on this 19-year-old roof. Here's what we found that you'd never see from the ground."
+    cta_offer: "Free drone inspection report — no obligation, no pressure."
+    compliance_overlay: "Project inspected Columbus OH 2026. No storm event — voluntary aging inspection."
+    notes: |
+      Voluntary-aging variant: no storm, no insurance. Hook is discovery-focused not
+      supplement-claim-focused. Tone shifts from urgent to educational. Use "what you'd
+      never see from the ground" hook. No insurance claim framing.
+
+ab_queue:
+  - hook: "This drone found {damage_amount} of damage the insurance adjuster missed. Here's how."
+    model: veo3_1
+    duration: 8
+    notes: "control — loss-aversion + dollar amount"
+  - hook: "AI just flagged 11 things wrong with this roof in 60 seconds."
+    model: kling3_0
+    duration: 6
+    notes: "tech-wonder frame — AI specificity as the hook"
+  - hook: "Your adjuster spent 25 minutes on your roof. Our drone spent 12. Here's what it found."
+    model: veo3_1
+    duration: 8
+    notes: "time-efficiency contrast — credibility play for the tech skeptic"
+  - hook: "We run a drone scan on every roof before we touch it. Here's what we see that no one else does."
+    model: seedance1_5
+    duration: 6
+    notes: "process-reveal frame — positions drone as standard, not novelty"
+
+notes_for_render:
+  - "Verbal hook MUST lead — no drone footage in beat 1. This is the anti-pattern gate."
+  - "Drone footage is B-roll. It supports the verbal hook. Never the inverse."
+  - "Dollar amount must be specific and representative — '$14,200' not 'over $14K'"
+  - "Homeowner release required for any identifiable real-property drone footage"
+  - "Supplement claim framing: 'you have the right to request' — never 'here's how to game the claim'"
+  - "Platform AI UI (EagleView, Hover, etc.): do not display real branded UI without license — use generic"
+  - "'Free inspection — report shared either way' is the highest-converting CTA for this format"
+  - "Saves are the primary metric — this is the type of content viewers bookmark for future use"

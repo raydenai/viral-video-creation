@@ -1,0 +1,22 @@
+prompts/genres/_references/
+
+# Rendered videos — keep .json metadata in git (output_url is recoverable from there).
+# Lets the gallery survive `git clone` while keeping the repo small.
+gallery/**/*.mp4
+
+# Byte-compiled / cache
+__pycache__/
+*.pyc
+
+# Master refs / character sheets / scene anchors / end-frames — OVERRIDE the
+# parent .gitignore *.png rule. These are reproducibility-critical: every
+# story render references them as image anchors. Without them, future renders
+# can't reproduce locked-character / locked-location stories.
+!refs/**/*.png
+!refs/**/*.jpg
+!refs/**/*.jpeg
+!refs/**/*.webp
+!characters/**/*.png
+!characters/**/*.jpg
+!characters/**/*.jpeg
+!characters/**/*.webp

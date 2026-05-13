@@ -1,0 +1,250 @@
+framework: plumbing-water-heater-replacement
+version: 0.1
+description: |
+  Water heater replacement explainer. Best margin/CPL ratio in plumbing
+  ($256 CPL on a $1.6K-5.5K ticket, avg $5K for tankless — SearchLight
+  Q1 2026 across $14.6M spend). Hook: "Most homeowners wait until their
+  water heater fails — here's why that costs them an extra $2,000."
+  Targets considered buyers deciding between tank and tankless.
+  Educational + financial. 5 beats, 24s.
+
+  Buyer window: 2-30 days post-symptom (puddle, popping, cold showers).
+  They're on YouTube/Reddit comparing options. This is NOT emergency
+  creative — education-first, designed to own the research phase and
+  convert before the homeowner gets 3 other quotes.
+
+  $600 federal tax credit (IRA § 25C, ENERGY STAR gas tankless UEF ≥0.95)
+  is the secondary hook for tankless upsell. Financing angle kills the
+  sticker-shock objection. LCRR/LCRI context relevant for Northeast/Midwest
+  pre-1940 markets where lead-line replacement intersects with repipe.
+
+vertical: plumbing
+sub_niche: water-heater-replacement
+ticket_tier: mid             # $1.6K-5.5K; tankless 2-3x tank premium
+buyer_journey_phase: comparing
+default_aspect: "9:16"
+default_model: veo3_1
+default_duration: 6
+default_quality: basic
+
+# Variables to swap per render:
+#   {tank_price}           — actual installed tank price, e.g. "1,600"
+#   {tankless_price}       — actual installed tankless price, e.g. "4,200"
+#   {fuel_savings_20yr}    — 20-year fuel savings estimate, e.g. "3,800"
+#   {tax_credit}           — "$600" (IRA § 25C, ENERGY STAR UEF ≥0.95 gas units)
+#   {net_20yr}             — net savings over 20 years (fuel + credit - premium)
+#   {customer_name}        — real customer surname
+#   {monthly_payment}      — example monthly financing payment
+
+default_style_anchor: |
+  Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal
+  documentary feel. Vertical 9:16 framing. Warm natural light during day,
+  tungsten work-light for interior B-roll. Conversational, no "Hey guys" openers.
+
+target_persona:
+  primary:
+    age_range: "35-60"
+    description: "Homeowner with aging water heater (8-15 years), researching replacement options"
+    trigger: "heater leaks, popping sounds, no hot water, saw Roger Wakefield video"
+    primary_block: "sticker shock + tank-vs-tankless confusion"
+    decision_speed: "2-30 days"
+
+beats:
+  - id: 1
+    name: hook-symptom
+    duration: 3
+    role: |
+      Start with the symptom. Not a product pitch. Homeowners
+      notice symptoms before they decide to replace.
+    prompt_template: |
+      {style_anchor}. Close-up of a water heater base with a small
+      puddle forming on the concrete floor. Cut to a hand turning
+      on a tap — water runs lukewarm, then cold. Cut to a
+      tankless unit on a wall with digital display. Text overlay:
+      "Your water heater is talking. Are you listening?"
+      Photorealistic, natural basement light, documentary.
+    caption: "Your water heater is talking. Are you listening?"
+
+  - id: 2
+    name: problem-tank-vs-tankless
+    duration: 6
+    role: |
+      Side-by-side comparison. Tank: $1.6K, 10-15yr life. Tankless:
+      premium 2-3×, 20+yr life, 27-50% fuel savings. Show both.
+    prompt_template: |
+      {style_anchor}. Split frame: left shows a traditional tank
+      water heater (tall cylinder, slightly rusty at base) with
+      on-screen text "Tank: ${tank_price} · 10-15 years"; right
+      shows a sleek wall-mounted tankless unit with digital temp
+      display and on-screen text "Tankless: ${tankless_price} ·
+      20+ years · 27-50% fuel savings". Clean motion graphic
+      labels. Photorealistic, basement + utility room setting.
+    caption: "Tank: ${tank_price} · 10-15 years. Tankless: ${tankless_price} · 20+ years · 27-50% savings."
+
+  - id: 3
+    name: demo-math
+    duration: 8
+    role: |
+      ON-SCREEN TEXT BEAT. The real math: upfront + 20yr fuel +
+      $600 federal tax credit (ENERGY STAR gas ≥0.95 UEF). This
+      is the educational payload that outperforms generic ads.
+    prompt_template: |
+      {style_anchor}. Clean motion graphic on white background.
+      Line 1: "Tankless upfront: ${tankless_price}". Line 2:
+      "20-year fuel savings: ~${fuel_savings_20yr}". Line 3:
+      "Federal tax credit: ${tax_credit} (ENERGY STAR ≥0.95 UEF)".
+      Line 4: "Net over 20 years: ${net_20yr}". Each line animates
+      in. Brand color accent on savings. Professional fintech aesthetic.
+    caption: "Upfront ${tankless_price} · Save ~${fuel_savings_20yr} in fuel · ${tax_credit} tax credit"
+
+  - id: 4
+    name: proof-customer
+    duration: 4
+    role: |
+      Real customer in their home with new tankless unit. Shows
+      the outcome, not just the product.
+    prompt_template: |
+      {style_anchor}. Mid-shot of a 40-something couple in their
+      utility room, smiling next to a new tankless unit mounted
+      on the wall. Husband pointing at the digital display showing
+      120°F. Clean, organized space. Soft work-light. Photorealistic,
+      documentary warmth.
+    caption: "The {customer_name}s switched last month. 'Best decision we made.'"
+
+  - id: 5
+    name: cta-financing
+    duration: 3
+    role: |
+      Financing CTA. "$0 down · ${monthly_payment}/mo · Free
+      removal of old unit." Lower friction than "call for quote."
+    prompt_template: |
+      {style_anchor}. Tablet on a counter showing a financing
+      breakdown. Finger taps "Apply" button. Clean UI, soft
+      window light. Brand logo visible. Photorealistic, warm,
+      inviting.
+    caption: "$0 down · ${monthly_payment}/mo · Free old-unit removal. Comment 'HOT' for quote."
+
+audio:
+  mode: voiceover_required
+  voiceover_required: true
+  voiceover_script: |
+    Beat 1: "Your water heater is talking. Are you listening?"
+    Beat 2: "Tank: {tank_price} dollars, ten to fifteen years. Tankless: {tankless_price} dollars, twenty-plus years, twenty-seven to fifty percent fuel savings."
+    Beat 3: "Upfront: {tankless_price}. Twenty-year fuel savings: about {fuel_savings_20yr}. Federal tax credit: {tax_credit}. Net over twenty years: {net_20yr}."
+    Beat 4: "The {customer_name}s switched last month. Best decision they made."
+    Beat 5: "Zero down. {monthly_payment} a month. Free old-unit removal. Comment HOT for your quote."
+  music_vibe: "warm instrumental — guitar + light piano, trust-building, educational"
+  music_file: music/trust-building-educational.mp3
+  caption_style:
+    font: "Inter Bold"
+    size: 72
+    color: "white"
+    stroke_color: "black"
+    stroke_width: 6
+    position: "center-bottom"
+    margin_bottom: 280
+  sfx_cues:
+    - beat: 1
+      cue: "water drip + tap running"
+    - beat: 2
+      cue: "soft split-screen whoosh"
+    - beat: 3
+      cue: "typographic-reveal whoosh per line"
+    - beat: 5
+      cue: "gentle tablet tap"
+
+post_production:
+  apply_polish: true
+  polish_layers:
+    - L1
+    - L2   # Softer whoosh (-12dB)
+    - L3   # -14 LUFS
+
+compliance:
+  ai_disclosure_required: true
+  fact_check_required: true             # fuel savings % and tax credit amount must be verified before render
+  state_license_overlay: required
+  aigc_disclosure_applied: required
+  federal_credit_disclaimer: required   # MUST include: "ENERGY STAR-certified gas tankless, UEF ≥0.95. Consult your tax advisor." overlay whenever tax credit is claimed
+  financing_apr_disclosure: required    # any $/mo claim requires APR + creditworthiness disclaimer
+  homeowner_release_on_file: optional   # required only if real homeowner appears
+  tax_credit_disclaimer: |
+    "$600 federal tax credit applies to ENERGY STAR-certified gas
+    tankless models with UEF ≥0.95 only. Consult your tax advisor.
+    Credit valid through 2026 per IRA § 25C (Eccotemp 2026)."
+  financing_apr_disclaimer: |
+    "$0 down / {monthly_payment}/mo requires example APR + term
+    disclosure if used in paid ads. See kitchen-financing-explainer
+    framework for full disclaimer overlay spec."
+
+distribution:
+  primary_platforms: ["facebook_feed", "instagram_reels", "tiktok", "youtube_shorts"]
+  notes: "Highest margin/CPL ratio in plumbing. Run Meta + Google Search. Retarget with tankless-explainer for deeper education."
+  hook_variants_required: 4
+  cpl_target_meta_form: "$82-256"
+  cpl_target_google_search: "$82-256"
+
+style_anchors:
+  default_aesthetic_ref: "trustworthy educational — clean utility rooms, real products, real math, no stock B-roll"
+
+example_instantiations:
+  austin_tankless_upsell:
+    tank_price: "1,600"
+    tankless_price: "4,200"
+    fuel_savings_20yr: "3,800"
+    tax_credit: "$600"
+    net_20yr: "$200 net savings over 20 years"
+    customer_name: "Rodriguez"
+    monthly_payment: "189"
+    financing_terms: "Subject to credit approval. Example: $4,200 financed at 9.9% APR = $89/mo for 60 months."
+  denver_tankless_upgrade:
+    tank_price: "1,800"
+    tankless_price: "4,800"
+    fuel_savings_20yr: "4,400"
+    tax_credit: "$600"
+    net_20yr: "$200 net savings over 20 years"
+    customer_name: "Kim"
+    monthly_payment: "215"
+    financing_terms: "Subject to credit approval. Example: $4,800 financed at 9.9% APR = $101/mo for 60 months."
+  chicago_lcrr_market:
+    tank_price: "1,500"
+    tankless_price: "3,900"
+    fuel_savings_20yr: "3,200"
+    tax_credit: "$600"
+    net_20yr: "$300 net savings over 20 years"
+    customer_name: "Patel"
+    monthly_payment: "175"
+    financing_terms: "Subject to credit approval. Example: $3,900 financed at 9.9% APR = $82/mo for 60 months."
+
+ab_queue:
+  - hook: "Your water heater is talking. Are you listening?"
+    model: veo3_1
+    duration: 6
+    notes: "control — symptom hook"
+  - hook: "Tankless saves 27-50% on fuel — here's the real math."
+    model: veo3_1
+    duration: 8
+    notes: "math-led hook — highest save rate"
+  - hook: "We replaced the {customer_name}s' water heater in 4 hours."
+    model: seedance1_5
+    duration: 6
+    notes: "case-study hook"
+  - hook: "$0 down, ${monthly_payment}/mo for endless hot water."
+    model: veo3_1
+    duration: 6
+    notes: "financing hook — extra compliance review required"
+
+required_inputs:
+  - tank_price: "actual tank water heater installed price"
+  - tankless_price: "actual tankless installed price"
+  - fuel_savings_20yr: "actual or representative 20-year fuel savings"
+  - tax_credit: "$600 federal tax credit for qualifying ENERGY STAR gas tankless"
+  - net_20yr: "net cost over 20 years (tankless price minus savings minus credit)"
+  - customer_name: "actual customer surname"
+  - monthly_payment: "example monthly financing payment"
+
+notes_for_render:
+  - "Tankless math must be defensible — homeowners WILL check the numbers. Use actual fuel rates for your region."
+  - "$600 federal tax credit only for ENERGY STAR-certified gas tankless with UEF ≥0.95. Do not promise on electric tankless."
+  - "Financing hook requires APR disclosure if used in paid ads."
+  - "Show real products, not stock B-roll. Generic water heater footage = instant skip signal."

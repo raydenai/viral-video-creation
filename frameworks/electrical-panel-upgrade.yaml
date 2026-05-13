@@ -1,0 +1,275 @@
+framework: electrical-panel-upgrade
+version: 0.1
+description: |
+  HUB NICHE direct-response ad. 100A → 200A panel upgrade. Code-driven demand
+  engine (NEC 2023 / 2026). 5 beats, 21s. Every EV charger, heat pump, induction
+  range, and generator install eventually routes through "is your panel ready?"
+  Build this creative first — it is the acquisition funnel that feeds all other
+  electrical niches.
+
+  Use when: licensed electrical contractor targeting homeowners who own a pre-2000
+  home (likely 100A or 150A service), have an EV on order, are installing a heat
+  pump or induction range, or just got a quote that included "panel upgrade
+  required." This is the bridge hook.
+
+  Don't use for: service-call campaigns (concede to LSA), EV-charger-only ads
+  with 30C angle (use electrical-ev-charger-install), generator installs
+  (use electrical-generator-install), smart-panel upsell (use electrical-smart-panel-tour).
+
+  Jurisdiction note: NEC 2023 AFCI/GFCI expansions cited throughout — verify
+  client's state has adopted NEC 2023 before running (7 states still on NEC 2020
+  as of 2026). Check nfpa.org/codes-and-standards for state adoption status.
+
+source: notes/research-electrical-2026.md §2-§6.1 + notes/electrical-TAKEAWAYS.md
+vertical: electrical
+sub_niche: panel-upgrade
+ticket_tier: mid-to-high
+buyer_journey_phase: considering
+default_aspect: "9:16"
+default_model: veo3_1
+default_duration: 6
+default_quality: basic
+
+# Variables to swap per render:
+#   {state_abbr}            — for state-specific localization
+#   {client_business_name}  — contractor name on the ad
+#   {client_license_num}    — required overlay per electrical-license-overlay-checklist.md
+#   {local_price_low}       — lower end of local install price range
+#   {local_price_high}      — upper end of local install price range
+#   {city}                  — city or metro name
+
+target_persona:
+  primary:
+    age_range: "35-60"
+    home_value: "$300K+"
+    home_age: "pre-2000 (likely 100A or 150A service)"
+    trigger: "EV on order; heat pump quote received; got contractor estimate that said 'panel upgrade required'; insurance inspection flagged overcrowded panel"
+    primary_block: "sticker shock + fear of open permit + 'my panel works fine' denial"
+    decision_lag: "2-8 weeks once they connect the panel to the thing they want to do"
+    jtbd: "Make me code-compliant for the things I want to do next — this is anxiety-driven, not aspirational"
+  secondary:
+    age_range: "28-45"
+    description: "First-time homebuyer who did a home inspection and got a 'recommend panel evaluation' flag"
+    trigger: "inspection report in hand, panicking about insurance"
+
+beats:
+  - id: 1
+    name: hook-bottleneck-reveal
+    duration: 3
+    role: |
+      Pattern interrupt. Lead with the panel close-up — never face-to-cam first.
+      The hook stakes are simple: "Your 100A panel can't do all this." On-screen
+      text lists the four demand drivers (EV + heat pump + induction + dryer) so
+      the viewer self-identifies in the first two seconds. No "Hey guys" opener.
+    prompt_template: |
+      {style_anchor}. Extreme close-up of a crowded 100-amp residential breaker
+      panel — circuit labels hand-written, breakers double-tapped, minimal open
+      slots. Slow push-in. Tungsten work-light illuminates the panel door.
+      Caption animates in word-by-word: "Your 100-amp panel can't do all this."
+      Hard cut to split-frame montage — top-left: Level 2 EV charger on garage
+      wall; top-right: mini-split heat pump outdoor unit; bottom-left: induction
+      range cooktop; bottom-right: electric dryer. Each pops in with a red X
+      overlay. Voiceover, direct and calm: "If you're adding an EV charger, a
+      heat pump, or an induction range — your 100-amp panel may not have the
+      capacity." Photorealistic documentary style, naturalistic film grain.
+    caption: "Your 100-amp panel can't do all this."
+    onscreen_text: "EV charger · Heat pump · Induction · 200A required"
+
+  - id: 2
+    name: problem-code-context
+    duration: 5
+    role: |
+      Educate without lecturing. NEC 2023 + 2026 edition made 200A the new
+      construction default. Give the viewer the code peg ("NEC 220 — 200A is
+      now standard") so they feel informed, not sold to. Include the jurisdiction
+      caveat in the on-screen overlay. Show the real consequence: what happens
+      at the quote stage when the panel isn't ready.
+    prompt_template: |
+      {style_anchor}. Cut to a licensed electrician at a workbench holding a
+      code book open — NEC 2023 visible on the spine. Camera push-in on the
+      page showing "Article 220 — Load Calculation." Voiceover: "Under the
+      2023 and 2026 National Electrical Code, 200 amps is the new construction
+      standard. Most homes built before 2000 are on 100 amps — which was fine
+      until everyone started adding EVs and heat pumps." On-screen text overlay:
+      "NEC 2023 / 2026 — 200A is new construction default." Smaller caveat text
+      beneath: "Verify your state's NEC adoption at nfpa.org."
+      Photorealistic, warm workshop light.
+    caption: "NEC 2023: 200A is now the new construction standard."
+    onscreen_text: "Jurisdiction caveat: verify NEC edition at nfpa.org"
+
+  - id: 3
+    name: side-by-side-reveal
+    duration: 6
+    role: |
+      The visual payoff. Side-by-side of a cramped 100A panel versus a clean,
+      labeled 200A install. This is the money shot — make the contrast cinematic.
+      The 200A panel should look organized, spacious, professionally labeled.
+      Include the permit tag in the 200A shot to pre-answer the permit fear.
+      Pair with the price anchor on screen.
+    prompt_template: |
+      {style_anchor}. Split-screen vertical: LEFT — cramped 100-amp panel,
+      double-tapped breakers, no open slots, hand-written labels barely
+      legible. RIGHT — freshly installed 200-amp panel, circuit breakers
+      neatly organized, printed labels, visible permit inspection tag clipped
+      to the door, open slots for future circuits. Camera holds on the split
+      for two seconds, then RIGHT panel slides to fill the frame. Electrician's
+      hand enters and points to the permit tag. Voiceover: "A proper 200-amp
+      upgrade comes with permits, inspections, and room for everything you
+      want to add — now and in the next decade." Naturalistic tungsten work-light,
+      shallow depth of field on the panel labels.
+    caption: "Before → After. Permitted. Code-compliant. Room to grow."
+    onscreen_text: "Open slots for EV · heat pump · solar · future circuits"
+
+  - id: 4
+    name: proof-price-anchor
+    duration: 4
+    role: |
+      Anchor the price before the viewer walks. Most homeowners assume panel
+      upgrades cost $10K+ — correcting this is the conversion driver. Use local
+      price range not national averages. Include what is covered (labor, permit,
+      inspection). Avoid guaranteeing a specific price — use "starting from" or
+      "most installs in {city} run."
+    prompt_template: |
+      {style_anchor}. Clean overhead shot of a typed job estimate on a clipboard
+      resting on a workbench. Line items legible: "200A panel replacement",
+      "Permit + inspection", "Load calculation", "Labor". Total line reads
+      "{local_price_low}–{local_price_high} installed." Electrician's hand
+      enters and checks the "Permit + inspection INCLUDED" box with a pen.
+      Voiceover: "Most panel upgrades in {city} run {local_price_low} to
+      {local_price_high} installed — permit and inspection included. That's
+      it." Photorealistic, magazine-style overhead product shot.
+    caption: "{local_price_low}–{local_price_high} installed · permitted · inspected"
+    onscreen_text: "Price varies by home size + local utility · free assessment"
+
+  - id: 5
+    name: cta-free-assessment
+    duration: 3
+    role: |
+      Low-friction CTA. "Free panel-load assessment" is the offer — not a sale.
+      The assessment is the lead event. Include state license # overlay per
+      electrical-license-overlay-checklist.md. Direct gaze, slight lean toward
+      camera, confident but not pushy.
+    prompt_template: |
+      {style_anchor}. Tight mid-shot of the electrician from the workbench
+      scene, direct gaze at camera, branded shirt, slight forward lean. Voiceover:
+      "Click below for a free panel-load assessment. We'll tell you exactly
+      what your home needs before you buy that EV or heat pump. {client_business_name}."
+      Logo bug appears bottom-right. State license # overlay bottom-left in
+      small text: "{state_abbr} License #{client_license_num}". Photorealistic
+      documentary portrait.
+    caption: "Free panel-load assessment. No obligation. ↓"
+    onscreen_text: "{client_business_name} · {state_abbr} License #{client_license_num}"
+
+default_style_anchor: |
+  Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal
+  documentary feel. Vertical 9:16 framing. Warm natural light during day,
+  tungsten work-light for interior B-roll. Conversational, no "Hey guys" openers.
+
+audio:
+  mode: voiceover_plus_subtle_music
+  music_vibe: "low-energy instrumental, slight authority build — think educational podcast, not ad jingle. Voiceover must dominate."
+  caption_style:
+    font: "Helvetica Bold"
+    size: 72
+    color: "white"
+    stroke_color: "black"
+    stroke_width: 6
+    position: "center-bottom"
+    margin_bottom: 240
+    number_emphasis: true
+    pop_on_word: true
+  number_callout_style:
+    dollar_color: "#39FF14"
+    code_citation_color: "#FFD700"
+
+post_production:
+  apply_polish: true
+  polish_layers:
+    - L1
+    - L2
+    - L3   # -14 LUFS
+
+compliance:
+  ai_disclosure_required: true
+  fact_check_required: true
+  state_license_overlay: required
+  NEC_jurisdiction_caveat: required   # 7 states still on NEC 2020; cite only adopted edition
+  no_price_guarantee: enforced        # use "most installs run" not "guaranteed price"
+  permit_claim_substantiation: required  # only say "permitted" if client pulls permits on every job
+  before_after_release: required_if_real_job_photos_used
+  generac_trademark_block: enforced
+  no_medical_claims: enforced
+  meta_mars_review_before_paid: required
+
+distribution:
+  primary_platforms: ["facebook_feed", "instagram_reels", "tiktok", "youtube_shorts"]
+  optimization_target: "lead form submits"
+  cpl_target_meta_form: "$25-60"
+  cpl_target_lsa: "$30-70"
+  cpl_target_google_search: "$80-180"
+  hook_variants_required: 4
+  notes: "HUB NICHE — run this FIRST for every electrical client. Concede service-call lane to LSA. This creative targets mid-funnel — homeowners who are 2-8 weeks from booking."
+
+example_instantiations:
+  denver_metro:
+    state_abbr: "CO"
+    client_business_name: "Front Range Electric"
+    client_license_num: "CO EC-00045123"
+    local_price_low: "$3,200"
+    local_price_high: "$5,800"
+    city: "Denver"
+    sample_hook_variant: "Your 100-amp panel can't do all this."
+    target_personas:
+      - "Just got an EV quote and installer said 'panel upgrade required'"
+      - "Heat pump contractor flagged 100A service in load calc"
+
+  texas_suburban:
+    state_abbr: "TX"
+    client_business_name: "Lone Star Panel Pro"
+    client_license_num: "TDLR ME-67890"
+    local_price_low: "$2,200"
+    local_price_high: "$3,800"
+    city: "Austin"
+    sample_hook_variant: "Heat pump + EV + induction range — your 100-amp panel can't handle all three."
+    target_personas:
+      - "Post-Uri homeowner adding whole-home generator (which also needs panel headroom)"
+      - "New induction range buyer who got a panel quote at the appliance store"
+
+  northeast_premium:
+    state_abbr: "MA"
+    client_business_name: "Commonwealth Electrical Services"
+    client_license_num: "MA EL-12345A"
+    local_price_low: "$4,500"
+    local_price_high: "$7,500"
+    city: "Boston"
+    sample_hook_variant: "Your 100-amp panel was fine in 1998. It's the bottleneck now."
+    target_personas:
+      - "Victorian-era homeowner with knob-and-tube and 100A service"
+      - "Mass Save heat pump rebate recipient who needs panel headroom"
+
+notes_for_render:
+  - "Beat 1 must lead with the panel close-up, NOT a face-to-camera introduction"
+  - "Price overlay MUST use local rates — national averages ($2K-$7.5K) are too wide to anchor"
+  - "NEC citation must include jurisdiction caveat overlay — do not cite NEC 2023 without verifying state adoption"
+  - "Permit tag in beat 3 is a compliance signal that doubles as trust-builder — always include"
+  - "Run hook A/B via lab/batch.py with at least 4 hook variants before scaling spend"
+  - "After June 30, 2026: repurpose EV-charger creative budget into this framework — this is the evergreen fallback"
+  - "Cross-post without IG watermark to avoid 30-50% TikTok reach penalty"
+
+ab_queue:
+  - hook: "Your 100-amp panel can't do all this."
+    model: veo3_1
+    duration: 6
+    notes: "control — bottleneck list hook"
+  - hook: "Heat pump + EV + induction = panel upgrade. Here's the math."
+    model: kling3_0
+    duration: 6
+    notes: "math-anchored variant"
+  - hook: "If your panel was installed before 2000, watch this before adding an EV charger."
+    model: veo3_1
+    duration: 8
+    notes: "date-gated authority hook — targets pre-2000 homes"
+  - hook: "Your electrician will quote you a panel upgrade. Here's why they're right."
+    model: veo3_1_lite
+    duration: 6
+    notes: "contractor-trust variant — disarms upsell skepticism"

@@ -1,0 +1,288 @@
+framework: electrical-outlet-violation-listicle
+version: 0.1
+description: |
+  TOP-FUNNEL save-bait — port of listicle-shock-reveal.yaml applied to the
+  electrical vertical. 5 beats, 18s. "5 outlets that violate the 2026 code —
+  Number 4 is illegal in 12 states." Highest save-rate format on Reels (algo
+  weight 2026). Earns saves and builds the remarketing pool without a hard
+  sales ask. Validated pattern: @promes_construction "homeowner special" video
+  (1.1M likes, 21K comments) proves the listicle-shock-reveal format works
+  in the electrical niche at scale.
+
+  Use when: top-of-funnel awareness for licensed electrical contractors.
+  Works in any geography (not geo-constrained like generator). Best for
+  organic + paid top-funnel mix. High save rate = durable remarketing pool.
+
+  Don't use for: bottom-funnel direct response (use proof-stack or direct
+  quote-CTA instead), clients without capacity to run a comment-DM funnel,
+  or any jurisdiction where the NEC 2023 AFCI/GFCI items have NOT been adopted
+  (check nfpa.org before citing specific code).
+
+  Listicle-shock-reveal mechanics: list 5 items, tease that item 4 is the
+  shocker ("illegal in 12 states"), withhold items 4 and 5 to drive
+  "Comment CHECK" lead magnet engagement. Save-bait > like-bait for
+  high-ticket service ads in 2026.
+
+source: notes/research-electrical-2026.md §5 hook-E, §6.4 + listicle-shock-reveal.yaml (parent pattern)
+  + notes/electrical-TAKEAWAYS.md
+vertical: electrical
+sub_niche: outlet-code-violations
+ticket_tier: any   # top-funnel — buyer journey stage unknown at point of save
+buyer_journey_phase: dreaming-to-considering
+default_aspect: "9:16"
+default_model: veo3_1
+default_duration: 6
+default_quality: basic
+
+# Variables to swap per render:
+#   {client_business_name}  — contractor name for the CTA beat
+#   {client_license_num}    — required overlay if promoting a specific contractor
+#   {state_abbr}            — for "illegal in {n} states" variant localizations
+#   {cta_keyword}           — comment keyword for DM funnel (default: CHECK)
+
+# Listicle items (NEC-compliant defaults; verify state adoption before render):
+#   item 1: Bathroom outlet without GFCI protection (NEC 210.8)
+#   item 2: Outdoor receptacle without weatherproof (WR) cover (NEC 406.9)
+#   item 3: Kitchen 15-amp outlet where 20-amp is required (NEC 210.11(C)(1))
+#   item 4 (SHOCKER): Garage daisy-chain extension circuit — illegal in 12 states
+#   item 5: Junction box buried in drywall (withheld — lead magnet)
+
+target_persona:
+  primary:
+    age_range: "30-65"
+    description: "Homeowner who DIY'd some outlets, bought a flipped house, or is prepping for an inspection or home sale"
+    trigger: "saw an 'electrical fail' video; has an outlet that doesn't work right; just got a home inspection report"
+    primary_block: "doesn't know what they don't know — this ad creates the knowledge gap that the contractor fills"
+    jtbd: "Make me feel informed so I don't get embarrassed or caught out — anxiety-avoidance, not aspiration"
+  secondary:
+    age_range: "28-45"
+    description: "Recent home buyer who is doing their first round of DIY fixes and Googling 'is this code?'"
+    trigger: "got a home inspection report with electrical flags"
+
+beats:
+  - id: 1
+    name: hook-list-promise-shocker
+    duration: 2
+    role: |
+      Pattern interrupt. NUMBER + STAKES + SHOCKER TEASE in 2 seconds.
+      Per listicle-shock-reveal pattern: tease item 4 as the shocker
+      ("illegal in 12 states") immediately. Vagueness kills retention.
+      Never "Hey guys" — start mid-thought with the claim. Caption
+      must include the hook line verbatim.
+    prompt_template: |
+      {style_anchor}. Direct-to-camera close-up of an expressive licensed
+      electrician, slight raised eyebrow, delivering the hook with confident
+      hand gesture toward the camera. Voiceover: "5 outlets that violate
+      the 2026 electrical code — and Number 4 is illegal in 12 states.
+      Stay till the end." On-screen text animates word-by-word:
+      "5 outlets that violate the 2026 code." Below in red:
+      "Number 4 → illegal in 12 states." Photorealistic, naturalistic
+      film grain, shallow depth of field. Tungsten work-light fill.
+    caption: "5 outlets that violate the 2026 code — Number 4 is illegal in 12 states."
+    onscreen_text: "Number 4 ↓"
+
+  - id: 2
+    name: items-1-to-3
+    duration: 8
+    role: |
+      Rapid-fire walkthrough of items 1-3. Each gets approximately 2.5s.
+      B-roll of the actual violation — real outlet, real missing cover,
+      real panel. Each clip has an on-screen number badge and one-line
+      caption naming the violation. Voiceover stays punchy.
+      NEC citation on-screen for each adds 20-30% engagement vs. uncited
+      claims. Include jurisdiction caveat once per beat-2 sequence.
+    prompt_template: |
+      {style_anchor}. Sequence of three short B-roll clips, approximately
+      2.5 seconds each, with hard cuts between:
+      CLIP 1 — Bathroom wall with a standard duplex outlet (no GFCI),
+      hand enters and points to the outlet. On-screen badge "1" and
+      caption "Bathroom: no GFCI." Code citation overlay: "NEC 210.8."
+      CLIP 2 — Exterior wall outlet with a standard non-weatherproof
+      cover, slightly open to rain exposure. Badge "2" and caption
+      "Outdoor: no weatherproof cover." Code citation: "NEC 406.9."
+      CLIP 3 — Kitchen counter outlet, close-up on the 15A label.
+      Badge "3" and caption "Kitchen: 15-amp where 20-amp required."
+      Code citation: "NEC 210.11(C)(1)." At the end of clip 3, small
+      caveat text: "Code varies by state — verify NEC edition at nfpa.org."
+      Voiceover over the sequence: "Number one — bathroom without GFCI.
+      Number two — outdoor outlet with no weatherproof cover.
+      Number three — kitchen on a 15-amp circuit where 20 is required."
+      Photorealistic, tungsten work-light, clean residential interiors.
+    caption: "1. No bathroom GFCI · 2. No WR cover · 3. Kitchen 15-amp"
+    onscreen_text: "NEC jurisdiction caveat: verify state adoption at nfpa.org"
+
+  - id: 3
+    name: shocker-reveal-item-4
+    duration: 5
+    role: |
+      THE PAYOFF. Item 4 gets 2-3x more screen time than each of items 1-3.
+      "Garage daisy-chain extension circuit" — illegal in 12 states because
+      it bypasses the breaker protection for that branch circuit. Visual
+      evidence: extension cord running from one outlet to a power strip
+      to another extension cord in a garage. Slow-push camera. Build the
+      case verbally: what it is, why it fails code, what it causes.
+    prompt_template: |
+      {style_anchor}. Slower-paced shot — slow push-in on a garage wall
+      showing a daisy-chain setup: an extension cord running from an
+      outlet to a power strip, then another extension cord from the
+      power strip running along the baseboard to a second device.
+      Slight dramatic tungsten work-light. Voiceover builds: "Number 4:
+      the garage daisy-chain. Plugging extension cords into power strips
+      into more extension cords is a code violation in most states —
+      and illegal in 12 — because it bypasses the branch-circuit breaker
+      protection. This is how garage fires start." On-screen badge "4"
+      in red. On-screen text: "Illegal in 12 states." Below: "Arc fault
+      risk — bypasses branch protection." Camera holds for two seconds
+      on the violation. Photorealistic, slightly gritty, naturalistic.
+    caption: "Number 4: garage daisy-chain. Illegal in 12 states."
+    onscreen_text: "Bypasses branch-circuit protection · arc fault risk"
+
+  - id: 4
+    name: withhold-item-5-lead-magnet
+    duration: 2
+    role: |
+      Withholds item 5 to drive the comment-funnel CTA. Brief bridge beat.
+      Tease "Number 5 is buried in 40% of homes built before 1990."
+      Do NOT reveal item 5 on-screen.
+    prompt_template: |
+      {style_anchor}. Quick cut back to the electrician from beat 1,
+      direct gaze, slight lean toward camera. Voiceover: "Number 5 is
+      buried inside the walls of about 40% of homes built before 1990 —
+      and most homeowners have no idea it's there." On-screen text:
+      "Number 5 → buried in 40% of pre-1990 homes." Hard pause, one beat.
+      Photorealistic, tight mid-shot, shallow depth of field.
+    caption: "Number 5 is hidden in 40% of pre-1990 homes..."
+    onscreen_text: "Comment CHECK to find out ↓"
+
+  - id: 5
+    name: cta-engagement-lead-magnet
+    duration: 1
+    role: |
+      Comment-keyword CTA. Per DreamHomeRenosYYC case study data, this beat
+      drives 80% of comment volume on top listicle videos. Ask a specific
+      opinion-eliciting question + the comment keyword. End on debate or
+      self-report, not generic "follow for more." License overlay required
+      for paid ads.
+    prompt_template: |
+      {style_anchor}. Direct-to-camera close-up. Voiceover: "Which one
+      of these is in your house right now? Comment {cta_keyword} and I'll
+      send you the full 5-item checklist." Bold caption on dark background:
+      "Comment {cta_keyword} for the full list." Contractor brand bug
+      bottom-right if paid ad. License # overlay bottom-left if paid ad.
+      Photorealistic, energetic close-up.
+    caption: "Which one is in your home? Comment CHECK for the full list. ↓"
+    onscreen_text: "Comment CHECK · full checklist sent via DM"
+
+default_style_anchor: |
+  Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal
+  documentary feel. Vertical 9:16 framing. Warm natural light during day,
+  tungsten work-light for interior B-roll. Conversational, no "Hey guys" openers.
+
+audio:
+  mode: voiceover_plus_subtle_music
+  music_vibe: "low-energy instrumental, minimal melody — educational-podcast pace. Voiceover dominates. Slight punch on 'illegal in 12 states'."
+  caption_style:
+    font: "Helvetica Bold"
+    size: 72
+    color: "white"
+    stroke_color: "black"
+    stroke_width: 6
+    position: "center-bottom"
+    margin_bottom: 240
+    pop_on_word: true
+  sfx_cues:
+    - beat: 1
+      cue: "punch-y impact on 'illegal in 12 states'"
+    - beat: 3
+      cue: "soft mistake-buzzer at start of shocker reveal"
+    - beat: 5
+      cue: "comment-ping sound on 'Comment CHECK'"
+
+post_production:
+  apply_polish: true
+  polish_layers:
+    - L1
+    - L2   # whoosh on every cut — keeps the educational pace tight
+    - L3   # -14 LUFS
+
+compliance:
+  ai_disclosure_required: true
+  fact_check_required: true
+  NEC_jurisdiction_caveat: required   # 7 states still on NEC 2020; must caveat NEC 2023 citations
+  state_license_overlay: conditional  # required for paid ads; optional for organic
+  no_medical_claims: enforced
+  generac_trademark_block: enforced
+  comment_keyword_handler_required: true   # "Comment CHECK" requires automated DM responder set up
+  aigc_disclosure_applied: required
+  educational_content_safe_harbor: applies
+
+distribution:
+  primary_platforms: ["instagram_reels", "tiktok", "facebook_feed", "youtube_shorts"]
+  optimization_target: "saves + comments (lead-magnet conversion)"
+  cpl_target_organic: "n/a — list-grow / remarketing pool builder"
+  cpl_target_meta_form: "$20-50"
+  hook_variants_required: 4
+  notes: |
+    Run organic first to validate save rate before paying to amplify.
+    A high save rate (>5% of views) = ready to promote.
+    Without the comment-DM funnel active, this ad is a leaky bucket —
+    do not run without the automated responder.
+
+example_instantiations:
+  national_organic:
+    client_business_name: "Summit Electric"
+    client_license_num: "CO EC-00098765"
+    state_abbr: "CO"
+    cta_keyword: "CHECK"
+    target_personas:
+      - "Homeowner prepping for sale who got an inspection report with 'electrical notes'"
+      - "DIY-curious owner who just added an outlet themselves"
+    notes: "Works nationally — not geo-constrained. Best organic piece in the electrical portfolio."
+
+  texas_paid_topfunnel:
+    client_business_name: "Lone Star Code Check"
+    client_license_num: "TDLR ME-11223"
+    state_abbr: "TX"
+    cta_keyword: "CHECK"
+    target_personas:
+      - "New construction buyer in Houston suburb who wants to verify builder did it right"
+      - "Post-inspection homeowner with 'recommend electrical evaluation' flag"
+    notes: "Paid version requires license overlay. TX is on NEC 2020 in some jurisdictions — verify before citing NEC 2023 items."
+
+  florida_pre_inspection:
+    client_business_name: "Florida Code Pros"
+    client_license_num: "FL EC-13007777"
+    state_abbr: "FL"
+    cta_keyword: "CHECK"
+    target_personas:
+      - "Homeowner listing their house who needs to pass inspection"
+      - "Buyer doing due-diligence before closing on a 1985 ranch home"
+    notes: "FL is on NEC 2023 — all citations valid. FL has strict 4-point inspection requirements that surface these violations."
+
+notes_for_render:
+  - "NEC citation on-screen adds 20-30% engagement vs uncited claims — always show the article number"
+  - "Jurisdiction caveat must appear once in the beat-2 sequence — do not skip"
+  - "Item 5 (buried junction box) must NOT be revealed on-screen — that's the DM lead magnet"
+  - "Comment DM responder must be active BEFORE the video is published — no exceptions"
+  - "Test 3 hook variations: 'illegal in 12 states' vs 'violates 2026 code' vs 'fails inspection'"
+  - "Cross-post WITHOUT IG watermark to avoid 30-50% TikTok reach penalty"
+  - "Cap total runtime at 18s — retention drop accelerates past 20s on this format"
+  - "Save rate target: >5% of views before promoting with paid spend"
+
+ab_queue:
+  - hook: "5 outlets that violate the 2026 code — Number 4 is illegal in 12 states."
+    model: veo3_1
+    duration: 8
+    notes: "control — number + illegal-state shocker hook"
+  - hook: "GFCI behind your fridge is not protection. Here's why."
+    model: veo3_1_lite
+    duration: 6
+    notes: "single-item curiosity hook — faster entry but lower list promise"
+  - hook: "Your home inspector found these 5 violations. Number 4 is the one buyers walk over."
+    model: veo3_1
+    duration: 8
+    notes: "buyer-anxiety hook — targets pre-sale and post-inspection audiences"
+  - hook: "POV: you opened the panel and immediately regretted it."
+    model: veo3_1
+    duration: 6
+    notes: "homeowner-special POV hook — @promes_construction proven format (1.1M likes)"

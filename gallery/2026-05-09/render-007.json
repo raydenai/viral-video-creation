@@ -1,0 +1,30 @@
+{
+  "render_id": "render-007",
+  "supersedes": "render-004",
+  "timestamp": "2026-05-09T18:45:00+00:00",
+  "prompt": "Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal documentary feel. Vertical 9:16 framing. Macro slow-motion close-up of a man's weathered fingertips slowly dragging along a polished finished oak surface, fingers visibly moving across the wood grain from frame-left to frame-right, oil catching soft window light, slight ripple of finger movement, the hand is sliding \u2014 not resting.",
+  "model": "veo3_1",
+  "aspect_ratio": "9:16",
+  "duration": 6,
+  "quality": "basic",
+  "image_path": null,
+  "soul_id": null,
+  "credits_charged": 16.5,
+  "credits_billed": 16.5,
+  "output_url": "https://d8j0ntlcm91z4.cloudfront.net/user_347RgSw1wJB2rhhdjYfuaKuV0iI/hf_20260509_184322_09d548b1-1094-42fc-9d65-842fb6c3d17d.mp4",
+  "job_id": null,
+  "local_path": "/Users/sezars/projects/agency-ai-system/projects/viral-video-creation/gallery/2026-05-09/render-007.mp4",
+  "rating": 3,
+  "notes": "[Claude rating 6/10 from single mid-clip frame, not motion review: Regen with motion-emphatic prompt fix. Hands now significantly more weathered/characterful than render-004, lighting more controlled. Hand still appears resting in stills \u2014 full motion verification needed. Improved over the 4/10 original but didn't fully solve the static-hand issue.]",
+  "hook_archetype": "social-proof",
+  "visual_archetype": "reveal",
+  "self_thumbstop": 0.3,
+  "predicted_hold_15s": 0.45,
+  "vbench_axes": {
+    "subject_consistency": 5,
+    "motion_smoothness": 3,
+    "imaging_quality": 4,
+    "physics_plausibility": 4,
+    "creativity": 3
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "disclosed_id": "story-001-cabinet-transformation-scored-disclosed",
+  "source_path": "/Users/sezars/projects/agency-ai-system/projects/viral-video-creation/gallery/2026-05-09/story-001-cabinet-transformation-scored.mp4",
+  "output_path": "/Users/sezars/projects/agency-ai-system/projects/viral-video-creation/gallery/2026-05-09/story-001-cabinet-transformation-scored-disclosed.mp4",
+  "disclosure_record": {
+    "keywords": "AI-generated,Higgsfield,veo3_1",
+    "comment": "{\"ai_generated\":true,\"ai_generator_platform\":\"Higgsfield\",\"ai_generator_model\":\"veo3_1\",\"ai_disclosure_version\":1,\"ai_provenance_chain\":\"higgsfield-cli/veo3_1\",\"ai_disclosure_added_at\":\"2026-05-09T18:56:13.881814+00:00\",\"ai_disclosure_source_file\":\"story-001-cabinet-transformation-scored.mp4\"}",
+    "description": "AI-generated content. Created with Higgsfield (veo3_1). Compliant with TikTok + Meta + EU AI Act 2026 AIGC disclosure. Use the platform's AI-content toggle in the ad uploader for full compliance.",
+    "creator": "Higgsfield veo3_1",
+    "burn_watermark": false,
+    "watermark_text": null
+  },
+  "metadata_verification": {
+    "keywords_present": true,
+    "description_present": true,
+    "creator_present": false,
+    "comment_json_parsed": true,
+    "ai_generated_field_in_comment_json": true,
+    "embedded_keywords": "AI-generated,Higgsfield,veo3_1"
+  },
+  "platforms_compliant": [
+    "tiktok",
+    "meta",
+    "youtube_shorts",
+    "eu_ai_act"
+  ],
+  "timestamp": "2026-05-09T18:56:14.022827+00:00",
+  "WARNING": "This file is metadata-disclosed AND/OR watermark-disclosed at the lab level. ALSO use the platform's upload-time AI disclosure toggle (TikTok 'AI-generated content', Meta 'AI Info'). Both layers are required for full compliance."
+}

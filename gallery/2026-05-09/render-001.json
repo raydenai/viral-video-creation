@@ -1,0 +1,33 @@
+{
+  "render_id": "render-001",
+  "batch_id": "cabinet-tx",
+  "batch_index": 1,
+  "batch_total": 5,
+  "story_id": "story-001-cabinet-transformation",
+  "framework": "transformation",
+  "beat_name": "before",
+  "timestamp": "2026-05-09T05:01:08+00:00",
+  "prompt": "Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal documentary feel. Vertical 9:16 framing.\nA weary hand on a computer mouse in a corporate cubicle, fluorescent overhead light flickering subtly, gray fabric walls, stacks of paper. Cold blue-white color palette, desaturated, dead atmosphere. Slow push-in on the hand. The energy is exhausted, trapped.",
+  "model": "veo3_1",
+  "aspect_ratio": "9:16",
+  "duration": 6,
+  "quality": "basic",
+  "credits_charged": 16.5,
+  "credits_balance_after": null,
+  "output_url": "https://d8j0ntlcm91z4.cloudfront.net/user_347RgSw1wJB2rhhdjYfuaKuV0iI/hf_20260509_120107_6a3e1dff-8f65-41b1-bf0d-f32b460a1068.mp4",
+  "job_id": null,
+  "local_path": "/Users/sezars/projects/agency-ai-system/projects/viral-video-creation/gallery/2026-05-09/render-001.mp4",
+  "rating": 3,
+  "notes": "Beat 1/5 of cabinet-transformation pilot story (scene-driven, no character ref). [Claude rating 5/10 from single mid-clip frame, not motion review: competent but generic stock-photo feel; hand reads as AI-rendered; 'stakes' archetype is a stretch on a static frame]",
+  "hook_archetype": "curiosity-gap",
+  "visual_archetype": "stakes",
+  "self_thumbstop": 0.2,
+  "predicted_hold_15s": 0.4,
+  "vbench_axes": {
+    "subject_consistency": 4,
+    "motion_smoothness": 3,
+    "imaging_quality": 3,
+    "physics_plausibility": 3,
+    "creativity": 2
+  }
+}

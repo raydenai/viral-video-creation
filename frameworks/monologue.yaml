@@ -1,0 +1,60 @@
+framework: monologue
+description: Single character, single location, talking-to-camera (or POV) story. Easiest character consistency.
+default_aspect: "9:16"
+default_model: veo3_1
+default_duration: 6
+default_quality: basic
+
+beats:
+  - id: 1
+    name: opener
+    duration: 6
+    role: "Direct address. Character looks straight at camera. Hook line."
+    prompt_template: |
+      {style_anchor}. {character_ref} standing in {location}, facing camera directly, mid-sentence delivery, natural hand gesture. Warm key light from camera-left. Confident, casual energy.
+    caption: "{opener_text}"
+
+  - id: 2
+    name: detail-1
+    duration: 6
+    role: "Cutaway to hands / object / process — gives the eye a break from the face."
+    prompt_template: |
+      {style_anchor}. Close-up macro of {character_ref}'s hands working with {object}, sharp detail, shallow depth of field. Same lighting palette as opener for continuity.
+    caption: "{detail1_text}"
+
+  - id: 3
+    name: face-2
+    duration: 6
+    role: "Back to character, different angle — 3/4 profile, looking off-camera."
+    prompt_template: |
+      {style_anchor}. {character_ref} in 3/4 profile in {location}, looking thoughtfully off-camera, mid-thought. Same warm key light, possibly slight rim light. Intimate, reflective."
+    caption: "{face2_text}"
+
+  - id: 4
+    name: detail-2
+    duration: 6
+    role: "Second cutaway — different object/scene element. Adds variety."
+    prompt_template: |
+      {style_anchor}. Detail shot of {detail_subject} in {location}, dust particles in beam of light, textural and tactile. Same color palette.
+    caption: "{detail2_text}"
+
+  - id: 5
+    name: closer
+    duration: 6
+    role: "Back to camera-direct address. Payoff line + CTA."
+    prompt_template: |
+      {style_anchor}. {character_ref} facing camera directly in {location}, slight smile or knowing nod, hand gesture suggesting conclusion. Warm key light, room for end-card text overlay.
+    caption: "{closer_text}"
+
+audio:
+  mode: subtitles_plus_music
+  music_vibe: "low-key, conversational, warm bed — barely there"
+  music_file: music/monologue-warm-bed.mp3
+  caption_style:
+    font: "Helvetica Bold"
+    size: 64
+    color: "white"
+    stroke_color: "black"
+    stroke_width: 5
+    position: "center-bottom"
+    margin_bottom: 220

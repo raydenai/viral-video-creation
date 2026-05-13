@@ -1,0 +1,28 @@
+# Starter hook pack — feed this to lab/batch.py
+# One hook per line. Lines starting with # are ignored.
+# Mix patterns: question, contrarian, bold claim, curiosity gap, social proof.
+# Edit freely — drop your winners back here.
+
+# Question
+Are you still doing this in 2026?
+
+# Bold claim
+I made $72,000 in a slow month.
+
+# Contrarian
+Everything you've been told about this is wrong.
+
+# Curiosity gap
+This one change doubled my revenue. (Most people miss it.)
+
+# Social proof
+2,847 creators are using this. Here's why.
+
+# POV / first-person
+POV: you finally figured out the trick.
+
+# Demonstrative
+Watch what happens in the next 4 seconds.
+
+# Implicit promise
+Save this — you're going to need it later.

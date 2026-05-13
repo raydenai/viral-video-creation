@@ -1,0 +1,41 @@
+{
+  "render_id": "render-015",
+  "batch_id": "f268240a",
+  "batch_index": 5,
+  "batch_total": 5,
+  "timestamp": "2026-05-10T23:51:20.539748+00:00",
+  "hook": "Most homeowners think every EV charger install qualifies for the $1,000 federal credit \u2014 they don't, and June 30 is the deadline",
+  "body": "Direct-to-camera mid-shot of a friendly mid-30s licensed electrician in a branded navy polo, standing next to a wall-mounted Level 2 EV charger in a clean residential garage. Soft natural light streaming in from the open garage door. Caption bar at the bottom of frame reading '$1,000 \u00b7 51 days left'. Cinematic 35mm, naturalistic film grain, shallow depth of field, photorealistic documentary portrait, vertical 9:16 framing",
+  "prompt": "Most homeowners think every EV charger install qualifies for the $1,000 federal credit \u2014 they don't, and June 30 is the deadline. Direct-to-camera mid-shot of a friendly mid-30s licensed electrician in a branded navy polo, standing next to a wall-mounted Level 2 EV charger in a clean residential garage. Soft natural light streaming in from the open garage door. Caption bar at the bottom of frame reading '$1,000 \u00b7 51 days left'. Cinematic 35mm, naturalistic film grain, shallow depth of field, photorealistic documentary portrait, vertical 9:16 framing",
+  "model": "veo3_1_lite",
+  "aspect_ratio": "9:16",
+  "duration": 6,
+  "quality": "basic",
+  "credits_charged": 6,
+  "output_url": "https://d8j0ntlcm91z4.cloudfront.net/user_347RgSw1wJB2rhhdjYfuaKuV0iI/hf_20260510_235024_6a6f4caa-ef70-474e-bc51-27d79b1a37bd.mp4",
+  "job_id": null,
+  "local_path": "/Users/sezars/projects/agency-ai-system/projects/viral-video-creation/gallery/2026-05-10/render-015.mp4",
+  "rating": null,
+  "notes": "",
+  "hook_archetype": null,
+  "visual_archetype": null,
+  "self_thumbstop": null,
+  "predicted_hold_15s": null,
+  "vbench_axes": {
+    "subject_consistency": null,
+    "motion_smoothness": null,
+    "imaging_quality": null,
+    "physics_plausibility": null,
+    "creativity": null
+  },
+  "intended_use": "ad",
+  "ad_platforms": [
+    "tiktok",
+    "meta",
+    "youtube_shorts"
+  ],
+  "ai_disclosure_required": true,
+  "target_persona": "ev-buyer-30c",
+  "pas_phase": null,
+  "micro_hook_count": null
+}

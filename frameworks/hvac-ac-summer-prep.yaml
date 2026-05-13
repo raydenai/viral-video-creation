@@ -1,0 +1,274 @@
+framework: hvac-ac-summer-prep
+version: "1.0"
+description: |
+  Pre-season AC tune-up offer ad. Q2 (April-June) seasonal urgency.
+  Targets Persona C (pre-season anxiety buyer): 1-2 week decision window,
+  driven by heat wave forecast, neighbor's system dying, or last summer's
+  AC struggles. -25% CPL vs. generic HVAC ads on this hook structure per
+  LeadDuo seasonal data. Mirror this framework at Q4 with a furnace/fall-prep
+  variant. The specific "summer's 6 weeks out" countdown + "$79 pre-season
+  price" + "limited slots" combination is the proven CPL reduction formula.
+
+vertical: hvac
+sub_niche: seasonal-tune-up
+ticket_tier: low
+buyer_journey_phase: planning
+default_aspect: "9:16"
+default_model: veo3_1
+default_duration: 5
+default_quality: high
+
+target_persona:
+  primary:
+    age_range: "35-65"
+    description: "Homeowner with pre-season anxiety — heat wave forecast, neighbor's system died last July, or last summer's AC struggled"
+    trigger: "Calendar flips to May. Heat forecast on the news. Neighbor mentions their $700 emergency repair."
+    primary_block: "Forgetting to schedule + perceived low urgency ('it's running fine right now')"
+    decision_speed: "1-2 weeks once triggered; scarcity accelerates"
+    cpl_note: "Pre-season $79 hook achieves -25% CPL vs generic HVAC ads (LeadDuo seasonal data 2026)"
+  secondary:
+    age_range: "30-55"
+    description: "Existing customer who skipped last year's tune-up"
+    trigger: "Receives this ad and remembers they didn't do their spring service"
+
+beats:
+  - id: 1
+    name: hook-seasonal-countdown
+    duration: 3
+    role: |
+      Seasonal countdown hook. "Summer's 6 weeks out." Create urgency without
+      panic. The timeline is the hook — specific numbers feel more real than
+      vague warnings. Visual: a calendar flipping to June, then an outdoor
+      thermometer rising toward 95°F. Lead time + heat wave = the emotional frame.
+    prompt_template: |
+      Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal
+      documentary feel. Vertical 9:16 framing. Warm natural light during day,
+      tungsten work-light for interior B-roll. Conversational, no "Hey guys" openers.
+      Overhead shot of a paper wall calendar spread on a sunlit kitchen island —
+      the May page open, several dates already crossed off in red marker. A hand
+      enters frame and flips the page to June, which has a circled note on a mid-
+      month date: "HEAT WAVE 98°." Hard cut to an exterior shot of a round analog
+      thermometer mounted on a porch post in harsh noon sunlight — the red needle
+      climbing past 90°F toward 95°F, the metal housing hot enough to shimmer
+      slightly. Naturalistic warm tones, documentary feel, no studio light.
+      On-screen text overlay: "Summer's {weeks_out} weeks out. Here's what your
+      AC needs before it hits 95°." Photorealistic throughout.
+    caption: "Summer's {weeks_out} weeks out. Here's what your AC needs before it hits 95°."
+    onscreen_text: "{weeks_out} WEEKS TO SUMMER · Is your AC ready?"
+
+  - id: 2
+    name: problem-failure-modes
+    duration: 5
+    role: |
+      Show the failure modes that cause 90% of July emergency calls. Capacitor
+      with swollen dome, pitted contactor, dirty condenser coils clogged with
+      cottonwood fuzz. These are the real parts that fail. Showing them is the
+      authority move — the homeowner has never seen inside their own unit.
+    prompt_template: |
+      Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal
+      documentary feel. Vertical 9:16 framing. Warm natural light during day,
+      tungsten work-light for interior B-roll. Conversational, no "Hey guys" openers.
+      Fast macro montage — three tight shots under a bright work flashlight:
+      Shot 1: Close-up of an electrolytic start capacitor removed from a condenser
+      unit — the top is visibly domed/bulging outward (sign of failure), a red
+      circle annotation overlaid around the bulge, label text: "Swollen capacitor";
+      Shot 2: Close-up of a contactor's contact points — the metal surfaces pitted
+      and burned black from arcing, red annotation: "Pitted contactor"; Shot 3:
+      Macro of condenser coil fins clogged with thick grey cottonwood fuzz and
+      debris, the fin surface barely visible beneath, red annotation: "Clogged
+      coils = no airflow". A technician's gloved finger enters frame on each shot
+      to point out the failure. On-screen text: "90% of our July emergency calls
+      start here." Photorealistic, documentary, macro lens.
+    caption: "Swollen capacitors. Pitted contactors. Clogged coils. These are 90% of our July emergency calls."
+    onscreen_text: "90% of July emergencies start here"
+
+  - id: 3
+    name: offer-pricepoint-scarcity
+    duration: 6
+    role: |
+      The offer beat. This is the conversion driver. Specific price + "limited
+      slots" creates real scarcity. Don't manufacture fake scarcity — the capacity
+      constraint is real (they do X tune-ups per day; slots actually fill). Show
+      a tech performing the tune-up — the service feels tangible.
+    prompt_template: |
+      Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal
+      documentary feel. Vertical 9:16 framing. Warm natural light during day,
+      tungsten work-light for interior B-roll. Conversational, no "Hey guys" openers.
+      B-roll of an HVAC technician performing a systematic tune-up on a residential
+      condenser unit in a backyard on a clear May morning: they use a fin comb to
+      straighten bent coil fins (tight macro), then check refrigerant pressure with
+      a manifold gauge set (dial close-up), then visually inspect the capacitor
+      (holding it up in the light). The work is methodical and professional.
+      Overlaid as a motion graphic: a clean offer card animates in from the right
+      side of frame — dark background card, large bold white text "${tuneup_price}
+      Pre-Season Tune-Up", brand-accent underline, subtitle text "We do
+      {daily_capacity} of these a day — slots fill fast." The card has a subtle
+      radial brand-color glow. Photorealistic B-roll + clean motion-graphic overlay.
+    caption: "${tuneup_price} Pre-Season Tune-Up · Limited slots. We do {daily_capacity} a day."
+    onscreen_text: "${tuneup_price} PRE-SEASON TUNE-UP · Limited slots"
+
+  - id: 4
+    name: proof-volume-stats
+    duration: 4
+    role: |
+      Social proof with specific numbers. Volume + catch rate. "We did 1,200
+      of these last spring. 72% of issues caught." Numbers = trust when they
+      come from real service records. Don't invent statistics.
+    prompt_template: |
+      Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal
+      documentary feel. Vertical 9:16 framing. Warm natural light during day,
+      tungsten work-light for interior B-roll. Conversational, no "Hey guys" openers.
+      Medium shot of an HVAC technician (30s, clean branded polo, cap) giving a
+      relaxed thumbs-up to a homeowner while standing beside a freshly serviced
+      condenser unit in late-afternoon golden hour light. The homeowner (50s) looks
+      genuinely relieved, coffee mug in hand, leaning in the back doorway. The
+      interaction has the naturalness of a real job-site wrap-up — they're exchanging
+      a few words, not posing. On-screen text overlay animates in a counter sequence:
+      "{last_season_volume} tune-ups last spring" then "→ {catch_rate}% of issues
+      caught before they became emergencies." Clean white typography with brand accent
+      on the percentage number. Photorealistic, documentary warmth.
+    caption: "We did {last_season_volume} of these last spring. {catch_rate}% of issues caught early."
+    onscreen_text: "{last_season_volume} tune-ups last spring · {catch_rate}% issues caught"
+
+  - id: 5
+    name: cta-book-deadline
+    duration: 3
+    role: |
+      Deadline CTA. Specific date creates real scarcity — not "limited time"
+      vagueness. Show a booking calendar with dates greying out. The visual of
+      sold-out dates reinforces the urgency without a single word of pressure.
+    prompt_template: |
+      Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal
+      documentary feel. Vertical 9:16 framing. Warm natural light during day,
+      tungsten work-light for interior B-roll. Conversational, no "Hey guys" openers.
+      Close-up of a smartphone screen displaying an online booking calendar
+      interface — the app is clean and modern, the current week visible. Several
+      dates have a greyed-out "Full" label overlaid on them in muted red text;
+      a handful of remaining dates show green availability indicators. A finger
+      enters frame and taps one of the remaining green dates — a subtle haptic-
+      response animation on the tap. Soft natural window light reflecting off the
+      phone glass at the corner. On-screen text overlay: "Book before {booking_deadline}.
+      Link in bio." Contractor license number in small clean type at the bottom.
+      Photorealistic screen-capture aesthetic.
+    caption: "Book before {booking_deadline}. Link in bio."
+    onscreen_text: "Book before {booking_deadline} · Lic. {license_number}"
+
+default_style_anchor: |
+  Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal
+  documentary feel. Vertical 9:16 framing. Warm natural light during day,
+  tungsten work-light for interior B-roll. Conversational, no "Hey guys" openers.
+
+audio:
+  mode: voiceover_required
+  voiceover_required: true
+  voiceover_script: |
+    Beat 1: "Summer's {weeks_out} weeks out. Here's what your AC needs before it hits ninety-five degrees."
+    Beat 2: "Swollen capacitors, pitted contactors, dirty coils — these are ninety percent of our July emergency calls."
+    Beat 3: "{tuneup_price} dollars for a pre-season tune-up. We do {daily_capacity} of these a day — slots fill fast."
+    Beat 4: "We did {last_season_volume} of these last spring. {catch_rate} percent of issues caught before they became emergencies."
+    Beat 5: "Book before {booking_deadline}. Link in bio."
+  music_vibe: "upbeat seasonal — light percussion + optimistic melody, summer energy, NOT urgent or alarming"
+  music_file: music/upbeat-seasonal-optimistic.mp3
+  caption_style:
+    font: "Inter Bold"
+    size: 76
+    color: "white"
+    stroke_color: "black"
+    stroke_width: 6
+    position: "center-bottom"
+    margin_bottom: 260
+  sfx_cues:
+    - beat: 1
+      cue: "calendar page flip — paper rustle; thermometer needle tick"
+    - beat: 2
+      cue: "each component shot: capacitor buzz, contactor click, airflow whump"
+    - beat: 3
+      cue: "soft ascending chime on price reveal; offer card whooshes in from right"
+    - beat: 4
+      cue: "counter tick sound as stats animate in"
+    - beat: 5
+      cue: "gentle tap on phone screen; soft calendar-close tone"
+
+post_production:
+  apply_polish: true
+  polish_layers:
+    - L1
+    - L2   # Medium-energy whoosh — seasonal urgency without panic
+    - L3   # -14 LUFS
+
+compliance:
+  ai_disclosure_required: true
+  fact_check_required: true              # {last_season_volume} and {catch_rate} must come from actual service records
+  state_license_overlay: required        # License number in caption + on-screen text
+  aigc_disclosure_applied: required
+  offer_price_accuracy: required         # {tuneup_price} must be the actual advertised price — not a teaser bait-and-switch
+  scarcity_substantiation: required      # "Slots fill fast" must reflect actual daily capacity — verify with client's booking system
+  no_medical_claims: not_applicable
+  stats_source_required: required        # "{catch_rate}% of issues caught" must come from verifiable service records, not guesswork
+
+distribution:
+  primary_platforms: ["facebook_feed", "instagram_reels", "tiktok", "youtube_shorts"]
+  seasonal_windows:
+    - Q2: "Primary AC tune-up deploy — April through mid-June"
+    - Q4: "Mirror with furnace/fall-prep variant — October through mid-November"
+  notes: |
+    Deploy in Q2 ONLY. Do not run this ad in Q3 (too late for pre-season framing)
+    or Q1 (wrong season). The -25% CPL gain is seasonal — running outside the
+    window loses the effect. Refresh {weeks_out} and {booking_deadline} weekly
+    during the campaign window. Mirror this at Q4 with hvac-furnace-fall-prep
+    (furnace tune-up, first-cold-front framing, October peak).
+  hook_variants_required: 4
+  cpl_target_meta_form: "$25-60"
+  cpl_benchmark_note: "Pre-season $79 hook achieves -25% CPL vs generic HVAC (LeadDuo seasonal data 2026)"
+  optimization_target: "tune-up bookings"
+
+example_instantiations:
+  - name: "Six weeks out — high-capacity shop"
+    variables:
+      weeks_out: "6"
+      tuneup_price: "79"
+      daily_capacity: "12"
+      last_season_volume: "1,200"
+      catch_rate: "72"
+      booking_deadline: "May 15"
+      license_number: "CO-HVAC-XXXXXX"
+    beat_1_caption: "Summer's 6 weeks out. Here's what your AC needs before it hits 95°."
+    beat_3_onscreen: "$79 PRE-SEASON TUNE-UP · Limited slots"
+    beat_5_onscreen: "Book before May 15 · Lic. CO-HVAC-XXXXXX"
+    notes: "Q2 primary deploy — early May start for June deadline. Refresh weeks_out weekly."
+
+  - name: "Four weeks out — tighter scarcity window"
+    variables:
+      weeks_out: "4"
+      tuneup_price: "89"
+      daily_capacity: "8"
+      last_season_volume: "890"
+      catch_rate: "68"
+      booking_deadline: "May 31"
+      license_number: "TX-HVAC-XXXXXX"
+    beat_1_caption: "Summer's 4 weeks out. Here's what your AC needs before it hits 95°."
+    beat_3_onscreen: "$89 PRE-SEASON TUNE-UP · Limited slots"
+    beat_5_onscreen: "Book before May 31 · Lic. TX-HVAC-XXXXXX"
+    notes: "Late-May deploy when slots are genuinely filling — the tighter window increases urgency authentically"
+
+  - name: "Eight weeks out — early-bird positioning"
+    variables:
+      weeks_out: "8"
+      tuneup_price: "69"
+      daily_capacity: "15"
+      last_season_volume: "1,500"
+      catch_rate: "75"
+      booking_deadline: "April 30"
+      license_number: "AZ-HVAC-XXXXXX"
+    beat_1_caption: "Summer's 8 weeks out. Get ahead of it — here's what your AC needs."
+    beat_3_onscreen: "$69 EARLY-BIRD TUNE-UP · Limited slots"
+    beat_5_onscreen: "Book before April 30 · Lic. AZ-HVAC-XXXXXX"
+    notes: "Early-April deploy for Arizona market (summer arrives sooner). Early-bird pricing at $69 drives urgency without deadline pressure."
+
+notes_for_render:
+  - "Q2 deploy ONLY — April through mid-June. Running outside this window loses the -25% CPL advantage."
+  - "Refresh {weeks_out} and {booking_deadline} every 7-10 days during the campaign window."
+  - "All statistics ({last_season_volume}, {catch_rate}) must come from actual client service records — invented numbers destroy trust when challenged."
+  - "Capacitor, contactor, coil fin visuals in beat 2 must be accurate: swollen dome = bad capacitor, pitted/burned points = bad contactor, fuzz-clogged fins = heat transfer failure. Wrong visuals trigger credibility-killing 'well actually' comments."
+  - "Beat 5 calendar UI: if client uses a specific booking platform (ServiceTitan, HouseCall Pro, Jobber), the calendar screen should match that UI for consistency with the landing page experience."
+  - "Q4 mirror: swap all AC/summer framing to furnace/heating — 'Fall's 6 weeks out. Here's what your furnace needs before first frost.' Same structure, same CPL advantage."

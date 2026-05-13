@@ -1,0 +1,15 @@
+{
+  "scored_id": "dragon-story",
+  "source_target_id": "dragon-story-rough-v2",
+  "source_video": "/Users/sezars/projects/agency-ai-system/projects/viral-video-creation/gallery/2026-05-09/dragon-story-rough-v2.mp4",
+  "music": "/Users/sezars/projects/agency-ai-system/projects/viral-video-creation/music/placeholder-magical-pad.mp3",
+  "voice": null,
+  "voice_synthesized": false,
+  "music_volume": 0.6,
+  "voice_volume": null,
+  "duck_threshold": null,
+  "duck_ratio": null,
+  "loudness_target_i": -14.0,
+  "loudness_target_tp": -1.0,
+  "timestamp": "2026-05-09T19:28:12.700202+00:00"
+}

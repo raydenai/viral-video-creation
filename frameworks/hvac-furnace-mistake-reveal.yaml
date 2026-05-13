@@ -1,0 +1,241 @@
+framework: hvac-furnace-mistake-reveal
+version: "1.0"
+description: |
+  Top-of-funnel save-bait / lead-magnet ad. Listicle-shock-reveal port for
+  HVAC — ported from kitchen-mistake-reveal.yaml structure. 5 beats, 20s.
+  Targets the DIY-curious homeowner Googling "furnace replacement mistakes"
+  or "how to spot HVAC upselling." NOT a direct-response sales ad — this is
+  a content ad that earns saves (high algorithm weight 2026), builds the
+  remarketing pool, and converts to "Comment GUIDE" lead magnet. The Reddit
+  pattern (r/HVACAdvice, $29K-quote teardowns) proves this audience is large
+  and actively seeking this content. Trust is the actual product here.
+
+vertical: hvac
+sub_niche: furnace-replacement
+ticket_tier: high
+buyer_journey_phase: dreaming
+default_aspect: "9:16"
+default_model: veo3_1_lite               # Lower-cost model intentional — high volume format
+default_duration: 5
+default_quality: basic                    # Basic quality fine for educational save-bait
+
+target_persona:
+  primary:
+    age_range: "30-65"
+    description: "Homeowner researching a furnace replacement, possibly Googling after getting a quote that felt too high"
+    trigger: "Got a quote above $20K; suspects upselling; wants to feel informed before any tech visits"
+    primary_block: "Fear of being taken advantage of — the r/HVACAdvice $29K-quote pattern"
+    research_mode: "Active Googler and saver — will screenshot this content"
+
+beats:
+  - id: 1
+    name: hook-list-promise
+    duration: 2
+    role: |
+      Pattern interrupt. NUMBER + STAKES. Bold typography fills the frame.
+      "5 mistakes that wreck a furnace replacement." Then immediately to
+      mistake #1 — no buildup, no intro, no company name. The hook IS
+      the content. If the first 2 seconds don't deliver value, the rest
+      doesn't matter.
+    prompt_template: |
+      Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal
+      documentary feel. Vertical 9:16 framing. Warm natural light during day,
+      tungsten work-light for interior B-roll. Conversational, no "Hey guys" openers.
+      Bold typographic motion graphic on a deep charcoal background. The number
+      "5" drops in first in a large brand-accent color, followed by the words
+      "mistakes that wreck a furnace replacement" animating in per-word, white
+      Inter Bold, each word hitting with a light typographic punch. The total
+      phrase completes, then holds for one beat — the viewer reads it, registers
+      it, commits. No logo, no face, no intro. Minimalist, high contrast,
+      phone-legible at thumbnail scale.
+    caption: "5 mistakes that wreck a furnace replacement."
+    onscreen_text: "5 MISTAKES THAT WRECK A FURNACE REPLACEMENT"
+
+  - id: 2
+    name: mistake-1-manual-j-sizing
+    duration: 5
+    role: |
+      Mistake #1 — "Sizing by square foot only." This is the Manual J
+      argument. Show a contractor with a tape measure (the wrong way) vs.
+      a Manual J calculation sheet (the right way). Voice-over explains
+      why square-footage-only sizing produces over/undersized systems and
+      wastes money. Visual specificity builds credibility.
+    prompt_template: |
+      Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal
+      documentary feel. Vertical 9:16 framing. Warm natural light during day,
+      tungsten work-light for interior B-roll. Conversational, no "Hey guys" openers.
+      Split vertical frame. Left half: a contractor in a dusty polo kneeling on a
+      living room floor with a retractable tape measure stretched across the width
+      of the room — a calculator resting on his knee, expression casual and
+      dismissive. This is the shortcut. Right half: a tablet on a clean desk
+      displaying a Manual J load calculation form — visible fields include
+      "Insulation R-value," "Window SHGC," "Infiltration CFM," "Design cooling load
+      BTU/hr" — a red highlight marker over the phrase "Square footage only = sizing
+      error" written in a margin annotation. Top of frame text overlay: "MISTAKE #1"
+      in brand accent color. Photorealistic, shallow depth of field, documentary.
+    caption: "1. Sizing by square foot only — Manual J or it's wrong."
+    onscreen_text: "MISTAKE #1 · Sizing: Square foot only = Wrong"
+
+  - id: 3
+    name: mistake-2-ductwork-skip
+    duration: 5
+    role: |
+      Mistake #2 — "Skipping ductwork inspection." Dirty duct interior vs.
+      sealed duct — macro contrast. Voice explains 30% efficiency loss from
+      leaky ducts. This visual is the credibility pivot — showing the
+      inside of ducts is something most contractors never do on camera.
+    prompt_template: |
+      Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal
+      documentary feel. Vertical 9:16 framing. Warm natural light during day,
+      tungsten work-light for interior B-roll. Conversational, no "Hey guys" openers.
+      Side-by-side macro shots with a thin dividing line between them. Left side:
+      interior of a flex duct section lit by a work flashlight — the inside surface
+      is coated with grey-brown dust, a visible disconnected seam with a gap where
+      conditioned air is escaping into the attic, and a red arrow overlay pointing
+      to the leak point. Right side: a properly sealed rigid metal duct with mastic
+      sealant visible at every joint, reflecting clean and shiny under the flashlight.
+      Technician's gloved hand enters frame on the right side, running a finger
+      along the sealed joint to show the solidness. Text overlay: "MISTAKE #2" at
+      top. On-screen data: "Leaky ducts = 30% efficiency loss." Photorealistic.
+    caption: "2. Skipping ductwork inspection — 30% efficiency loss from leaky ducts."
+    onscreen_text: "MISTAKE #2 · Leaky ducts = 30% efficiency loss"
+
+  - id: 4
+    name: mistake-3-phone-quote
+    duration: 5
+    role: |
+      Mistake #3 — "Trusting an over-the-phone quote." The $5K+ swing
+      argument. Show a homeowner receiving a wide-ranging quote, then
+      a comparison of phone estimate vs. in-home assessment. This speaks
+      directly to the r/HVACAdvice "$29K for a 1,000 sq ft house" pattern.
+    prompt_template: |
+      Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal
+      documentary feel. Vertical 9:16 framing. Warm natural light during day,
+      tungsten work-light for interior B-roll. Conversational, no "Hey guys" openers.
+      Mid-shot of a homeowner (40s) standing in their kitchen, phone pressed to
+      their ear, pen hovering over a notepad — they've written "$16,000??" with
+      two question marks, circled in red. Their expression is somewhere between
+      confused and suspicious. Cut to a split-screen price comparison graphic:
+      left card "Phone Estimate: $16,000" with a frowning emoji; right card
+      "In-Home Assessment: $21,500" with a magnifying glass emoji — showing the
+      phone quote can both over-quote AND under-quote real scope. A red bracket
+      below the two cards: "Up to $5,000+ difference in scope." Top of frame
+      text overlay: "MISTAKE #3". Photorealistic on the homeowner, clean motion
+      graphic on the comparison cards.
+    caption: "3. Trusting an over-the-phone quote — $5K+ scope swings are common."
+    onscreen_text: "MISTAKE #3 · Phone quote ≠ real scope"
+
+  - id: 5
+    name: hook-the-rest
+    duration: 3
+    role: |
+      Withhold mistakes 4 and 5 — drive to the lead magnet. "Comment GUIDE
+      for mistakes 4 and 5 in our free furnace-replacement handbook." This
+      is the conversion mechanism. Mistake 4 should be seeded as the one
+      "that voids your warranty" in the voiceover tease — maximum save-bait.
+    prompt_template: |
+      Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal
+      documentary feel. Vertical 9:16 framing. Warm natural light during day,
+      tungsten work-light for interior B-roll. Conversational, no "Hey guys" openers.
+      Bold typographic motion graphic on the same deep charcoal background from
+      beat 1 — visual continuity ties the ad together. Center frame: large white
+      text "Mistakes 4 & 5" animates in, followed by a right-pointing arrow in
+      brand accent color, then "→ Free Guide" on the next line. Below: smaller
+      text "Number {shocker_number} will void your warranty." Then at the very
+      bottom, a brand-color CTA bar with white text: "Comment GUIDE". An animated
+      comment-bubble icon pulses gently beside it. Minimalist, high-contrast,
+      action-driving.
+    caption: "Mistakes 4 & 5 in our free guide. Number {shocker_number} will void your warranty. Comment GUIDE."
+    onscreen_text: "Mistakes 4 & 5 → Free Guide · Comment GUIDE"
+
+default_style_anchor: |
+  Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal
+  documentary feel. Vertical 9:16 framing. Warm natural light during day,
+  tungsten work-light for interior B-roll. Conversational, no "Hey guys" openers.
+
+audio:
+  mode: voiceover_required
+  voiceover_required: true
+  voiceover_script: |
+    Beat 1: "Five mistakes that wreck a furnace replacement."
+    Beat 2: "Number one — sizing by square foot only. Manual J load calculation or it's wrong. Square footage alone misses insulation, windows, infiltration — your system ends up the wrong size."
+    Beat 3: "Number two — skipping ductwork inspection. Leaky ducts cost you 30 percent efficiency before the new furnace even runs."
+    Beat 4: "Number three — trusting an over-the-phone quote. We've seen five-thousand-dollar swings between phone estimates and actual in-home scope."
+    Beat 5: "Mistakes four and five are in our free guide. Number {shocker_number} will void your warranty. Comment GUIDE."
+  music_vibe: "energetic educational — light percussion + bass groove, podcast-feel, NOT dramatic"
+  music_file: music/educational-energetic-light.mp3
+  caption_style:
+    font: "Inter Bold"
+    size: 80
+    color: "white"
+    stroke_color: "black"
+    stroke_width: 7
+    position: "center-bottom"
+    margin_bottom: 240
+  sfx_cues:
+    - beat: 1
+      cue: "punch-y typographic impact on each word reveal — not a ding, a tap"
+    - beat: 2
+      cue: "tape-measure click + soft error-buzzer on left frame"
+    - beat: 3
+      cue: "air-duct whoosh + leak hiss on left frame; solid tap on sealed duct on right"
+    - beat: 4
+      cue: "phone handset clunk; red-pen circle scratch on the notepad"
+
+post_production:
+  apply_polish: true
+  polish_layers:
+    - L1
+    - L2   # Whoosh on every cut — keeps the educational pace tight and addictive
+    - L3   # -14 LUFS
+
+compliance:
+  ai_disclosure_required: true
+  fact_check_required: true               # "30% efficiency loss" and "5K+ swing" must be substantiated — cite BDR or Energy Star data
+  state_license_overlay: optional         # Not making a service claim — educational safe harbor; include if running as paid ad
+  homeowner_release_on_file: not_applicable   # Using rendered visuals throughout
+  educational_content_safe_harbor: applies    # Genuine educational content — lower regulatory risk
+  aigc_disclosure_applied: required
+  comment_keyword_handler_required: true  # "Comment GUIDE" requires automated DM responder set up before launch
+  no_medical_claims: not_applicable
+  shocker_must_be_true: required          # The "voids your warranty" teaser for mistake 4 must refer to a real warranty-voiding action
+
+distribution:
+  primary_platforms: ["instagram_reels", "tiktok", "facebook_feed", "youtube_shorts"]
+  hook_variants_required: 6              # High variance — test "5 mistakes" vs "3 things" vs "$29K teardown"
+  optimization_target: "saves + comments (lead-magnet conversion)"
+  cpl_target_meta_form: "$15-30"
+  cpl_target_tiktok: "$10-25"
+  follow_on_required: "DM responder + email sequence — without these, the lead-magnet CTA is a leaky bucket"
+
+example_instantiations:
+  - name: "Standard 5-mistake reveal — warranty void tease"
+    variables:
+      shocker_number: "4"
+      shocker_tease: "voids your warranty entirely"
+    beat_5_caption: "Mistakes 4 & 5 in our free guide. Number 4 will void your warranty. Comment GUIDE."
+    notes: "Control variant. Mistake 4 should be: 'Installing a higher-SEER unit without replacing refrigerant line sets voids most manufacturer warranties.' True, verifiable, shocking."
+
+  - name: "Reddit-inspired $29K quote teardown hook"
+    variables:
+      shocker_number: "5"
+      shocker_tease: "is illegal in 12 states"
+    beat_1_caption: "A homeowner just got quoted $29K for a furnace and AC. Here's what they missed."
+    beat_5_caption: "Mistakes 4 & 5 in our free guide. Number 5 is illegal in some states. Comment GUIDE."
+    notes: "Lead with the r/HVACAdvice pattern — high save rate on this hook. Verify the 'illegal' claim against state contractor-scope regulations before rendering."
+
+  - name: "Shorter 3-mistake variant for 15s placement"
+    variables:
+      shocker_number: "3"
+      shocker_tease: "costs you $3K in extra fuel per year"
+    beat_1_caption: "3 mistakes that are costing you on your furnace replacement."
+    beat_5_caption: "Mistake 3 is in our free guide — it costs $3K in extra fuel. Comment GUIDE."
+    notes: "Collapse beats 2-4 to 3 seconds each for 15s placement. Test against full-length for completion rate."
+
+notes_for_render:
+  - "Test 6 hook variations for this framework — hook variance is 300%+ on educational HVAC. Single hook ≠ a test."
+  - "The 'comment GUIDE' mechanism requires a DM automation (ManyChat or equivalent) to be live before any paid traffic runs"
+  - "Manual J in beat 2 — the technical term earns instant credibility with the Googling-homeowner audience. Don't simplify it out."
+  - "Duct interior in beat 3 must show real ductwork failure modes — cottonwood fuzz, disconnected flex duct, mastic-less joints. Wrong visuals trigger 'well actually' comments that destroy trust."
+  - "The withheld mistakes in beat 5 should be genuinely surprising — refrigerant line set issue (warranty void), EPA 608 certification requirement (legal). Seed the tease accurately."
+  - "veo3_1_lite is intentional for this format — save the render budget, this is a high-volume test format"

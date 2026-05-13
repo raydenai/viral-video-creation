@@ -1,0 +1,33 @@
+{
+  "render_id": "render-004",
+  "batch_id": "cabinet-tx",
+  "batch_index": 4,
+  "batch_total": 5,
+  "story_id": "story-001-cabinet-transformation",
+  "framework": "transformation",
+  "beat_name": "breakthrough",
+  "timestamp": "2026-05-09T05:01:08+00:00",
+  "prompt": "Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal documentary feel. Vertical 9:16 framing.\nClose-up of a hand running smoothly along a perfectly finished oak surface, fingertips trailing through golden grain, soft natural window light, oil glistening on the wood. A slow, satisfied gesture. The wood looks alive. Beautiful, refined craftsmanship.",
+  "model": "veo3_1",
+  "aspect_ratio": "9:16",
+  "duration": 6,
+  "quality": "basic",
+  "credits_charged": 16.5,
+  "credits_balance_after": null,
+  "output_url": "https://d8j0ntlcm91z4.cloudfront.net/user_347RgSw1wJB2rhhdjYfuaKuV0iI/hf_20260509_120109_93bb6680-4ea9-445b-a071-81bc352147b4.mp4",
+  "job_id": null,
+  "local_path": "/Users/sezars/projects/agency-ai-system/projects/viral-video-creation/gallery/2026-05-09/render-004.mp4",
+  "rating": 2,
+  "notes": "Beat 4/5 of cabinet-transformation pilot story (scene-driven, no character ref). [Claude rating 4/10 from single mid-clip frame, not motion review: underwhelming \u2014 prompt asked for hand running smoothly along finished oak with fingertips trailing through grain, but rendered just shows hand resting flat on counter; misses the prompt intent]",
+  "hook_archetype": "social-proof",
+  "visual_archetype": "reveal",
+  "self_thumbstop": 0.15,
+  "predicted_hold_15s": 0.3,
+  "vbench_axes": {
+    "subject_consistency": 4,
+    "motion_smoothness": 2,
+    "imaging_quality": 3,
+    "physics_plausibility": 4,
+    "creativity": 1
+  }
+}

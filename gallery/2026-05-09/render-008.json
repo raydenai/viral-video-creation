@@ -1,0 +1,30 @@
+{
+  "render_id": "render-008",
+  "supersedes": "render-002",
+  "timestamp": "2026-05-09T18:45:00+00:00",
+  "prompt": "Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal documentary feel. Vertical 9:16 framing. A hand pushes open a heavy wooden door, sunlight pouring through warm amber, dust particles drifting in golden light, the silhouette of a workshop visible beyond. The light shifts from cold blue to warm amber as the door opens. Slow, decisive motion.",
+  "model": "veo3_1",
+  "aspect_ratio": "9:16",
+  "duration": 6,
+  "quality": "high",
+  "image_path": null,
+  "soul_id": null,
+  "credits_charged": 16.5,
+  "credits_billed": 16.5,
+  "output_url": "https://d8j0ntlcm91z4.cloudfront.net/user_347RgSw1wJB2rhhdjYfuaKuV0iI/hf_20260509_184322_3015e640-134f-4f43-b77c-42ed35aea3e9.mp4",
+  "job_id": null,
+  "local_path": "/Users/sezars/projects/agency-ai-system/projects/viral-video-creation/gallery/2026-05-09/render-008.mp4",
+  "rating": 5,
+  "notes": "[Claude rating 8/10 from single mid-clip frame, not motion review: HIGH quality graduation of render-002 (the door/amber winner). Sharper texture, dust particles clearly visible, warm/cool contrast pronounced, workshop visible in detail beyond door. The hand grasps with conviction. This is shippable.]",
+  "hook_archetype": "curiosity-gap",
+  "visual_archetype": "reveal",
+  "self_thumbstop": 0.65,
+  "predicted_hold_15s": 0.75,
+  "vbench_axes": {
+    "subject_consistency": 5,
+    "motion_smoothness": 4,
+    "imaging_quality": 5,
+    "physics_plausibility": 4,
+    "creativity": 5
+  }
+}

@@ -1,0 +1,179 @@
+framework: kitchen-aging-in-place
+description: |
+  THE WHITE-SPACE FRAMEWORK. Per 2026 Houzz Trends, 53% of kitchen remodels
+  addressed special needs (up from 48% in 2025) — and almost no remodelers
+  run dedicated accessibility ads. This is the first-mover lane. Targets
+  homeowners 50+ designing for the next 30 years in their home, but ALSO
+  Gen X parents whose own parents are aging. 5 beats, 22s.
+
+vertical: kitchen-remodeling
+sub_niche: aging-in-place
+ticket_tier: high
+buyer_journey_phase: planning
+default_aspect: "9:16"
+default_model: veo3_1
+default_duration: 6
+default_quality: high
+
+target_persona:
+  primary:
+    age_range: "50-70"
+    income: "$150K+ HHI / liquid assets $500K+"
+    home_value: "$600K+"
+    trigger: "noticing strain reaching upper cabinets; recent fall scare; spouse health concern"
+    primary_block: "denial — 'I'm not THAT old'"
+  secondary:
+    age_range: "40-55"
+    relationship: "Gen X buying for aging parents OR planning their own forever-home"
+    trigger: "parent moved in, or planning retirement-property purchase"
+
+beats:
+  - id: 1
+    name: hook-future-frame
+    duration: 3
+    role: |
+      Reframe. Don't say "accessible" or "elderly" — say "designed for the
+      next 30 years in your home." Visual is universal: someone moving
+      gracefully through a beautiful kitchen. The accessibility features
+      are subtle, integrated, and beautiful. NOT clinical, NOT institutional.
+    prompt_template: |
+      {style_anchor}. Confident 60-something homeowner moving gracefully
+      through a beautiful modern kitchen at golden hour. Wide-leg pants,
+      cashmere sweater, glass of wine in hand. Camera follows them at
+      hip-level — they walk past a low-profile island, brass pull falls
+      effortlessly under their hand. Photorealistic, magazine-quality.
+    caption: "Designed for the next 30 years in your home."
+
+  - id: 2
+    name: contrast-reach-then-pull
+    duration: 5
+    role: |
+      The functional reveal. Same person, same kitchen — but now we see
+      the THOUGHTFULNESS. They reach UP to the upper cabinet (subtle
+      strain), then we cut to a pull-down shelf system gliding the items
+      DOWN to them. Caption: "Beautiful is also reachable."
+    prompt_template: |
+      {style_anchor}. Mid-shot of homeowner reaching up toward the upper
+      cabinet — slight pause as they consider it. Cut to elegant
+      pull-down shelf system smoothly descending from the upper cabinet,
+      revealing dishes at counter level, brought down by a soft pneumatic
+      mechanism. Tight macro of the smooth glide. Photorealistic,
+      cinematic warm tones.
+    caption: "Beautiful is also reachable."
+
+  - id: 3
+    name: features-elegant-details
+    duration: 6
+    role: |
+      Quick montage of the design moves — but each shown as DESIGN, not
+      MEDICAL. Pullout base cabinets with soft-close. 36" wide cabinet
+      pulls (same hardware the architecture magazines feature). Lever
+      faucet (already standard high-end). Integrated under-counter task
+      lighting that turns on as hand approaches. Each frame ~1.2s.
+    prompt_template: |
+      {style_anchor}. Fast macro montage of premium kitchen details:
+      pullout base cabinet sliding open with soft-close glide (revealing
+      organized pots), tight on a 36-inch cup-pull cabinet handle being
+      grasped easily, lever faucet handle being lifted with one finger,
+      under-cabinet task light fading on as hand approaches. Each shot
+      1.2 seconds. Photorealistic, brass/marble/walnut palette,
+      ultra-premium aesthetic.
+    caption: "Pullouts. Wide pulls. Lever faucets. Task lighting."
+
+  - id: 4
+    name: proof-multigenerational
+    duration: 4
+    role: |
+      The emotional payoff. Three generations in the kitchen — adult
+      child, parent (60-70), grandchild — all moving comfortably in the
+      space. The kitchen WORKS for everyone. Sells the "forever home"
+      narrative. NO obvious accessibility devices in frame.
+    prompt_template: |
+      {style_anchor}. Wide shot of a multi-generational family in the
+      finished kitchen at evening: adult daughter (40s) at island,
+      mother (65) chopping vegetables at lowered prep zone, grandchild
+      (8) reaching into a base pullout for a snack. Warm pendant light,
+      lived-in, joyful. Soft handheld camera slowly tracking right.
+      Photorealistic, anamorphic warm tones.
+    caption: "One kitchen. Every season of life."
+
+  - id: 5
+    name: cta-universal-design
+    duration: 3
+    role: |
+      CTA — "Universal Design consultation, free." Reframes the
+      consultation as forward-looking, not corrective.
+    prompt_template: |
+      {style_anchor}. Designer at a clean desk reviewing a 3D rendering
+      of a kitchen on a tablet — camera focuses on the rendering. Soft
+      window light. Photorealistic.
+    caption: "Free Universal Design consultation. Comment 'FOREVER'."
+
+audio:
+  mode: voiceover_plus_music
+  music_vibe: "warm cinematic — piano + cello, dignified, hopeful, NOT mournful"
+  music_file: music/cinematic-warm-dignified.mp3
+  voiceover_required: false
+  caption_style:
+    font: "Inter Bold"
+    size: 76
+    color: "white"
+    stroke_color: "black"
+    stroke_width: 6
+    position: "center-bottom"
+    margin_bottom: 260
+  sfx_cues:
+    - beat: 2
+      cue: "subtle pneumatic glide of pull-down shelf"
+    - beat: 3
+      cue: "soft-close click → wood drawer glide → faucet snap → LED hum-on"
+    - beat: 4
+      cue: "warm family-kitchen ambience: light chatter, knife on board, pan sizzle"
+
+post_production:
+  apply_polish: true
+  polish_layers:
+    - L1
+    - L2   # Whoosh softer (-12dB) — this story's tone is calm
+    - L3   # -14 LUFS
+    - L4   # Motion-bridge optional on beat 1↔2 if needed
+
+compliance:
+  before_after_disclosure: not_applicable
+  contractor_license_overlay: required
+  homeowner_release_on_file: required        # using real homes for beats 1-4
+  ada_terminology_check: required            # don't use "handicapped"; use "Universal Design"
+  age_targeting_compliance: review            # Meta restricts age targeting on protected categories — review per platform rules
+  aigc_disclosure_applied: required
+  financing_apr_disclaimer: not_applicable
+
+distribution:
+  primary_platforms: ["facebook_feed", "instagram_reels", "youtube_shorts"]
+  notes: "Skews older audience — Facebook outperforms TikTok for this demo. Don't waste budget on TikTok variant unless secondary persona (Gen X buying for parents) is the target."
+  hook_variants_required: 4
+  cpl_target_meta_form: "$60-100"           # Older demo = higher CPL but higher LTV
+  cpl_target_meta_landing: "$130-220"
+
+style_anchors:
+  default_kitchen_aesthetic_ref: "transitional luxury — white shaker cabinets, brass hardware, marble island, oak floors, pendant lights"
+  alternate_aesthetics:
+    - "warm modern — natural wood + cream, soft minimalism"
+    - "classic traditional — raised-panel cabinets, granite, warm wood, woven rugs"
+
+ab_queue:
+  - hook: "Designed for the next 30 years in your home."
+    model: veo3_1
+    duration: 6
+    notes: "control — future-frame hook"
+  - hook: "Your kitchen should grow with you."
+    model: veo3_1
+    duration: 6
+    notes: "softer aspirational variant"
+  - hook: "When my mom moved in, we redesigned everything."
+    model: kling3_0
+    duration: 6
+    notes: "narrative hook for secondary persona (Gen X with aging parents)"
+  - hook: "Most kitchens are designed for one decade. Ours are designed for three."
+    model: veo3_1
+    duration: 8
+    notes: "claim-led hook"

@@ -1,0 +1,58 @@
+# Renovexus — lead-gen marketplace for remodel niche.
+# Internal brand. Avatar: Sarah Mitchell (42, anxious home seller).
+# Full strategy: ../../docs/renovexus-strategy.md
+
+client_slug: renovexus
+client_name: "Renovexus"
+website: renovexus.com
+archetype: internal_brand                      # skips testimonial-permission gate (we own the brand)
+
+# No GBP — Renovexus is an online marketplace, not a local business
+gbp_url: null
+gbp_place_id: null
+
+brand:
+  logo: clients/renovexus/logo.png             # TBD — needs to be added
+  primary_color: "#0F4C3A"                     # deep forest — trust + protection
+  secondary_color: "#E8B04B"                   # warm gold — value + warmth
+  font_heading: "Inter Bold"
+  font_body: "Inter Regular"
+  voice_tone: "ex-contractor quietly tipping you off, conspiratorial in the homeowner's favor"
+  cta_text: "Get matched with 3 vetted contractors"
+  cta_url: renovexus.com/match
+
+content_targets:
+  reels_per_month: 8                           # internal brand — produce as many as we want
+  posts_per_month: 16                          # ditto
+  funnel_mix: {top: 5, mid: 2, bottom: 1}      # heavy top — viral discovery is the entire model
+  post_format_default: auto
+  avoid_content_types: ["M5"]                  # no team intros — Renovexus is faceless
+  posting_cadence: weekly_drip
+  preferred_days: [Tue, Wed, Thu, Sat]
+  posting_window_local: "18:00-21:00"          # Sarah's evening scroll
+  timezone: "America/Chicago"
+
+# Renovexus uses fictional "stories" not real testimonials (lead-gen marketplace,
+# real client testimonials would belong to contractors, not Renovexus). All hooks
+# are educational/PSA framing.
+testimonials: []
+
+cost_ceiling:
+  monthly_credits_max: 1500                    # internal — generous; we own the credits
+  monthly_dollar_max: 250
+
+revision_policy:
+  rounds_included: 3                           # we iterate hard on our own brand
+  extra_round_credit_budget: 80
+
+performance_targets:
+  reels_save_rate_floor: 0.025                 # we expect Renovexus to over-index on saves
+  posts_engagement_floor: 0.030
+
+# Renovexus-specific content priorities (overrides default mix):
+# Top 5 production picks (in priority order):
+# 1. "$2 Mistake Cost This Homeowner $20K" (T4 myth-bust / horror)
+# 2. "From 'Worst Bathroom' to $15K Over Asking" (T3 transformation, seller-ROI angle)
+# 3. "If Your Contractor Says THIS, Run!" (T4 myth-bust / red-flag, hidden-camera framing)
+# 4. "Ex-Contractor Reveals: The $12 Bathroom Secret" (T5 insider explainer)
+# 5. "The Bathroom Quote LIE Costing You Thousands" (T4 myth-bust)

@@ -1,0 +1,293 @@
+framework: electrical-generator-install
+version: 0.1
+description: |
+  GEOGRAPHIC high-ticket ad — whole-home standby generator install. FL / TX /
+  LA / GA only (90% of residential generator demand is hurricane- and
+  grid-failure-driven). 5 beats, 21s. Pre-hurricane urgency + lead-time honesty
+  is the conversion mechanic: "Hurricane season starts June 1. Standby
+  generators take 6 weeks to install. Do the math."
+
+  Use when: licensed electrical contractor in FL, TX, LA, or GA with standby
+  generator install capacity. Geo-target ads to hurricane-belt metros only.
+  DO NOT run outside these states — demand mismatch makes CPL unworkable.
+  AZ/CO/NV wildfire angle is emerging but not ready for this framework;
+  adapt separately when data exists.
+
+  Don't use for: EV charger campaigns (use electrical-ev-charger-install),
+  panel upgrade (use electrical-panel-upgrade), portable generator sales
+  (different product, different buyer, different creative arc).
+
+  COMPLIANCE: Do NOT use Generac branding, logos, or model names without
+  verified authorized-dealer status — Generac trademark block is hard-enforced.
+  Use "standby generator" generically. "Florida Building Code compliant"
+  requires engineer sign-off before use in creative — omit unless client has it.
+
+source: notes/research-electrical-2026.md §3, §6.3, §9 + notes/electrical-TAKEAWAYS.md
+vertical: electrical
+sub_niche: generator-install
+ticket_tier: high
+buyer_journey_phase: considering-to-converting
+default_aspect: "9:16"
+default_model: veo3_1
+default_duration: 6
+default_quality: basic
+
+# Variables to swap per render:
+#   {state_abbr}              — FL / TX / LA / GA (geo hard-constraint)
+#   {client_business_name}    — contractor on the ad
+#   {client_license_num}      — required overlay per electrical-license-overlay-checklist.md
+#   {price_low}               — lower install price for local market
+#   {price_high}              — upper install price for local market
+#   {lead_time_weeks}         — current install lead time (update each season; off-peak 4-6w, peak 8-12w)
+#   {booking_deadline}        — safe booking date for pre-season install (e.g., "May 1")
+
+target_persona:
+  primary:
+    age_range: "50-70"
+    income: "$90K+ HHI"
+    home_value: "$350K+"
+    location_constraint: "FL / TX / LA / GA — hurricane belt only"
+    trigger: "watched a hurricane forecast; remembers Uri 2021 (TX) or Ian/Helene (FL); neighbor just got one"
+    primary_block: "lead time / 'I'll call after the next storm' delay / price"
+    decision_lag: "2-12 months (long-tail awareness, fast conversion near storm season)"
+    jtbd: "Protect my family and home from the next outage — fear-driven, social-proof-validated"
+    media_habit: "Facebook 50+, local TV weather alerts, neighborhood NextDoor"
+  secondary:
+    age_range: "40-65"
+    description: "Home-based business owner who can't afford 5 days without power"
+    trigger: "power outage cost them revenue; home office with NAS, medical equipment, or refrigerated goods"
+
+beats:
+  - id: 1
+    name: hook-lead-time-math
+    duration: 3
+    role: |
+      Pattern interrupt. Do NOT open with face-to-cam. Lead with the outdoor
+      install scene or storm B-roll. The hook is honest fear marketing — the
+      lead time IS the urgency. "Hurricane season starts June 1. Standby
+      generators take 6 weeks to install." The math does the rest without
+      manufactured urgency. Hard date overlay in the corner. Caption verbatim.
+    prompt_template: |
+      {style_anchor}. Opens on an aerial drone shot of a Florida suburban
+      neighborhood with ominous overcast sky — palms bending, empty streets.
+      Hard cut to a clean residential standby generator on a concrete pad
+      beside a house, quietly humming, LED status light green. Caption
+      animates in word-by-word: "Hurricane season starts June 1. Standby
+      generators take 6 weeks to install. Do the math." On-screen text
+      overlay: "JUNE 1 — HURRICANE SEASON" in red. Below: "6-week install
+      lead time." Voiceover, direct and measured: "Hurricane season starts
+      June first. A standby generator install takes six weeks. If you're
+      waiting for a storm warning, you've already waited too long."
+      Photorealistic, cinematic documentary feel, naturalistic film grain.
+    caption: "Hurricane season starts June 1. Standby = 6 weeks. Do the math."
+    onscreen_text: "JUNE 1 · 6-week lead time · Book before {booking_deadline}"
+
+  - id: 2
+    name: problem-outage-reality
+    duration: 5
+    role: |
+      Substantiate the fear with real-world evidence — not manufactured
+      panic. Texas 2021 Uri (4.5M homes, 5 days) and Florida hurricane
+      seasons are real reference points. Show what "no power" actually
+      means: no AC, no refrigerated medication, no sump pump, no phone
+      charge. The viewer self-identifies their own vulnerability. No
+      brand names — "storm in 2021" and "hurricane season" are sufficient.
+    prompt_template: |
+      {style_anchor}. Quick B-roll montage, each ~1 second: a dark
+      residential street at night (generator light in one window only),
+      a refrigerator door open with a flashlight — food clearly spoiling,
+      a CPAP machine unplugged on a nightstand, a phone at 3% battery.
+      Then cut to a split second of a weather radar map showing a
+      hurricane track. Voiceover, steady: "When the grid goes down, it
+      is not a camping trip. It is medication that needs refrigeration.
+      It is a sump pump that can't run. It is five days without AC in
+      a Florida August." No on-screen brand logos. Photorealistic, gritty
+      and honest, no dramatization.
+    caption: "No AC. No refrigeration. No sump pump. 5 days."
+    onscreen_text: "Grid failures in the hurricane belt average 3-7 days per event"
+
+  - id: 3
+    name: product-install-sequence
+    duration: 6
+    role: |
+      Show the install arc — concrete pad, transfer switch, generator
+      unit, first automatic start. The automatic-start demo is the
+      product's killer feature: power goes out, generator kicks on in
+      10 seconds, lights stay on. This is the frame that converts.
+      Generic "standby generator" framing throughout — no Generac
+      branding unless client is verified authorized dealer.
+    prompt_template: |
+      {style_anchor}. Time-lapse montage of a residential standby
+      generator installation sequence: (1) concrete pad being poured
+      beside the house, (2) electrician connecting the automatic
+      transfer switch to the main panel — permit tag visible on the
+      panel door, (3) generator unit lowered onto the cured pad,
+      propane line connected, (4) first automatic test start — lights
+      in the house stay on as the simulated outage begins, generator
+      hums to life within 10 seconds, status light green. Voiceover:
+      "A whole-home standby generator installs on a concrete pad beside
+      your house and starts automatically in ten seconds when the grid
+      goes down. Permitted, inspected, code-compliant." No brand
+      logos or model names visible. Photorealistic, tungsten work-light.
+    caption: "Auto-starts in 10 seconds. Whole home. Permitted and inspected."
+    onscreen_text: "Transfer switch · concrete pad · propane or natural gas"
+
+  - id: 4
+    name: proof-value-stack
+    duration: 4
+    role: |
+      Stack the proof beyond "no outage." Insurance discount angle
+      (4-10% on dwelling premium — use "some insurers" phrasing, never
+      promise a specific %) + home value add (3-7%) + the ROI frame
+      that makes the ticket feel rational. Lead with the insurance angle
+      because it is the only ongoing financial return.
+    prompt_template: |
+      {style_anchor}. Clean overhead shot of a clipboard with a
+      comparison sheet: LEFT column "WITH standby generator", RIGHT
+      column "WITHOUT." Left column rows: "Power: ✓ 24/7," "Insurance:
+      some carriers 4-10% off," "Home value: +3-7% per Bluefield Group,"
+      "Peace of mind: ✓." Right column: all rows show "✗" or "waiting
+      on utility." Electrician's hand enters and circles the "some
+      carriers 4-10% off" line. Voiceover: "Some homeowner's insurance
+      carriers offer four to ten percent off your dwelling premium for
+      a whole-home generator. Check yours — and get the quote anyway."
+      Photorealistic product shot, magazine-style overhead.
+    caption: "Insurance discount · home value add · 24/7 power."
+    onscreen_text: "Some insurers: 4-10% dwelling premium reduction · verify with your carrier"
+
+  - id: 5
+    name: cta-urgency-booking
+    duration: 3
+    role: |
+      CTA closes the urgency loop opened in beat 1. Restate the lead
+      time reality, give the safe booking deadline, then the low-friction
+      ask: "Free generator sizing consult — no obligation." License #
+      overlay required. No Generac trademark in the CTA.
+    prompt_template: |
+      {style_anchor}. Tight mid-shot of the electrician from the
+      install scene, direct gaze at camera, branded shirt, standing
+      beside the completed generator install on its pad. Voiceover:
+      "Book before {booking_deadline} and we can have you covered
+      before June first. Free generator sizing consult — no obligation.
+      {client_business_name}." Logo bug bottom-right. State license #
+      small text bottom-left: "{state_abbr} License #{client_license_num}".
+      Photorealistic documentary portrait, slight urgency in pacing.
+    caption: "Free generator sizing consult. Book before {booking_deadline}. ↓"
+    onscreen_text: "{client_business_name} · {state_abbr} License #{client_license_num}"
+
+default_style_anchor: |
+  Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal
+  documentary feel. Vertical 9:16 framing. Warm natural light during day,
+  tungsten work-light for interior B-roll. Conversational, no "Hey guys" openers.
+
+audio:
+  mode: voiceover_plus_subtle_music
+  music_vibe: "low-tension instrumental — slight weather-build feel without being melodramatic. Voiceover dominates. Date and lead-time numbers must be crystal clear."
+  caption_style:
+    font: "Helvetica Bold"
+    size: 72
+    color: "white"
+    stroke_color: "black"
+    stroke_width: 6
+    position: "center-bottom"
+    margin_bottom: 240
+    number_emphasis: true
+    pop_on_word: true
+  number_callout_style:
+    deadline_color: "#FF3B30"
+    dollar_color: "#39FF14"
+
+post_production:
+  apply_polish: true
+  polish_layers:
+    - L1
+    - L2
+    - L3   # -14 LUFS
+
+compliance:
+  ai_disclosure_required: true
+  fact_check_required: true
+  state_license_overlay: required
+  generac_trademark_block: enforced   # no Generac logos, names, or model numbers without authorized-dealer verification
+  florida_building_code_caveat: required_if_FL   # "FL Building Code compliant" requires engineer sign-off; omit unless verified
+  insurance_discount_caveat: required   # "some insurers 4-10%" — never promise specific % without carrier confirmation
+  home_value_claim_caveat: required   # "3-7% per Bluefield Group" — attribute the source
+  no_medical_claims: enforced
+  before_after_release: required_if_real_job_photos_used
+  meta_mars_review_before_paid: required
+  geo_constraint: "FL / TX / LA / GA only — hard block outside hurricane belt"
+
+distribution:
+  primary_platforms: ["facebook_feed", "instagram_reels", "youtube_shorts"]
+  geo_targeting: "FL, TX, LA, GA — hurricane-belt only"
+  seasonal_window: "April 1 – September 30 (pre-hurricane and peak season)"
+  off_season_note: "Pause October – March; reallocate to panel-upgrade framework"
+  optimization_target: "lead form submits"
+  cpl_target_meta_form: "$60-150"
+  cpl_target_meta_landing: "$120-300"
+  cpl_target_lsa: "$50-130"
+  hook_variants_required: 3
+  budget_note: "Add $2-4K/month seasonal April-September for FL/TX/LA/GA geo. High ticket ($8.5-25K installed) = best LTV per lead."
+
+example_instantiations:
+  florida_suburban:
+    state_abbr: "FL"
+    client_business_name: "Sunshine Standby Power"
+    client_license_num: "FL EC-13009988"
+    price_low: "$9,500"
+    price_high: "$16,000"
+    lead_time_weeks: 6
+    booking_deadline: "May 1"
+    target_personas:
+      - "Tampa homeowner who lost power for 6 days in 2024 hurricane season"
+      - "Retiree with CPAP machine and insulin requiring refrigeration"
+    local_note: "Florida lead times stretch to 8-12w during peak season; off-peak 6w. Update {lead_time_weeks} at render time."
+
+  texas_post_uri:
+    state_abbr: "TX"
+    client_business_name: "Lone Star Standby"
+    client_license_num: "TDLR ME-44556"
+    price_low: "$8,500"
+    price_high: "$14,000"
+    lead_time_weeks: 5
+    booking_deadline: "April 15"
+    target_personas:
+      - "Houston homeowner who remembers 5 days without power in Uri 2021"
+      - "Home-based contractor whose work stops when ERCOT fails"
+    local_note: "ERCOT trauma makes Uri 2021 reference highly resonant in TX — verified 4.5M homes, 5 days."
+
+  louisiana_coastal:
+    state_abbr: "LA"
+    client_business_name: "Bayou Power Solutions"
+    client_license_num: "LA EL-003456"
+    price_low: "$9,000"
+    price_high: "$18,000"
+    lead_time_weeks: 6
+    booking_deadline: "May 1"
+    target_personas:
+      - "Coastal parish homeowner with repeated Ida/Zeta/Delta experience"
+      - "Small business owner who needs refrigeration for restaurant or clinic"
+
+notes_for_render:
+  - "ALWAYS geo-target to FL/TX/LA/GA only — never run outside hurricane belt"
+  - "Lead time ({lead_time_weeks}) MUST be updated at render time based on current booking backlog"
+  - "No Generac branding unless client provides proof of authorized-dealer status"
+  - "'Florida Building Code compliant' requires engineer sign-off — omit unless verified"
+  - "Insurance discount phrasing: 'some insurers offer 4-10%' — never promise a specific percent"
+  - "Home value claim: attribute to Bluefield Group or equivalent published source on-screen"
+  - "Seasonal window: April 1 – September 30; pause and reallocate October – March"
+  - "Run hook A/B via lab/batch.py with at least 3 hook variants before scaling"
+
+ab_queue:
+  - hook: "Hurricane season starts June 1. Standby generators take 6 weeks to install. Do the math."
+    model: veo3_1
+    duration: 8
+    notes: "control — lead-time math hook"
+  - hook: "The last hurricane left your neighborhood dark for 5 days. Yours could have had power."
+    model: veo3_1
+    duration: 8
+    notes: "retrospective-regret hook — high resonance post-storm"
+  - hook: "Your neighbor just got a whole-home generator. Here's what it costs and why they did it."
+    model: veo3_1_lite
+    duration: 6
+    notes: "social-proof neighbor hook — NextDoor-style framing"

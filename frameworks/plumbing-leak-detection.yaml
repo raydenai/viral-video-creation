@@ -1,0 +1,234 @@
+framework: plumbing-leak-detection
+version: 0.1
+description: |
+  Smart leak detection cross-sell ad. Flo by Moen / Phyn IoT install with
+  insurance-discount angle. The most under-exploited cross-sell hook in
+  plumbing (2026). 28.6% of homeowner insurance claims are water-damage.
+  Avg cost $11K+ per claim. Moen Flo reduces non-weather water claims by 96%.
+  Insurance discount up to 10% with qualifying carriers: Nationwide, AIG,
+  Amica, Chubb (Moen 2026). 5 beats, 22s.
+
+  Run to existing plumbing customers and as upsell on emergency-clog leads
+  — highest white-space opportunity in plumbing. Frames the plumber as a
+  financial-savings-creator, not a cost center. The plumber who installs Flo
+  as a standard add-on becomes the first call when neighbors ask about the
+  insurance discount.
+
+  COMPLIANCE: "varies by state and provider" disclaimer is MANDATORY on any
+  insurance-discount claim. Carrier names must be listed.
+
+vertical: plumbing
+sub_niche: leak-detection-iot
+ticket_tier: low                 # ~$300 device install; upsell value is the cross-sell volume
+buyer_journey_phase: researching
+default_aspect: "9:16"
+default_model: veo3_1
+default_duration: 6
+default_quality: basic
+
+# Variables to swap per render:
+#   {device_brand}       — "Flo by Moen" or "Phyn Plus"
+#   {install_price}      — installed price or "free with any water-line repair"
+#   {insurance_discount} — "up to 10%" (Moen 2026 data)
+#   {carriers}           — "Nationwide, AIG, Amica, Chubb"
+
+default_style_anchor: |
+  Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal
+  documentary feel. Vertical 9:16 framing. Warm natural light during day,
+  tungsten work-light for interior B-roll. Conversational, no "Hey guys" openers.
+
+target_persona:
+  primary:
+    age_range: "35-60"
+    description: "Homeowner who has experienced a leak, has high-value home, or is insurance-conscious"
+    trigger: "neighbor had water damage, insurance premium increased, travels frequently"
+    primary_block: "$300 device feels expensive for 'what if'"
+    decision_speed: "1-4 weeks"
+
+beats:
+  - id: 1
+    name: hook-claim-cost
+    duration: 3
+    role: |
+      Lead with the BIG number. $11K average water claim.
+      Most homeowners don't know this stat.
+    prompt_template: |
+      {style_anchor}. Bold typographic on dark background:
+      "$11,000" in massive white type. Subtitle animates in:
+      "average water-damage claim. One in fifty homes per year."
+      Cut to brief B-roll of a flooded basement — water damage
+      on drywall, ruined flooring. Photorealistic, documentary,
+      stark.
+    caption: "$11K average water claim. 1 in 50 homes every year."
+
+  - id: 2
+    name: problem-hidden-leak
+    duration: 5
+    role: |
+      Show the hidden leak problem. Behind walls, under sinks,
+      slow drips that become disasters. Build the case for
+      prevention.
+    prompt_template: |
+      {style_anchor}. Sequence of hidden leak visuals: water stain
+      spreading on a ceiling, mold growing behind a bathroom vanity,
+      warped hardwood floorboards, a dripping pipe joint under a
+      kitchen sink. Each shot ~1 second. Dark, slightly ominous
+      lighting. Top text: "By the time you see it, it's $5K+."
+      Photorealistic, shallow depth of field.
+    caption: "By the time you see it, it's $5K+."
+
+  - id: 3
+    name: demo-flo-install
+    duration: 6
+    role: |
+      The solution demo. Flo/Phyn install: smart valve, app
+      notification, auto shut-off. Show the install, not just
+      the product box.
+    prompt_template: |
+      {style_anchor}. Fast montage: technician installing a smart
+      water valve on main line (close-up of device clamping on),
+      phone screen showing app with water-flow graph, push
+      notification "Leak detected — water shut off automatically",
+      homeowner checking app from airport lounge. Clean install
+      shots, professional. Photorealistic, warm work-light + screen
+      glow.
+    caption: "Flo by Moen detects leaks and shuts off water automatically."
+
+  - id: 4
+    name: proof-insurance
+    duration: 4
+    role: |
+      The insurance angle. 96% claim reduction, up to 10% off
+      insurance with qualifying carriers. This is the financial
+      unlock.
+    prompt_template: |
+      {style_anchor}. Split frame: left shows an insurance bill
+      with premium crossed out and "-10%" stamped in green; right
+      shows the Flo app with "96% non-weather water claim reduction"
+      badge. Homeowner smiling. Logos of Nationwide, AIG, Amica,
+      Chubb subtly visible. Photorealistic, clean, financial-aesthetic.
+    caption: "96% claim reduction. Up to 10% off insurance with qualifying carriers."
+
+  - id: 5
+    name: cta-cross-sell
+    duration: 3
+    role: |
+      Cross-sell CTA. "Free Flo install with any water-line job."
+      Or "$299 installed — pays for itself in insurance savings."
+    prompt_template: |
+      {style_anchor}. Technician holding a Flo device box, standing
+      in a clean utility room, giving a thumbs-up. Brand logo on
+      uniform. Soft window light. Photorealistic, trustworthy,
+      friendly.
+    caption: "Free Flo install with any water-line repair. Comment 'LEAK' to learn more."
+
+audio:
+  mode: voiceover_required
+  voiceover_required: true
+  voiceover_script: |
+    Beat 1: "Eleven thousand dollars. That's the average water-damage claim. One in fifty homes every year."
+    Beat 2: "By the time you see it, it's five thousand dollars or more."
+    Beat 3: "Flo by Moen detects leaks and shuts off your water automatically."
+    Beat 4: "Ninety-six percent claim reduction. Up to ten percent off insurance with qualifying carriers like Nationwide, AIG, Amica, and Chubb."
+    Beat 5: "Free Flo install with any water-line repair. Comment LEAK to learn more."
+  music_vibe: "low-key trust-building — ambient pads + subtle piano, NOT salesy"
+  music_file: music/trust-building-ambient.mp3
+  caption_style:
+    font: "Inter Bold"
+    size: 76
+    color: "white"
+    stroke_color: "black"
+    stroke_width: 6
+    position: "center-bottom"
+    margin_bottom: 260
+  sfx_cues:
+    - beat: 1
+      cue: "subtle water drip echo + low drone"
+    - beat: 2
+      cue: "water stain spread sound (subtle)"
+    - beat: 3
+      cue: "device beep + water valve click + notification chime"
+    - beat: 4
+      cue: "soft stamp sound + approval chime"
+
+post_production:
+  apply_polish: true
+  polish_layers:
+    - L1
+    - L2   # Softer whoosh (-12dB)
+    - L3   # -14 LUFS
+
+compliance:
+  ai_disclosure_required: true
+  fact_check_required: true             # $11K avg claim and 96% reduction stats from Moen 2026 — do not modify
+  state_license_overlay: required
+  aigc_disclosure_applied: required
+  insurance_discount_disclaimer: required   # MANDATORY: "Up to 10% off with qualifying carriers — Nationwide, AIG, Amica, Chubb. Varies by state and provider."
+  homeowner_release_on_file: optional
+  educational_content_safe_harbor: applies
+  insurance_discount_claim_review: |
+    Any "up to 10% off insurance" claim MUST include: qualifying carrier names
+    (Nationwide, AIG, Amica, Chubb) and "varies by state and provider"
+    disclaimer per Moen 2026 data. Do not promise specific dollar savings
+    without carrier confirmation for that market.
+
+distribution:
+  primary_platforms: ["facebook_feed", "instagram_reels", "tiktok"]
+  notes: "Cross-sell framework — run to existing plumbing customers and as upsell on emergency-clog leads. Highest white-space opportunity in plumbing."
+  hook_variants_required: 4
+  cpl_target_meta_form: "$40-80"
+
+style_anchors:
+  default_aesthetic_ref: "financial-trust aesthetic — clean utility rooms, real apps, real numbers, no fear-mongering"
+
+example_instantiations:
+  flo_standard_install:
+    device_brand: "Flo by Moen"
+    install_price: "$299 installed"
+    insurance_discount: "up to 10%"
+    carriers: "Nationwide, AIG, Amica, Chubb"
+    disclaimer: "Up to 10% discount with qualifying carriers — Nationwide, AIG, Amica, Chubb. Varies by state and provider."
+    cta: "Free Flo install with any water-line repair. Comment 'LEAK' to learn more."
+  phyn_premium_install:
+    device_brand: "Phyn Plus"
+    install_price: "$349 installed"
+    insurance_discount: "up to 10%"
+    carriers: "Nationwide, AIG, Amica, Chubb"
+    disclaimer: "Up to 10% discount with qualifying carriers — Nationwide, AIG, Amica, Chubb. Varies by state and provider."
+    cta: "$349 installed. Pays for itself in one year of insurance savings."
+  flo_free_upsell:
+    device_brand: "Flo by Moen"
+    install_price: "FREE with any water-line repair (reg. $299)"
+    insurance_discount: "up to 10%"
+    carriers: "Nationwide, AIG, Amica, Chubb"
+    disclaimer: "Up to 10% discount with qualifying carriers — Nationwide, AIG, Amica, Chubb. Varies by state and provider."
+    cta: "Free Flo with any water-line job booked this week. Tap to call."
+
+ab_queue:
+  - hook: "$11K average water claim. This $300 device prevents 96% of them."
+    model: veo3_1
+    duration: 6
+    notes: "control — cost + prevention math"
+  - hook: "Your insurance company will pay you to install this."
+    model: veo3_1
+    duration: 5
+    notes: "insurance-arbitrage hook"
+  - hook: "I install these on every water-line job now. Here's why."
+    model: kling3_0
+    duration: 6
+    notes: "authority hook — plumber's choice"
+  - hook: "Found a leak behind the wall at 2am. The app woke me up."
+    model: seedance1_5
+    duration: 6
+    notes: "narrative hook — real scenario"
+
+required_inputs:
+  - device_brand: "Flo by Moen or Phyn Plus"
+  - install_price: "actual installed price or 'free with water-line job'"
+  - insurance_discount: "up to X% off with qualifying carriers"
+
+notes_for_render:
+  - "Highest white-space cross-sell in plumbing. Almost no plumbers run this hook."
+  - "Insurance discount must name qualifying carriers + 'varies by state and provider'."
+  - "$11K avg claim and 96% reduction stats from Moen 2026 — do not modify."
+  - "Show the actual install process, not just the product box. Homeowners need to see it's non-invasive."

@@ -1,0 +1,214 @@
+framework: cost-breakdown
+version: 0.1
+description: |
+  Cost-transparency content. Validated by 3 of 7 viral hits (1.3M-1.8M views) in
+  the DreamHomeRenosYYC case study. Lists every line item with a precise dollar
+  amount, builds to a total, ends with the "what's it cost in your city?"
+  engagement loop.
+
+  Why it works: trust through specificity ($11,755 not "around $12K"), education
+  hook (people are CURIOUS what things cost), and the city-comparison CTA
+  generates massive comment volume (1,074 comments on video 39).
+
+  Use when: niche education, trust-building for high-ticket clients, top-funnel
+  awareness for trades + remodelers.
+
+  Don't use for: bottom-funnel direct-response (use pas-ad), product showcases,
+  client testimonials.
+
+source: notes/case-study-dreamhomerenosyyc-2026.md (validated against 95 IG Reels)
+default_aspect: "9:16"
+default_model: veo3_1
+default_duration: 6
+default_quality: basic
+
+# Variables to swap per render:
+#   {project}           — "kitchen remodel", "basement build", "AC install", etc.
+#   {project_size}      — "845 sqft", "30 squares of roof", "2,400 sqft home"
+#   {city}              — for hook localization (optional)
+#   {line_items}        — list of {label, amount} pairs (8-13 items ideal)
+#   {total}             — sum
+#   {sqft_unit_cost}    — per-unit cost ($/sqft, $/square, etc.) — optional
+#   {city_cta}          — "How much would it cost in your city?"
+
+beats:
+  - id: 1
+    name: hook
+    duration: 4
+    role: |
+      Lead with the COST QUESTION. People watch cost-breakdowns because they're
+      curious. The hook must pose the question precisely + tease the specific
+      total or unit cost.
+    prompt_template: |
+      {style_anchor}. Direct-to-camera or B-roll of the finished project.
+      Voiceover: "How much does it cost to {project_verb} a {project}?
+      Let me break it down for you. The total is {total} — here's exactly where it goes."
+    caption: "How much does a {project} cost? 💰"
+    onscreen_text: "Total: {total}"
+
+  - id: 2
+    name: line_items_first_half
+    duration: 14
+    role: |
+      Rapid-fire walkthrough of the first 4-6 line items. Each gets ~2-3 seconds.
+      B-roll of the actual work being done OR the actual material/installation.
+      Voice format: "The {item} costs {amount}." Precise dollars, never round.
+      On-screen text shows item + amount as it's spoken.
+    prompt_template: |
+      {style_anchor}. Sequence of close-up B-roll clips, ~2-3 seconds each.
+      Item 1: {item_1_visual} — voiceover "{item_1_label} costs {item_1_amount}."
+      Item 2: {item_2_visual} — voiceover "{item_2_label} costs {item_2_amount}."
+      [continue through ~6 items]
+    caption: "{item_i_label}: {item_i_amount}"
+
+  - id: 3
+    name: line_items_second_half
+    duration: 12
+    role: |
+      Continue the line items. Build momentum. As totals visibly grow on-screen,
+      viewer is invested in seeing the final total.
+    prompt_template: |
+      {style_anchor}. Continue rapid sequence of close-up B-roll clips.
+      [items 7 through N — same format as beat 2]
+    caption: "{item_i_label}: {item_i_amount}"
+    onscreen_text: "Running total: {running_total}"
+
+  - id: 4
+    name: total_reveal
+    duration: 4
+    role: |
+      The payoff. Slow down. Show the FULL total prominently. Optional: include
+      the per-unit cost ($/sqft) as a secondary trust signal.
+    prompt_template: |
+      {style_anchor}. Hero shot of the finished {project}, slow push-in or
+      static. Large on-screen text: "TOTAL: {total}". Voiceover:
+      "This brings the total to {total}. That's {sqft_unit_cost} per
+      {sqft_unit_label}."
+    caption: "Total: {total} ({sqft_unit_cost} per {sqft_unit_label})"
+    onscreen_text: "{total}"
+
+  - id: 5
+    name: city_cta_engagement_loop
+    duration: 3
+    role: |
+      THE comment-driving beat. DreamHomeReno video 39 (1,074 comments) and
+      video 7 (351 comments) both close with this exact CTA. Without it, even
+      excellent cost-breakdown content underperforms on engagement.
+
+      The question must be specific to the viewer's GEOGRAPHY and invite them
+      to share their city's number. This creates an algorithmic loop:
+      comments → reach → more comments.
+    prompt_template: |
+      {style_anchor}. Direct-to-camera close-up.
+      Voiceover: "{city_cta_question}? Drop your city and price in the comments."
+    caption: "{city_cta_question}? 👇"
+
+# Style anchor — locked to match other home-services frameworks
+default_style_anchor: |
+  Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal
+  documentary feel. Vertical 9:16 framing. Warm natural light during day,
+  tungsten work-light for interior B-roll. Conversational, no "Hey guys".
+
+audio:
+  mode: voiceover_plus_subtle_music
+  music_vibe: "neutral instrumental — should not compete with numbers being read"
+  caption_style:
+    font: "Helvetica Bold"
+    size: 72
+    color: "white"
+    stroke_color: "black"
+    stroke_width: 6
+    position: "center-bottom"
+    margin_bottom: 240
+    number_emphasis: true   # bold + colored highlight on dollar amounts
+  number_callout_style:
+    color: "#39FF14"        # "money green" — increases attention on amounts
+
+compliance:
+  ai_disclosure_required: true
+  fact_check_required: true   # CRITICAL — dollar amounts must be defensible if challenged
+  pricing_geo_disclaimer: true   # add small "prices reflect [city/region] [year]" overlay
+  contractor_license_overlay: false   # not required unless paid-ad use
+
+# Render queue suggestions (per-niche)
+example_instantiations:
+  kitchen_remodel:
+    project: "kitchen remodel"
+    project_verb: "do"
+    project_size: "180 sqft kitchen"
+    line_items:
+      - { label: "cabinet fabrication", amount: "$3,195" }
+      - { label: "drawer and cabinet handles", amount: "$149" }
+      - { label: "quartz countertop fabrication and install", amount: "$2,444" }
+      - { label: "sink", amount: "$140" }
+      - { label: "pull-down kitchen faucet", amount: "$160" }
+      - { label: "dishwasher", amount: "$600" }
+      - { label: "range", amount: "$1,000" }
+      - { label: "microwave", amount: "$400" }
+      - { label: "fridge", amount: "$1,000" }
+      - { label: "labor to hang wall and base cabinets", amount: "$1,861" }
+      - { label: "plumbing to hook up sink and faucet", amount: "$850" }
+    total: "$11,755"
+    sqft_unit_cost: "$65"
+    sqft_unit_label: "sqft"
+    city_cta_question: "How much would a kitchen this size cost in your city"
+
+  basement_build:
+    project: "basement build"
+    project_verb: "build"
+    project_size: "845 sqft basement"
+    line_items:
+      - { label: "permits", amount: "$403" }
+      - { label: "framing", amount: "$4,086" }
+      - { label: "second furnace + HVAC", amount: "$8,919" }
+      - { label: "electrical rough-in + finishing", amount: "$7,687" }
+      - { label: "plumbing", amount: "$5,432" }
+      - { label: "drywall + mud + tape", amount: "$14,394" }
+      - { label: "doors + locks + casings", amount: "$7,058" }
+      - { label: "painting", amount: "$3,360" }
+      - { label: "kitchen cabinets + quartz", amount: "$6,804" }
+      - { label: "tiling + backsplash", amount: "$1,883" }
+      - { label: "flooring", amount: "$5,057" }
+      - { label: "finishing touches + caulking", amount: "$2,461" }
+    total: "$67,956"
+    sqft_unit_cost: "$80"
+    sqft_unit_label: "sqft"
+    city_cta_question: "How much would it cost to build a basement in your city"
+
+  hvac_install:
+    project: "new furnace install"
+    project_verb: "install"
+    project_size: "2,400 sqft home"
+    line_items:
+      - { label: "furnace unit", amount: "$3,247" }
+      - { label: "labor and ductwork", amount: "$4,930" }
+      - { label: "permits", amount: "$200" }
+      - { label: "thermostat upgrade", amount: "$300" }
+      - { label: "venting + air intake", amount: "$500" }
+    total: "$9,177"
+    sqft_unit_cost: null   # not standard for HVAC
+    city_cta_question: "How much did your last furnace install cost"
+
+  roofing:
+    project: "asphalt shingle roof"
+    project_verb: "replace"
+    project_size: "30-square roof (3,000 sqft)"
+    line_items:
+      - { label: "asphalt shingles", amount: "$5,400" }
+      - { label: "underlayment + ice/water shield", amount: "$1,200" }
+      - { label: "labor (tear-off + install)", amount: "$7,200" }
+      - { label: "drip edge + flashing", amount: "$650" }
+      - { label: "ridge vent", amount: "$400" }
+      - { label: "permits + dump fees", amount: "$400" }
+    total: "$15,250"
+    sqft_unit_cost: "$5"
+    sqft_unit_label: "sqft"
+    city_cta_question: "What does an asphalt roof go for in your city"
+
+notes_for_render:
+  - "ALWAYS use precise dollar amounts. $11,755 beats $12,000 every time"
+  - "Items should total to the displayed total — viewers WILL add the math, and 'gotchas' kill trust"
+  - "Cap at 30s total runtime. Longer cost-breakdowns lose retention"
+  - "The city-CTA is non-negotiable for comment volume"
+  - "On-screen text must be legible on a phone screen — bold + stroke + green emphasis on dollar amounts"
+  - "If rendering for a real client, get them to verify ALL numbers before AIGC labeling and upload"

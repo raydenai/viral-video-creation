@@ -1,0 +1,114 @@
+[14:57:05] ▶▶▶ KITCHEN VALIDATION QUEUE — 10 renders
+[14:57:05]      log: /Users/sezars/projects/agency-ai-system/projects/viral-video-creation/gallery/queue-2026-05-10.log
+[14:57:05] ━━━ slot 01/10 · listicle-shock-reveal · veo3_1 6s ━━━
+[14:58:20]   ⏱ 74.6s  exit=0
+[14:58:20]     | 2026-05-10 14:57:10 [debug    ] higgsfield_cli_invoke          cmd=['higgsfield', 'generate', 'create', 'veo3_1', '--prompt', "Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal documentary feel. Vertical 9:16 framing. Warm natural light. Direct-to-camera close-up of confident 40-something kitchen designer in a clean studio, soft smile, expressive hand gesture. Daylight from window. She says: 'Here are four kitchen renovation upgrades that add zero value to your home — number three actually DECREASES your home's value. Stay till the end.' Photorealistic documentary portrait.", '--aspect_ratio', '9:16', '--duration', '6', '--quality', 'basic', '--wait', '--wait-timeout', '20m'] timeout=1800
+[14:58:20]     |   ↓ downloading https://d8j0ntlcm91z4.cloudfront.net/user_347RgSw1wJB2rhhdjYfuaKuV0iI/hf_20260510_215712_787e1c44-ef18-4a55-b5be-4d98dfdbc339.mp4
+[14:58:20]     | 
+[14:58:20]     |   ✓ saved → /Users/sezars/projects/agency-ai-system/projects/viral-video-creation/gallery/2026-05-10/render-001.json
+[14:58:20]     |            /Users/sezars/projects/agency-ai-system/projects/viral-video-creation/gallery/2026-05-10/render-001.mp4
+[14:58:20]     |   ✓ 5 credits spent. Balance: ~6752
+[14:58:20]     | 
+[14:58:20]     |   After watching, edit the JSON to set rating (1-5) + notes.
+[14:58:23] ━━━ slot 02/10 · cost-breakdown · veo3_1 6s ━━━
+[14:59:40]   ⏱ 77.5s  exit=0
+[14:59:40]     | 2026-05-10 14:58:28 [debug    ] higgsfield_cli_invoke          cmd=['higgsfield', 'generate', 'create', 'veo3_1', '--prompt', "Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal documentary feel. Vertical 9:16 framing. Warm natural light. Wide static shot of a finished modern kitchen with quartz waterfall island, brass pendants, warm golden hour light streaming through window. Camera holds steady. Voiceover, conversational: 'How much does a kitchen remodel cost? Let me break it down for you. The total is $11,755 — here's exactly where it goes.' Magazine-quality interior photography, shallow depth of field.", '--aspect_ratio', '9:16', '--duration', '6', '--quality', 'basic', '--wait', '--wait-timeout', '20m'] timeout=1800
+[14:59:40]     |   ↓ downloading https://d8j0ntlcm91z4.cloudfront.net/user_347RgSw1wJB2rhhdjYfuaKuV0iI/hf_20260510_215832_126dec17-963c-4104-8211-419ef226786c.mp4
+[14:59:40]     | 
+[14:59:40]     |   ✓ saved → /Users/sezars/projects/agency-ai-system/projects/viral-video-creation/gallery/2026-05-10/render-002.json
+[14:59:40]     |            /Users/sezars/projects/agency-ai-system/projects/viral-video-creation/gallery/2026-05-10/render-002.mp4
+[14:59:40]     |   ✓ 5 credits spent. Balance: ~6736
+[14:59:40]     | 
+[14:59:40]     |   After watching, edit the JSON to set rating (1-5) + notes.
+[14:59:43] ━━━ slot 03/10 · kitchen-before-after-reveal · veo3_1 6s ━━━
+[15:01:26]   ⏱ 102.4s  exit=0
+[15:01:26]     | 2026-05-10 14:59:49 [debug    ] higgsfield_cli_invoke          cmd=['higgsfield', 'generate', 'create', 'veo3_1', '--prompt', 'Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal documentary feel. Vertical 9:16 framing. Warm natural light. Cinematic slow dolly-in through a finished modern kitchen at golden hour. Polished quartz waterfall island, brass pendants overhead, soft warm window light streaming across the counter. Steam rising from a coffee cup on the island. Hero framing. Photorealistic, magazine-quality interior photography.', '--aspect_ratio', '9:16', '--duration', '6', '--quality', 'basic', '--wait', '--wait-timeout', '20m'] timeout=1800
+[15:01:26]     |   ↓ downloading https://d8j0ntlcm91z4.cloudfront.net/user_347RgSw1wJB2rhhdjYfuaKuV0iI/hf_20260510_215950_634fb1ec-0820-45e3-8db6-a17267a682f8.mp4
+[15:01:26]     | 
+[15:01:26]     |   ✓ saved → /Users/sezars/projects/agency-ai-system/projects/viral-video-creation/gallery/2026-05-10/render-003.json
+[15:01:26]     |            /Users/sezars/projects/agency-ai-system/projects/viral-video-creation/gallery/2026-05-10/render-003.mp4
+[15:01:26]     |   ✓ 5 credits spent. Balance: ~6719
+[15:01:26]     | 
+[15:01:26]     |   After watching, edit the JSON to set rating (1-5) + notes.
+[15:01:29] ━━━ slot 04/10 · kitchen-refacing-fast · veo3_1 6s ━━━
+[15:02:40]   ⏱ 71.2s  exit=0
+[15:02:40]     | 2026-05-10 15:01:35 [debug    ] higgsfield_cli_invoke          cmd=['higgsfield', 'generate', 'create', 'veo3_1', '--prompt', 'Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal documentary feel. Vertical 9:16 framing. Warm natural light. Confident 40-something homeowner standing in finished kitchen, hand resting on quartz countertop, soft smile, golden hour window light. Modern kitchen with shaker-style cream cabinets, brass hardware, white subway backsplash. Slow push-in on their face. Magazine-style portrait, shallow depth of field.', '--aspect_ratio', '9:16', '--duration', '6', '--quality', 'basic', '--wait', '--wait-timeout', '20m'] timeout=1800
+[15:02:40]     |   ↓ downloading https://d8j0ntlcm91z4.cloudfront.net/user_347RgSw1wJB2rhhdjYfuaKuV0iI/hf_20260510_220136_ef3415cf-ad08-4b6e-8bd5-163ee7c7a9e1.mp4
+[15:02:40]     | 
+[15:02:40]     |   ✓ saved → /Users/sezars/projects/agency-ai-system/projects/viral-video-creation/gallery/2026-05-10/render-004.json
+[15:02:40]     |            /Users/sezars/projects/agency-ai-system/projects/viral-video-creation/gallery/2026-05-10/render-004.mp4
+[15:02:40]     |   ✓ 5 credits spent. Balance: ~6703
+[15:02:40]     | 
+[15:02:40]     |   After watching, edit the JSON to set rating (1-5) + notes.
+[15:02:43] ━━━ slot 05/10 · kitchen-design-consult · veo3_1 6s ━━━
+[15:04:06]   ⏱ 83.2s  exit=0
+[15:04:06]     | 2026-05-10 15:02:49 [debug    ] higgsfield_cli_invoke          cmd=['higgsfield', 'generate', 'create', 'veo3_1', '--prompt', "Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal documentary feel. Vertical 9:16 framing. Warm natural light. Tight overhead POV shot of designer's hands sketching a kitchen layout in a leather sketchbook. Mechanical pencil drawing the U-shape, eraser dust on the page, coffee cup just outside frame, morning sun across the desk. Slow zoom on the page. Soft natural light, photorealistic.", '--aspect_ratio', '9:16', '--duration', '6', '--quality', 'basic', '--wait', '--wait-timeout', '20m'] timeout=1800
+[15:04:06]     |   ↓ downloading https://d8j0ntlcm91z4.cloudfront.net/user_347RgSw1wJB2rhhdjYfuaKuV0iI/hf_20260510_220251_33f26993-b5d4-4ab9-975d-f852e73d5d62.mp4
+[15:04:06]     | 
+[15:04:06]     |   ✓ saved → /Users/sezars/projects/agency-ai-system/projects/viral-video-creation/gallery/2026-05-10/render-005.json
+[15:04:06]     |            /Users/sezars/projects/agency-ai-system/projects/viral-video-creation/gallery/2026-05-10/render-005.mp4
+[15:04:06]     |   ✓ 5 credits spent. Balance: ~6686
+[15:04:06]     | 
+[15:04:06]     |   After watching, edit the JSON to set rating (1-5) + notes.
+[15:04:09] ━━━ slot 06/10 · kitchen-aging-in-place · veo3_1 6s ━━━
+[15:05:57]   ⏱ 107.2s  exit=0
+[15:05:57]     | 2026-05-10 15:04:15 [debug    ] higgsfield_cli_invoke          cmd=['higgsfield', 'generate', 'create', 'veo3_1', '--prompt', 'Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal documentary feel. Vertical 9:16 framing. Warm natural light. Confident 60-something homeowner moving gracefully through a beautiful modern kitchen at golden hour. Wide-leg cream pants, soft cashmere sweater, glass of wine in hand. Camera follows them at hip-level — they walk past a low-profile quartz island, brass pull falls effortlessly under their hand. Magazine-quality, warm interior light.', '--aspect_ratio', '9:16', '--duration', '6', '--quality', 'basic', '--wait', '--wait-timeout', '20m'] timeout=1800
+[15:05:57]     |   ↓ downloading https://d8j0ntlcm91z4.cloudfront.net/user_347RgSw1wJB2rhhdjYfuaKuV0iI/hf_20260510_220416_4fb59580-d006-4717-b543-43bb58827d7f.mp4
+[15:05:57]     | 
+[15:05:57]     |   ✓ saved → /Users/sezars/projects/agency-ai-system/projects/viral-video-creation/gallery/2026-05-10/render-006.json
+[15:05:57]     |            /Users/sezars/projects/agency-ai-system/projects/viral-video-creation/gallery/2026-05-10/render-006.mp4
+[15:05:57]     |   ✓ 5 credits spent. Balance: ~6670
+[15:05:57]     | 
+[15:05:57]     |   After watching, edit the JSON to set rating (1-5) + notes.
+[15:06:00] ━━━ slot 07/10 · kitchen-financing-explainer · veo3_1 6s ━━━
+[15:07:54]   ⏱ 114.2s  exit=0
+[15:07:54]     | 2026-05-10 15:06:04 [debug    ] higgsfield_cli_invoke          cmd=['higgsfield', 'generate', 'create', 'veo3_1', '--prompt', 'Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal documentary feel. Vertical 9:16 framing. Warm natural light. Mid-shot of a friendly 40-something kitchen remodel business owner in a clean office, white button-down shirt, slightly-rumpled but trustworthy. Direct gaze at camera, soft smile. Bookshelf of design books behind them, hint of a kitchen showroom through doorway. Soft window light. Documentary portrait style — authentic, not actor-y.', '--aspect_ratio', '9:16', '--duration', '6', '--quality', 'basic', '--wait', '--wait-timeout', '20m'] timeout=1800
+[15:07:54]     |   ↓ downloading https://d8j0ntlcm91z4.cloudfront.net/user_347RgSw1wJB2rhhdjYfuaKuV0iI/hf_20260510_220606_d3acb6bd-d353-41d3-908f-71505e31d8f6.mp4
+[15:07:54]     | 
+[15:07:54]     |   ✓ saved → /Users/sezars/projects/agency-ai-system/projects/viral-video-creation/gallery/2026-05-10/render-007.json
+[15:07:54]     |            /Users/sezars/projects/agency-ai-system/projects/viral-video-creation/gallery/2026-05-10/render-007.mp4
+[15:07:54]     |   ✓ 5 credits spent. Balance: ~6653
+[15:07:54]     | 
+[15:07:54]     |   After watching, edit the JSON to set rating (1-5) + notes.
+[15:07:57] ━━━ slot 08/10 · kitchen-mistake-reveal · veo3_1_lite 6s ━━━
+[15:08:02]   ⏱ 4.8s  exit=2
+[15:08:02]     | ▶ prompt: "Bold typographic motion graphic on dark navy background. Big white sans-serif text '5 mistakes that kill kitchen remodels' animating in punch-y per word, mechanical pop on each word. Brand-color amber accent on the number 5. Vertical 9:16. Quick punchy flash, minimalist motion design, high contrast."
+[15:08:02]     |   model=veo3_1_lite aspect=9:16 duration=6s quality=basic
+[15:08:02]     | 2026-05-10 15:08:01 [debug    ] higgsfield_cli_invoke          cmd=['higgsfield', 'generate', 'cost', 'veo3_1_lite', '--prompt', "Bold typographic motion graphic on dark navy background. Big white sans-serif text '5 mistakes that kill kitchen remodels' animating in punch-y per word, mechanical pop on each word. Brand-color amber accent on the number 5. Vertical 9:16. Quick punchy flash, minimalist motion design, high contrast.", '--aspect_ratio', '9:16', '--duration', '6', '--quality', 'basic'] timeout=30
+[15:08:02]     stderr: ✗ cost quote failed: higgsfield CLI exited with code 4
+  stderr: Error: Unknown params: quality
+Hint: Run: hf model get veo3_1_lite
+[15:08:05] ━━━ slot 09/10 · listicle-shock-reveal · veo3_1 6s ━━━
+[15:09:26]   ⏱ 81.6s  exit=0
+[15:09:26]     | 2026-05-10 15:08:09 [debug    ] higgsfield_cli_invoke          cmd=['higgsfield', 'generate', 'create', 'veo3_1', '--prompt', "Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal documentary feel. Vertical 9:16 framing. Warm natural light. Direct-to-camera mid-shot of confident 50-something male contractor in flannel shirt and tool belt, standing in a half-finished kitchen renovation. He says, slight pause for impact: 'This may be controversial, but here are three things you should NEVER do when hiring a contractor to work in your home. Stay till the end — number two will make you cancel your project.' Natural daylight, slight motion in background.", '--aspect_ratio', '9:16', '--duration', '6', '--quality', 'basic', '--wait', '--wait-timeout', '20m'] timeout=1800
+[15:09:26]     |   ↓ downloading https://d8j0ntlcm91z4.cloudfront.net/user_347RgSw1wJB2rhhdjYfuaKuV0iI/hf_20260510_220810_4806a1a6-8fb6-4d10-8cfb-ce538dc4b75f.mp4
+[15:09:26]     | 
+[15:09:26]     |   ✓ saved → /Users/sezars/projects/agency-ai-system/projects/viral-video-creation/gallery/2026-05-10/render-008.json
+[15:09:26]     |            /Users/sezars/projects/agency-ai-system/projects/viral-video-creation/gallery/2026-05-10/render-008.mp4
+[15:09:26]     |   ✓ 5 credits spent. Balance: ~6637
+[15:09:26]     | 
+[15:09:26]     |   After watching, edit the JSON to set rating (1-5) + notes.
+[15:09:29] ━━━ slot 10/10 · cost-breakdown · veo3_1 6s ━━━
+[15:11:09]   ⏱ 99.5s  exit=0
+[15:11:09]     | 2026-05-10 15:09:34 [debug    ] higgsfield_cli_invoke          cmd=['higgsfield', 'generate', 'create', 'veo3_1', '--prompt', "Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal documentary feel. Vertical 9:16 framing. Warm natural light. Hero shot of a finished kitchen with all renovations complete — slow camera push-in toward a quartz countertop where a printed itemized invoice sits face-up. Large on-screen text reads 'TOTAL: $11,755'. Bright money-green color highlight on the dollar amount. Warm interior light. Voiceover: 'This brings the total to $11,755 — that's sixty-five dollars per square foot.'", '--aspect_ratio', '9:16', '--duration', '6', '--quality', 'basic', '--wait', '--wait-timeout', '20m'] timeout=1800
+[15:11:09]     |   ↓ downloading https://d8j0ntlcm91z4.cloudfront.net/user_347RgSw1wJB2rhhdjYfuaKuV0iI/hf_20260510_220935_eeeeb6ba-9971-4278-a578-39022d494182.mp4
+[15:11:09]     | 
+[15:11:09]     |   ✓ saved → /Users/sezars/projects/agency-ai-system/projects/viral-video-creation/gallery/2026-05-10/render-009.json
+[15:11:09]     |            /Users/sezars/projects/agency-ai-system/projects/viral-video-creation/gallery/2026-05-10/render-009.mp4
+[15:11:09]     |   ✓ 5 credits spent. Balance: ~6620
+[15:11:09]     | 
+[15:11:09]     |   After watching, edit the JSON to set rating (1-5) + notes.
+[15:11:12] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[15:11:12] QUEUE SUMMARY:
+[15:11:12]   ✓ slot 01  listicle-shock-reveal          ok
+[15:11:12]   ✓ slot 02  cost-breakdown                 ok
+[15:11:12]   ✓ slot 03  kitchen-before-after-reveal    ok
+[15:11:12]   ✓ slot 04  kitchen-refacing-fast          ok
+[15:11:12]   ✓ slot 05  kitchen-design-consult         ok
+[15:11:12]   ✓ slot 06  kitchen-aging-in-place         ok
+[15:11:12]   ✓ slot 07  kitchen-financing-explainer    ok
+[15:11:12]   ✗ slot 08  kitchen-mistake-reveal         fail
+[15:11:12]   ✓ slot 09  listicle-shock-reveal          ok
+[15:11:12]   ✓ slot 10  cost-breakdown                 ok
+[15:11:12]   → 9/10 succeeded
+[15:11:12]   summary written: /Users/sezars/projects/agency-ai-system/projects/viral-video-creation/gallery/queue-2026-05-10.summary.json

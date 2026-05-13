@@ -1,0 +1,270 @@
+framework: plumbing-sewer-line-cost
+version: 0.1
+description: |
+  High-ticket cost-breakdown ad for sewer-line replacement. Port of
+  cost-breakdown.yaml for plumbing. Camera-inspection reveal (the single
+  most persuasive content for a $3K-20K sale) + trenchless vs. traditional
+  comparison + line-item cost breakdown + "How much in your city?" CTA per
+  the DreamHomeReno engagement loop (1,074 comments on video 39).
+
+  $3K-20K ticket range. Lowest creative saturation of any plumbing sub-niche
+  (SearchLight Q1 2026). Most plumbers run boilerplate Search ads; almost
+  none run trenchless before/after Reels. This is the white-space lane.
+
+  EPA LCRR/LCRI note: 9.2M lead service lines nationwide on a mandatory
+  Nov 1, 2037 replacement deadline — in pre-1940 housing markets (Boston,
+  Philly, Detroit, Chicago, Cleveland, Pittsburgh), this intersects with
+  sewer-line replacement opportunities. Reference where relevant to market.
+
+  5 beats, 26s.
+
+vertical: plumbing
+sub_niche: sewer-line-replacement
+ticket_tier: high              # $3K-20K; trenchless $60-250/linear foot
+buyer_journey_phase: comparing
+default_aspect: "9:16"
+default_model: veo3_1
+default_duration: 6
+default_quality: basic
+
+# Variables to swap per render (mirrors cost-breakdown.yaml pattern):
+#   {trenchless_cost}    — per-linear-foot trenchless price
+#   {traditional_cost}   — per-linear-foot traditional price
+#   {camera_cost}        — camera inspection price
+#   {liner_cost}         — liner material cost
+#   {labor_cost}         — labor cost
+#   {permit_cost}        — permit cost
+#   {restoration_cost}   — site restoration cost
+#   {total}              — sum of all line items (must be exact — viewers WILL check)
+#   {linear_feet}        — total linear feet
+#   {per_foot}           — total divided by linear feet
+#   {city_region}        — region for pricing disclaimer
+#   {year}               — current year for pricing disclaimer
+
+default_style_anchor: |
+  Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal
+  documentary feel. Vertical 9:16 framing. Warm natural light during day,
+  tungsten work-light for interior B-roll. Conversational, no "Hey guys" openers.
+
+target_persona:
+  primary:
+    age_range: "40-70"
+    description: "Homeowner facing sewer-line failure or camera-inspection bad news"
+    trigger: "multiple drains backing up, root invasion, camera inspection revealed failure"
+    primary_block: "sticker shock + fear of yard destruction + 'do I really need this'"
+    decision_speed: "7-60 days"
+
+beats:
+  - id: 1
+    name: hook-camera-reveal
+    duration: 4
+    role: |
+      The camera-pull reveal. This is the single most persuasive
+      content for a $3K-15K sale. Start with the proof.
+    prompt_template: |
+      {style_anchor}. POV of a sewer camera monitor showing the
+      inside of a pipe. Dark, wet, then — tree roots mass filling
+      the pipe like a nest. Plumber's finger points at screen.
+      Homeowner's face in background looks shocked. Text overlay:
+      "This is why your drains back up. Camera doesn't lie."
+      Photorealistic, screen glow, documentary tension.
+    caption: "This is why your drains back up. Camera doesn't lie."
+
+  - id: 2
+    name: demo-trenchless-vs-traditional
+    duration: 8
+    role: |
+      Side-by-side: traditional dig-up (yard destroyed, 3-5 days)
+      vs. trenchless (two small holes, 1 day). This is the
+      objection killer.
+    prompt_template: |
+      {style_anchor}. Split frame: left shows a torn-up front yard
+      with an excavator, sod destroyed, fence knocked over, "3-5
+      days" label; right shows two small access pits in a pristine
+      yard, technicians feeding a liner, "1 day" label. Same house,
+      same angle. On-screen text: "Trenchless: ${trenchless_cost}/ft.
+      Traditional: ${traditional_cost}/ft." Photorealistic, daytime,
+      wide shots.
+    caption: "Trenchless: ${trenchless_cost}/ft · 1 day · No yard demo. Traditional: ${traditional_cost}/ft · 3-5 days."
+
+  - id: 3
+    name: line-items
+    duration: 8
+    role: |
+      Cost-breakdown line items. Camera inspection, liner,
+      labor, permit, restoration. Specific dollars = trust.
+    prompt_template: |
+      {style_anchor}. Clean motion-graphic sequence on white
+      background. Line items animate in: "Camera inspection:
+      ${camera_cost}" → "Trenchless liner: ${liner_cost}" →
+      "Labor: ${labor_cost}" → "Permit: ${permit_cost}" →
+      "Site restoration: ${restoration_cost}". Each with small
+      icon. Running total updates. Brand color accent. Clean
+      fintech aesthetic.
+    caption: "Camera ${camera_cost} · Liner ${liner_cost} · Labor ${labor_cost} · Permit ${permit_cost}"
+
+  - id: 4
+    name: total-reveal
+    duration: 4
+    role: |
+      Total reveal. Slow down. Show the full total. Include
+      per-linear-foot cost as trust signal.
+    prompt_template: |
+      {style_anchor}. Hero shot of a completed trenchless job —
+      yard pristine, new sod barely visible. Large on-screen text:
+      "TOTAL: ${total} for {linear_feet} feet". Subtitle:
+      "${per_foot}/linear foot · Permitted · Lifetime warranty."
+      Photorealistic, golden hour, slow push-in.
+    caption: "Total: ${total} ({linear_feet} ft @ ${per_foot}/ft)"
+
+  - id: 5
+    name: city-cta
+    duration: 3
+    role: |
+      THE comment-driving beat. City-CTA engagement loop.
+      "How much would trenchless cost in your city?"
+    prompt_template: |
+      {style_anchor}. Direct-to-camera close-up of plumber in
+      clean uniform. Confident, friendly. Background: branded
+      van visible. Text overlay: "How much would this cost in
+      YOUR city? Drop your city below."
+    caption: "How much would trenchless cost in your city? 👇"
+
+audio:
+  mode: voiceover_required
+  voiceover_required: true
+  voiceover_script: |
+    Beat 1: "This is why your drains back up. Camera doesn't lie."
+    Beat 2: "Trenchless: {trenchless_cost} per foot, one day, no yard demo. Traditional: {traditional_cost} per foot, three to five days, full excavation."
+    Beat 3: "Camera inspection: {camera_cost}. Liner: {liner_cost}. Labor: {labor_cost}. Permit: {permit_cost}. Restoration: {restoration_cost}."
+    Beat 4: "Total: {total} dollars for {linear_feet} feet. That's {per_foot} per linear foot. Permitted. Lifetime warranty."
+    Beat 5: "How much would trenchless cost in your city? Drop your city below."
+  music_vibe: "neutral instrumental — should not compete with numbers being read"
+  music_file: music/neutral-numbers-instrumental.mp3
+  caption_style:
+    font: "Inter Bold"
+    size: 72
+    color: "white"
+    stroke_color: "black"
+    stroke_width: 6
+    position: "center-bottom"
+    margin_bottom: 240
+    number_emphasis: true
+  number_callout_style:
+    color: "#39FF14"
+
+post_production:
+  apply_polish: true
+  polish_layers:
+    - L1
+    - L2   # Softer whoosh (-12dB)
+    - L3   # -14 LUFS
+  burn_in_disclaimer:
+    enabled: true
+    text: "Prices reflect {city_region} {year}. Actual cost varies by line depth, length, and access."
+    position: "bottom"
+    font_size: 24
+    color: "white"
+    background: "rgba(0,0,0,0.6)"
+    visible_during: "entire video"
+
+compliance:
+  ai_disclosure_required: true
+  fact_check_required: true            # CRITICAL — all line items must sum to total; viewers WILL add the math
+  state_license_overlay: required
+  aigc_disclosure_applied: required
+  pricing_geo_disclaimer: true         # add "prices reflect {city_region} {year}" overlay — required
+  financing_apr_disclosure: required   # if financing offered, include example APR + term overlay
+  homeowner_release_on_file: optional
+
+distribution:
+  primary_platforms: ["facebook_feed", "instagram_reels", "tiktok", "youtube_shorts"]
+  notes: "Highest-ticket plumbing framework. Run Meta awareness → Google Search retargeting. Cost-breakdown format drives massive comment volume via city-CTA."
+  hook_variants_required: 4
+  cpl_target_meta_form: "$150-300+"
+
+style_anchors:
+  default_aesthetic_ref: "cost-transparency documentary — real camera feeds, real yards, real numbers, no stock footage"
+
+example_instantiations:
+  dfw_trenchless_45ft:
+    trenchless_cost: "$175"
+    traditional_cost: "$225"
+    camera_cost: "$299"
+    liner_cost: "$4,200"
+    labor_cost: "$2,800"
+    permit_cost: "$350"
+    restoration_cost: "$800"
+    total: "$8,449"
+    linear_feet: "45"
+    per_foot: "$188"
+    city_region: "DFW"
+    year: "2026"
+    city_cta_question: "What does a 45-foot sewer line cost in your city"
+  houston_trenchless_40ft:
+    trenchless_cost: "$150"
+    traditional_cost: "$200"
+    camera_cost: "$250"
+    liner_cost: "$3,600"
+    labor_cost: "$2,400"
+    permit_cost: "$300"
+    restoration_cost: "$600"
+    total: "$7,150"
+    linear_feet: "40"
+    per_foot: "$179"
+    city_region: "Houston"
+    year: "2026"
+    city_cta_question: "How much would trenchless sewer replacement cost in your city"
+  denver_trenchless_50ft:
+    trenchless_cost: "$200"
+    traditional_cost: "$275"
+    camera_cost: "$350"
+    liner_cost: "$5,400"
+    labor_cost: "$3,200"
+    permit_cost: "$400"
+    restoration_cost: "$1,000"
+    total: "$10,350"
+    linear_feet: "50"
+    per_foot: "$207"
+    city_region: "Denver"
+    year: "2026"
+    city_cta_question: "How much did your sewer line replacement cost"
+
+ab_queue:
+  - hook: "Camera-pull reveal of tree roots in pipe."
+    model: kling3_0
+    duration: 6
+    notes: "control — camera reveal hook"
+  - hook: "Trenchless vs traditional side-by-side B-roll."
+    model: veo3_1
+    duration: 8
+    notes: "comparison hook — objection killer"
+  - hook: "How much does a 45-foot sewer line actually cost?"
+    model: veo3_1
+    duration: 6
+    notes: "cost-question hook — high curiosity"
+  - hook: "Your yard doesn't have to look like a war zone."
+    model: seedance1_5
+    duration: 6
+    notes: "pain-avoidance hook"
+
+required_inputs:
+  - trenchless_cost: "per-linear-foot trenchless price"
+  - traditional_cost: "per-linear-foot traditional price"
+  - camera_cost: "camera inspection price"
+  - liner_cost: "liner material cost"
+  - labor_cost: "labor cost"
+  - permit_cost: "permit cost"
+  - restoration_cost: "site restoration cost"
+  - total: "sum of all line items"
+  - linear_feet: "total linear feet"
+  - per_foot: "total divided by linear feet"
+  - city_region: "region for pricing disclaimer"
+  - year: "current year for pricing disclaimer"
+
+notes_for_render:
+  - "Camera inspection footage is the most persuasive content for sewer-line sales. Use real footage if available."
+  - "Trenchless vs traditional split-frame must be same house/angle — mismatched angles break the reveal."
+  - "Line items must sum to total — viewers WILL add the math."
+  - "City-CTA is non-negotiable for comment volume."
+  - "Prices reflect {city_region} {year} — update annually."

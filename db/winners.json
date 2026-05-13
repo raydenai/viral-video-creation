@@ -1,0 +1,218 @@
+{
+  "schema_version": 3,
+  "generated_at": "2026-05-09T18:55:45.468325+00:00",
+  "total_renders": 9,
+  "total_cost_credits": 165.0,
+  "rated_count": 9,
+  "winner_threshold": 4,
+  "winners_count": 4,
+  "by_model": {
+    "veo3_1": {
+      "count": 9,
+      "rated": 9,
+      "avg_rating": 3.556,
+      "win_rate": 0.444,
+      "cost_per_winner": 41.25
+    }
+  },
+  "by_quality": {
+    "basic": {
+      "count": 7,
+      "rated": 7,
+      "avg_rating": 3.143,
+      "win_rate": 0.286
+    },
+    "high": {
+      "count": 2,
+      "rated": 2,
+      "avg_rating": 5.0,
+      "win_rate": 1.0
+    }
+  },
+  "by_hook_archetype": {
+    "curiosity-gap": {
+      "count": 2,
+      "rated": 2,
+      "avg_rating": 4.0,
+      "win_rate": 0.5
+    },
+    "reveal": {
+      "count": 1,
+      "rated": 1,
+      "avg_rating": 4.0,
+      "win_rate": 1.0
+    },
+    "stakes": {
+      "count": 1,
+      "rated": 1,
+      "avg_rating": 3.0,
+      "win_rate": 0.0
+    },
+    "social-proof": {
+      "count": 2,
+      "rated": 2,
+      "avg_rating": 2.5,
+      "win_rate": 0.0
+    },
+    "pattern-interrupt": {
+      "count": 2,
+      "rated": 2,
+      "avg_rating": 4.0,
+      "win_rate": 0.5
+    },
+    "untagged": {
+      "count": 1,
+      "rated": 1,
+      "avg_rating": 4.0,
+      "win_rate": 1.0
+    }
+  },
+  "by_visual_archetype": {
+    "stakes": {
+      "count": 2,
+      "rated": 2,
+      "avg_rating": 3.0,
+      "win_rate": 0.0
+    },
+    "reveal": {
+      "count": 6,
+      "rated": 6,
+      "avg_rating": 3.833,
+      "win_rate": 0.667
+    },
+    "pattern-interrupt": {
+      "count": 1,
+      "rated": 1,
+      "avg_rating": 3.0,
+      "win_rate": 0.0
+    }
+  },
+  "by_framework": {
+    "transformation": {
+      "count": 5,
+      "rated": 5,
+      "avg_rating": 3.0,
+      "win_rate": 0.2
+    },
+    "unspecified": {
+      "count": 4,
+      "rated": 4,
+      "avg_rating": 4.25,
+      "win_rate": 0.75
+    }
+  },
+  "by_thumbstop_bucket": {
+    "\u2605\u2605\u2605 thumbstop 20-30% (below target)": {
+      "count": 2,
+      "rated": 2,
+      "avg_rating": 3.0,
+      "win_rate": 0.0
+    },
+    "\u2605\u2605\u2605\u2605\u2605 thumbstop \u226545% (well above target)": {
+      "count": 3,
+      "rated": 3,
+      "avg_rating": 4.667,
+      "win_rate": 1.0
+    },
+    "\u2605\u2605\u2605\u2605 thumbstop 30-45% (at/above target)": {
+      "count": 3,
+      "rated": 3,
+      "avg_rating": 3.333,
+      "win_rate": 0.333
+    },
+    "\u2605\u2605 thumbstop 10-20%": {
+      "count": 1,
+      "rated": 1,
+      "avg_rating": 2.0,
+      "win_rate": 0.0
+    }
+  },
+  "by_hold_bucket": {
+    "\u2605\u2605 hold 40-60%": {
+      "count": 4,
+      "rated": 4,
+      "avg_rating": 3.0,
+      "win_rate": 0.0
+    },
+    "\u2605\u2605\u2605 hold 60-70% (at target)": {
+      "count": 2,
+      "rated": 2,
+      "avg_rating": 4.0,
+      "win_rate": 1.0
+    },
+    "\u2605 hold <40%": {
+      "count": 1,
+      "rated": 1,
+      "avg_rating": 2.0,
+      "win_rate": 0.0
+    },
+    "\u2605\u2605\u2605\u2605 hold 70-85% (viral pickup target)": {
+      "count": 2,
+      "rated": 2,
+      "avg_rating": 5.0,
+      "win_rate": 1.0
+    }
+  },
+  "by_intended_use": {
+    "organic": {
+      "count": 9,
+      "rated": 9,
+      "avg_rating": 3.556,
+      "win_rate": 0.444
+    }
+  },
+  "by_target_persona": {
+    "untargeted": {
+      "count": 9,
+      "rated": 9,
+      "avg_rating": 3.556,
+      "win_rate": 0.444
+    }
+  },
+  "by_pas_phase": {
+    "non-pas": {
+      "count": 9,
+      "rated": 9,
+      "avg_rating": 3.556,
+      "win_rate": 0.444
+    }
+  },
+  "by_micro_hook_count": {
+    "0 micro-hooks (single-hook)": {
+      "count": 9,
+      "rated": 9,
+      "avg_rating": 3.556,
+      "win_rate": 0.444
+    }
+  },
+  "model_head_to_head_wins": {},
+  "graduation_candidates": [
+    {
+      "render_id": "render-002",
+      "rating": 4,
+      "model": "veo3_1",
+      "prompt": "Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal documentary feel. Vertical 9:16 framing.\nA hand pushes open a heavy wooden door, sunlight pouring through warm amber, dust particles drifting in golden light, the silhouette of a workshop visible beyond. The light shifts from cold blue to warm amber as the door opens. Slow, decisive motion.",
+      "duration": 6,
+      "credits_basic": 16.5,
+      "compare_id": null,
+      "batch_id": "cabinet-tx",
+      "story_id": "story-001-cabinet-transformation",
+      "notes": "Beat 2/5 of cabinet-transformation pilot story (scene-driven, no character ref). [Claude rating 7/10 from single mid-clip frame, not motion review: striking warm amber leak, detailed worn wood, scroll-stopping composition; hand position slightly off (grasping not pushing) but atmosphere carries it]",
+      "meta_path": "gallery/2026-05-09/render-002.json"
+    },
+    {
+      "render_id": "render-006",
+      "rating": 4,
+      "model": "veo3_1",
+      "prompt": "Slow cinematic push-in on a master cabinet maker's weathered hands hand-finishing a piece of oak with a cloth and oil. Warm workshop lighting, sawdust drifting in a sunbeam, shallow depth of field, photorealistic, gentle natural sound of cloth on grain.",
+      "duration": 6,
+      "credits_basic": 33,
+      "compare_id": null,
+      "batch_id": null,
+      "story_id": null,
+      "notes": "First-ever lab render. Standalone 6s vertical, no batch. Cost endpoint quoted 16.5, billed 33 (2x). Possibly first-run quirk. [Claude rating 7/10 from single mid-clip frame, not motion review: atmospheric, nice motion-blur on hand, dust particles in light beam work, almost beer-commercial cinematic; hand-cloth-oak interaction looks natural]",
+      "meta_path": "gallery/2026-05-09/render-006.json"
+    }
+  ],
+  "winning_compares": []
+}

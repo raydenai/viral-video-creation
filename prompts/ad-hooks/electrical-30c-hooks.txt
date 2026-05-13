@@ -1,0 +1,19 @@
+# 30C EV charger credit — hook bank for batch.py A/B
+# 5 hooks across 5 psychological levers (urgency / loss-aversion / authority / mistake-reveal / curiosity-gap)
+# Use with: lab/batch.py --hooks-file prompts/ad-hooks/electrical-30c-hooks.txt
+# Cliff date: 2026-06-30 · re-render with updated {days_remaining} before each batch.
+
+# 1. Urgency-first (countdown)
+Three weeks left to claim $1,000 back on EV charger installation — the federal 30C credit expires June 30, 2026
+
+# 2. Stakes + conditional eligibility
+If your address is in a qualifying census tract, you have 51 days to claim up to $1,000 back on EV charger installation
+
+# 3. Authority + insider angle
+I install EV chargers for a living — and most homeowners have no idea this $1,000 federal credit expires in June
+
+# 4. Mistake-reveal listicle (ports listicle-shock-reveal)
+Three mistakes that will disqualify you from the $1,000 EV charger tax credit — number two is in most ads
+
+# 5. Curiosity-gap + myth-bust
+Most homeowners think every EV charger install qualifies for the $1,000 federal credit — they don't, and June 30 is the deadline

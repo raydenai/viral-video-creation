@@ -1,0 +1,128 @@
+framework: proof-stack
+version: 0.1
+description: |
+  Andromeda-aware 5-beat proof-heavy ad. Replaces "raw iPhone authentic" UGC with
+  structured-but-human format that the post-Andromeda Meta + TikTok 2026 algos
+  reward. Each beat earns trust by stacking concrete proof on top of a clear
+  problem statement.
+default_aspect: "9:16"
+default_model: veo3_1
+default_duration: 6
+default_quality: basic
+
+beats:
+  - id: 1
+    name: hook
+    duration: 4
+    role: "Stop the scroll. Use one of: pattern-interrupt, curiosity-gap, loss-aversion, contrast, social-proof. Specific number is a strong default."
+    prompt_template: |
+      {style_anchor}. {hook_visual}. Single dominant subject, clean composition, no on-screen text (caption layered separately).
+    caption: "{hook_text}"
+    notes: |
+      Tag this beat with `hook_archetype` matching the verbal hook (caption text), and
+      `visual_archetype` matching the rendered visual. They don't have to be the same;
+      they amplify each other.
+
+  - id: 2
+    name: problem
+    duration: 6
+    role: "Name the specific pain. Show the consequence visually. Don't generalize."
+    prompt_template: |
+      {style_anchor}. Visual depiction of the problem stated in beat 1. Concrete, specific, not metaphorical. The frame should make the viewer mentally complete: 'oh that happens to me'.
+    caption: "{problem_text}"
+    notes: |
+      The problem must be small enough to be visually self-evident in 6 seconds.
+      'Your kitchen is too dark' is too abstract. 'You can't read a recipe at the
+      kitchen island after 4pm' is shootable.
+
+  - id: 3
+    name: evidence
+    duration: 6
+    role: "Demonstrate the fix working. NOT a sales pitch — a *demonstration*. Hands-on, proof-of-mechanism."
+    prompt_template: |
+      {style_anchor}. Macro / process-reveal of the solution being applied or working. Showing, not telling. The action that proves the claim is what's on screen.
+    caption: "{evidence_text}"
+    notes: |
+      This is the beat that the post-Andromeda algo specifically rewards. Skip it
+      and the ad reads as "marketing", which Andromeda demotes. Show the work.
+
+  - id: 4
+    name: result-number
+    duration: 6
+    role: "Concrete result. SINGLE big number on screen. Not a pile of stats — one specific, surprising, verifiable claim."
+    prompt_template: |
+      {style_anchor}. Hero shot of the after-state. Subject (or product, or space) in its post-fix configuration. Composition should leave room for a large overlay caption.
+    caption: "{result_number_text}"
+    notes: |
+      The number is delivered via burned caption — not in the prompt (Veo writes
+      garbled text). E.g. caption='+$47K resale value' or '12-minute install' or
+      '18 months of testing.' One number, big, centered.
+
+  - id: 5
+    name: cta
+    duration: 4
+    role: "Single instruction. Specific. Low-friction. NO 'link in bio' on TikTok 2026 (algo demotes it)."
+    prompt_template: |
+      {style_anchor}. Subject (or product) in calm hero framing. Slight slow push-in or locked-off. No motion competing with the caption overlay.
+    caption: "{cta_text}"
+    notes: |
+      Good CTA caption patterns (2026):
+      - 'DM \"<keyword>\" to get the spec sheet'
+      - 'Save this for your next quote'
+      - 'Comment <emoji> if you want the full breakdown'
+      Avoid: 'click the link in bio' (TikTok), 'visit our website' (low conversion).
+
+audio:
+  mode: subtitles_plus_music
+  music_vibe: "low-key purposeful, building from beat 1 to beat 4, drop on beat 4 number reveal"
+  music_file: music/proof-stack-purposeful.mp3
+  caption_style:
+    font: "Helvetica Bold"
+    size: 64
+    color: "white"
+    stroke_color: "black"
+    stroke_width: 5
+    position: "center-bottom"
+    margin_bottom: 240
+  beat_4_caption_style:
+    font: "Helvetica Black"
+    size: 96
+    color: "white"
+    stroke_color: "black"
+    stroke_width: 8
+    position: "center-center"
+    notes: "Number on result-number beat is BIG and centered — overrides default position."
+
+niches_this_works_for:
+  - cabinet-makers / kitchen-remodel ("12-minute install", "$47K resale lift")
+  - hvac ("38% more efficient", "30 years no callback")
+  - dental ("8.4 hour straighter teeth in week 1")
+  - legal ("$12.4M settlement track record")
+  - fitness-coach ("47 lbs in 18 weeks")
+  - real-estate ("sold in 6 days vs 47 day market avg")
+
+niches_this_does_not_work_for:
+  - lifestyle / aesthetic content (too clinical)
+  - emerging brand-awareness (no proof yet)
+  - artistic / experimental video (kills voice)
+
+example_filled_in:
+  niche: cabinet-maker
+  shotlist:
+    beat_1_hook:
+      hook_archetype: loss-aversion
+      visual_archetype: pattern-interrupt
+      caption: "Stop refinishing your cabinets — you're cutting their lifespan in half."
+      prompt: "Cinematic 35mm. Locked-off macro of a sander destroying the original factory finish on an oak cabinet door. Sawdust, harsh overhead light, slight unease."
+    beat_2_problem:
+      caption: "Refinishing strips the original UV seal. Your cabinets fade 3x faster."
+      prompt: "Cinematic 35mm. Time-lapse compression of a refinished oak cabinet yellowing under window light over months. Same cabinet, locked-off, just lighting/color shift."
+    beat_3_evidence:
+      caption: "We restore. We don't refinish. Original seal stays intact."
+      prompt: "Cinematic 35mm. Macro close-up of weathered hands buffing oxidized cabinet finish back to glow with a soft cloth and oil. The original surface is preserved — visible grain history."
+    beat_4_result:
+      caption: "+$47K resale value. 18 months of independent testing."
+      prompt: "Cinematic 35mm. Wide hero shot of the restored kitchen at golden hour. Open negative space at center-bottom of frame for the big number caption."
+    beat_5_cta:
+      caption: 'DM "RESTORE" for the side-by-side comparison.'
+      prompt: "Cinematic 35mm. Slow push-in on a restored oak cabinet door, soft natural window light, subject in hero framing, room for caption."

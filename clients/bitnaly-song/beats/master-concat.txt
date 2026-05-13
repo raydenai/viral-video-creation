@@ -1,0 +1,8 @@
+file 'beat-1-before.mp4'
+file 'beat-2-process.mp4'
+file 'clip-reveal.mp4'
+file 'clip-detail-sink.mp4'
+file 'clip-detail-faucet.mp4'
+file 'clip-detail-shelf.mp4'
+file 'clip-wide.mp4'
+file 'beat-6-cta.mp4'

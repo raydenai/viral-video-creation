@@ -1,0 +1,309 @@
+framework: hvac-heat-pump-rebate
+version: "1.0"
+description: |
+  Persona B (Replacement Planner) education ad — STATE REBATE ONLY. THE
+  FEDERAL 25C HEAT-PUMP TAX CREDIT EXPIRED DEC 31, 2025. Any claim of
+  "30% federal credit" or "federal rebate" in this framework or any render
+  derived from it is FALSE ADVERTISING and a Meta MARS / TikTok policy-strike
+  risk. This framework uses state programs exclusively: Mass Save, Xcel RENU,
+  NY Clean Heat, and equivalents (DSIRE is the canonical lookup). One base
+  framework × N state copy variants via render pipeline templating. Homeowner
+  confusion about what is still available post-25C expiry is at an all-time
+  high — contractors who teach this clearly win the Persona B audience for free.
+
+vertical: hvac
+sub_niche: heat-pump-electrification
+ticket_tier: high
+buyer_journey_phase: planning
+default_aspect: "9:16"
+default_model: veo3_1
+default_duration: 6
+default_quality: high
+
+target_persona:
+  primary:
+    age_range: "35-60"
+    income: "$80K-$200K HHI"
+    home_value: "$300K-$900K"
+    heat_source: "oil, propane, or aging gas — considering electrification"
+    trigger: "High utility bills, neighbor got a heat pump, heard about rebates but confused, old system nearing end of life"
+    primary_block: "Confusion — heard the federal credit expired and doesn't know what's still available in their state"
+    decision_speed: "2-12 weeks; typically gathering 3 bids"
+    research_depth: "HIGH — reads extensively before any tech walks in; wants to feel informed"
+  secondary:
+    age_range: "40-55"
+    description: "Energy-conscious homeowner with sustainability motivation alongside economics"
+    trigger: "Electricity rate increases; state clean-energy news; utility rebate mailer"
+
+beats:
+  - id: 1
+    name: hook-state-rebate-dollar
+    duration: 3
+    role: |
+      Hook leads with the specific dollar amount + state name. No company intro,
+      no "Hey guys." The rebate number is the pattern interrupt — put it on
+      screen large before anything else. This is a geography-specific ad and
+      must feel genuinely local. The federal credit is never mentioned here.
+    prompt_template: |
+      Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal
+      documentary feel. Vertical 9:16 framing. Warm natural light during day,
+      tungsten work-light for interior B-roll. Conversational, no "Hey guys" openers.
+      Medium close-up of a credible HVAC contractor (40s, company polo, reading
+      glasses pushed up on forehead, calm authoritative presence) standing in a
+      bright residential living room. Behind them through a large window: a newly
+      installed modern heat pump condenser unit on the side of the house, clean
+      and fresh. They address the camera directly — no script-reading energy, no
+      sales energy. Soft natural window light from camera-left, shallow DOF blurs
+      the comfortable middle-class home behind them. Motion graphic overlay: large
+      bold white text "{state_rebate_amount}" fades in across the lower third as
+      they begin speaking. State program name in smaller clean type beneath.
+      Photorealistic, documentary portrait.
+    caption: "{state} homeowners: you can still get {state_rebate_amount} to switch from {heat_source} to a heat pump."
+    onscreen_text: "{state_rebate_amount} · {state_program_name}"
+
+  - id: 2
+    name: clarify-federal-vs-state
+    duration: 5
+    role: |
+      Address the confusion head-on: the federal 25C credit ended Dec 31 2025,
+      but the state program is still active. Being honest about what expired
+      earns trust — it positions the contractor as advisor, not salesperson
+      running outdated talking points. Show a clear on-screen comparison card.
+    prompt_template: |
+      Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal
+      documentary feel. Vertical 9:16 framing. Warm natural light during day,
+      tungsten work-light for interior B-roll. Conversational, no "Hey guys" openers.
+      Clean typographic motion graphic on a warm off-white background with subtle
+      paper texture. Two-column comparison card animates in from bottom: left column
+      header "Federal 25C Credit" in neutral gray, with a red diagonal strikethrough
+      animating across it and the text "EXPIRED Dec 31, 2025" beneath in muted red;
+      right column header "{state_program_name}" in brand accent color, a green
+      checkmark icon, and "STILL ACTIVE · Up to {state_rebate_amount}" in confident
+      dark type. Below both columns, fine-print text in small gray type:
+      "State programs subject to income qualification and program availability."
+      The comparison feels like a trusted advisor's whiteboard, not a sales slide.
+      Clean fintech-card aesthetic, warm professional.
+    caption: "The federal credit is gone. But {state_program_name} is still funding — here's how it works."
+    onscreen_text: |
+      Federal 25C: EXPIRED ✗
+      {state_program_name}: ACTIVE ✓ Up to {state_rebate_amount}
+
+  - id: 3
+    name: demo-program-mechanics
+    duration: 8
+    role: |
+      Teach the mechanics on-screen. Real program name, rebate cap, income tier
+      if applicable, key eligibility gate (what fuel source is being replaced —
+      varies by state). This beat educates and pre-qualifies simultaneously.
+      Contractor on camera with tablet visible — information delivery, not selling.
+    prompt_template: |
+      Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal
+      documentary feel. Vertical 9:16 framing. Warm natural light during day,
+      tungsten work-light for interior B-roll. Conversational, no "Hey guys" openers.
+      Same contractor now seated at a clean kitchen table, holding a tablet angled
+      toward the camera. Camera does a slow push-in on the tablet screen. On the
+      screen: a clean program breakdown graphic with four rows visible — Row 1:
+      "Program: {state_program_name}"; Row 2: "Maximum rebate: {state_rebate_amount}";
+      Row 3: "Qualifying replacement: {qualifying_heat_sources}"; Row 4: "Income
+      limit: {income_limit_if_applicable}". Contractor taps through each row as they
+      narrate, pointing with one finger. The table has a coffee mug and a few papers
+      — lived-in and real. Warm window light, shallow DOF on the table foreground.
+      Small disclaimer text visible at the bottom of the tablet screen. Photorealistic.
+    caption: "Here's what {state_program_name} actually covers."
+    onscreen_text: |
+      {state_program_name}
+      Max rebate: {state_rebate_amount}
+      Replacing: {qualifying_heat_sources}
+      Income limit: {income_limit_if_applicable}
+      Source: {state_program_url}
+
+  - id: 4
+    name: proof-local-customer
+    duration: 5
+    role: |
+      A real local customer who completed the rebate process. Name + city +
+      dollar amount received. Makes the program feel attainable, not a government
+      myth. Release required for real homeowners. Composite name acceptable
+      with "Composite case study" disclosure overlay in smaller text.
+    prompt_template: |
+      Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal
+      documentary feel. Vertical 9:16 framing. Warm natural light during day,
+      tungsten work-light for interior B-roll. Conversational, no "Hey guys" openers.
+      Wide-medium shot of a couple (50s) standing comfortably in their home near
+      a new compact heat pump air handler mounted on a utility room wall — visible
+      fresh installation, brand-new refrigerant lines still bright. They face the
+      camera with genuine ease rather than staged smiles — the body language of
+      people who feel like they made a smart decision. Warm interior light, lived-in
+      home. Caption overlay appears as lower-third: "{customer_name} in {customer_city}
+      received {customer_rebate_amount} — {customer_month}." Small secondary text
+      below: "Composite case study — results vary." Photorealistic, documentary.
+    caption: "{customer_name} in {customer_city} got {customer_rebate_amount} back. Here's how."
+    onscreen_text: "{customer_name} · {customer_city} · {customer_rebate_amount} received"
+
+  - id: 5
+    name: cta-free-consult
+    duration: 3
+    role: |
+      Soft CTA — free consultation framing, not a buy-now push. Persona B is
+      2-12 weeks from purchase and gathering bids. The offer is information and
+      a rebate eligibility check, not a sales appointment. Link in bio should
+      route to a state-rebate-specific landing page matching this claim exactly.
+    prompt_template: |
+      Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal
+      documentary feel. Vertical 9:16 framing. Warm natural light during day,
+      tungsten work-light for interior B-roll. Conversational, no "Hey guys" openers.
+      Contractor returns to close-up, relaxed direct address — the warmth of wrapping
+      up a helpful conversation. Behind them through the same window: that freshly
+      installed heat pump condenser is visible again, tying back to beat 1. On-screen
+      at bottom: bold "Free Heat-Pump Rebate Consult" text with a subtle link-in-bio
+      graphic indicator. Brand accent color accent mark. Contractor license number in
+      small clean sans-serif at the very bottom of frame. Photorealistic, warm
+      afternoon window light.
+    caption: "Free heat-pump consult. We'll tell you exactly what you qualify for. Link in bio."
+    onscreen_text: "Free Rebate Consult · Lic. {license_number}"
+
+default_style_anchor: |
+  Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal
+  documentary feel. Vertical 9:16 framing. Warm natural light during day,
+  tungsten work-light for interior B-roll. Conversational, no "Hey guys" openers.
+
+audio:
+  mode: voiceover_required
+  voiceover_required: true
+  voiceover_script: |
+    Beat 1: "{state} homeowners — you can still get {state_rebate_amount} to switch from {heat_source} to a heat pump."
+    Beat 2: "The federal credit is gone. But {state_program_name} is still funding — here's how it works."
+    Beat 3: "Here's what the program covers: up to {state_rebate_amount} when you replace {qualifying_heat_sources}."
+    Beat 4: "{customer_name} in {customer_city} received {customer_rebate_amount} last {customer_month}. Real money."
+    Beat 5: "Free heat-pump consult — we'll tell you exactly what you qualify for. Link in bio."
+  music_vibe: "warm educational — light piano + soft acoustic guitar, trustworthy, calm, NOT salesy"
+  music_file: music/trust-building-soft-instrumental.mp3
+  caption_style:
+    font: "Inter Bold"
+    size: 74
+    color: "white"
+    stroke_color: "black"
+    stroke_width: 6
+    position: "center-bottom"
+    margin_bottom: 280          # Extra lift for required program-source disclaimer burn-in
+  sfx_cues:
+    - beat: 1
+      cue: "subtle typographic reveal tone as dollar amount animates in"
+    - beat: 2
+      cue: "muted crossed-out sound on EXPIRED; soft chime on ACTIVE checkmark"
+    - beat: 3
+      cue: "gentle tablet tap as contractor scrolls through each program row"
+
+post_production:
+  apply_polish: true
+  polish_layers:
+    - L1
+    - L2   # Whoosh softer (-12dB) — educational explainer tone, not urgency
+    - L3   # -14 LUFS
+  burn_in_disclaimer:
+    enabled: true
+    text: "State rebate programs subject to availability, income qualification, and funding caps. Verify current status at {state_program_url}. {contractor_business_name} Lic. {license_number}."
+    position: "bottom"
+    font_size: 22
+    color: "white"
+    background: "rgba(0,0,0,0.65)"
+    visible_during: "entire video"
+
+compliance:
+  CRITICAL_REVIEW: |
+    FEDERAL 25C HEAT-PUMP TAX CREDIT EXPIRED DEC 31 2025. Source: ACDirect
+    (Jan 2026), Rewiring America. Any reference to "30% federal credit,"
+    "IRA rebate," or "federal heat-pump incentive" for 2026 installs is
+    FALSE ADVERTISING. This framework is hard-gated: gallery_index.py
+    will not graduate any HVAC heat-pump render where ira_25c_claims_removed
+    is false. State program details change quarterly — verify at dsireusa.org
+    before each render batch.
+  ai_disclosure_required: true
+  fact_check_required: true              # Dollar amounts must match current official program docs before render
+  federal_25c_expired: PROHIBITED        # "30% federal credit," "federal rebate," "IRA" for 2026 installs — all prohibited
+  state_rebate_source_overlay: required  # Program name + source URL must appear on beat 3 on-screen text
+  state_license_overlay: required        # Contractor license in caption AND burn-in disclaimer
+  homeowner_release_on_file: required    # For beat 4 if real homeowner — not required for labeled composite case study
+  program_availability_disclaimer: required  # "Subject to availability and funding" must be on-screen
+  income_qualification_disclosure: required  # If program has income limits, disclose on beat 3
+  aigc_disclosure_applied: required
+  meta_mars_review: required             # Landing page must match rebate claims shown in video
+  no_medical_claims: not_applicable
+
+distribution:
+  primary_platforms: ["instagram_reels", "facebook_feed", "youtube_shorts", "tiktok"]
+  notes: |
+    State-specific geo-targeting required — never run a Massachusetts ad
+    in Texas. Each state instantiation is a separate creative asset.
+    Verify rebate program is funded and active before running paid traffic.
+  hook_variants_required: 3             # Each state is effectively its own variant
+  cpl_target_meta_form: "$45-80"
+  cpl_target_meta_landing: "$90-160"
+  optimization_target: "heat-pump consult bookings"
+
+example_instantiations:
+  - name: "Massachusetts — Mass Save Oil-to-Heat-Pump"
+    variables:
+      state: "Massachusetts"
+      state_rebate_amount: "$10,000"
+      state_program_name: "Mass Save"
+      heat_source: "oil heat"
+      qualifying_heat_sources: "oil, propane, or electric-resistance heating systems"
+      income_limit_if_applicable: "No income limit for standard tier; up to $14,000 for income-qualified (<150% AMI)"
+      state_program_url: "masssave.com"
+      customer_name: "The Kowalski family"
+      customer_city: "Worcester"
+      customer_rebate_amount: "$9,800"
+      customer_month: "February"
+      license_number: "MA-CSL-XXXXXX"
+      contractor_business_name: "{company_name} HVAC"
+    beat_1_caption: "Massachusetts homeowners: you can still get $10,000 to switch from oil heat to a heat pump."
+    beat_2_caption: "The federal credit is gone. But Mass Save is still funding — here's how it works."
+    notes: "Mass Save is the highest-dollar active state program. Verify current cap at masssave.com — can reach $14,000+ for income-qualified. Strong in eastern MA; confirm western MA utility coverage."
+
+  - name: "Colorado — Xcel Energy RENU"
+    variables:
+      state: "Colorado"
+      state_rebate_amount: "$3,500"
+      state_program_name: "Xcel Energy RENU"
+      heat_source: "natural gas or electric resistance"
+      qualifying_heat_sources: "natural gas or electric-resistance systems in Xcel Energy service territory"
+      income_limit_if_applicable: "Income-qualified (<80% AMI) may receive up to $6,500"
+      state_program_url: "xcelenergy.com/renu"
+      customer_name: "The Anderson family"
+      customer_city: "Fort Collins"
+      customer_rebate_amount: "$3,200"
+      customer_month: "March"
+      license_number: "CO-HVAC-XXXXXX"
+      contractor_business_name: "{company_name} HVAC"
+    beat_1_caption: "Colorado homeowners: Xcel's RENU program still covers $3,500 to switch to a heat pump."
+    beat_2_caption: "The federal credit is gone. But Xcel RENU is still funding — here's how it works."
+    notes: "Xcel service territory only — geo-target to Xcel customers. Rebate cap varies by system type and income tier. Confirm funding availability at xcelenergy.com before launching paid traffic."
+
+  - name: "New York — NY Clean Heat"
+    variables:
+      state: "New York"
+      state_rebate_amount: "$7,100"
+      state_program_name: "NY Clean Heat"
+      heat_source: "oil, propane, or natural gas"
+      qualifying_heat_sources: "oil, propane, or natural gas heating systems"
+      income_limit_if_applicable: "Enhanced tier up to $9,600 for income-qualified (<80% AMI)"
+      state_program_url: "nycleanenergy.ny.gov"
+      customer_name: "The Rivera family"
+      customer_city: "Buffalo"
+      customer_rebate_amount: "$6,800"
+      customer_month: "January"
+      license_number: "NY-HVAC-XXXXXX"
+      contractor_business_name: "{company_name} HVAC"
+    beat_1_caption: "New York homeowners: NY Clean Heat still covers up to $7,100 to switch to a heat pump."
+    beat_2_caption: "The federal credit is gone. But NY Clean Heat is still active — here's how it works."
+    notes: "Covers Con Edison, NYSEG, RG&E, National Fuel territories — verify utility coverage before geo-targeting. Rochester vs NYC audiences need different creative tone."
+
+notes_for_render:
+  - "ALL dollar amounts are template variables — verify current program caps at official state program websites before EVERY render batch. Program funding runs out; caps update quarterly."
+  - "Federal 25C is prohibited for 2026 installs. Beat 2 clarifies this and turns the confusion into trust. Never skip beat 2."
+  - "25D geothermal is still active at 30% through 2032 — if client does geothermal, that is a separate compliance review and separate framework."
+  - "Render one base framework per state, geo-fence targeting to match — do not mix state programs in a single ad."
+  - "Beat 4 customer proof: homeowner_release_on_file must be true, or use labeled composite case study (small on-screen text 'Composite case study — results vary')."
+  - "Meta MARS will check that the landing page matches the video claim — update landing page before launching."
+  - "Canonical rebate lookup: dsireusa.org — bookmark and verify before every render batch."

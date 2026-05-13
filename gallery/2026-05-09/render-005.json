@@ -1,0 +1,33 @@
+{
+  "render_id": "render-005",
+  "batch_id": "cabinet-tx",
+  "batch_index": 5,
+  "batch_total": 5,
+  "story_id": "story-001-cabinet-transformation",
+  "framework": "transformation",
+  "beat_name": "after",
+  "timestamp": "2026-05-09T05:01:08+00:00",
+  "prompt": "Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal documentary feel. Vertical 9:16 framing.\nWide hero shot of a stunning custom kitchen with floor-to-ceiling oak cabinets, marble counters, golden hour light streaming through tall windows, dust motes drifting. The space feels expensive, calm, masterful. Static or extremely slow dolly-in. Room at the bottom of frame for end-card text.",
+  "model": "veo3_1",
+  "aspect_ratio": "9:16",
+  "duration": 6,
+  "quality": "basic",
+  "credits_charged": 16.5,
+  "credits_balance_after": null,
+  "output_url": "https://d8j0ntlcm91z4.cloudfront.net/user_347RgSw1wJB2rhhdjYfuaKuV0iI/hf_20260509_120108_08cec42f-69f9-4fe4-acfe-633862639b32.mp4",
+  "job_id": null,
+  "local_path": "/Users/sezars/projects/agency-ai-system/projects/viral-video-creation/gallery/2026-05-09/render-005.mp4",
+  "rating": 3,
+  "notes": "Beat 5/5 of cabinet-transformation pilot story (scene-driven, no character ref). [Claude rating 6/10 from single mid-clip frame, not motion review: cinematic golden hour but composition is muddled with competing focal points (stove + island + windows + backsplash); light streaks too aggressive; reads as stock-photo-ish]",
+  "hook_archetype": "pattern-interrupt",
+  "visual_archetype": "pattern-interrupt",
+  "self_thumbstop": 0.25,
+  "predicted_hold_15s": 0.45,
+  "vbench_axes": {
+    "subject_consistency": 4,
+    "motion_smoothness": 4,
+    "imaging_quality": 4,
+    "physics_plausibility": 3,
+    "creativity": 3
+  }
+}

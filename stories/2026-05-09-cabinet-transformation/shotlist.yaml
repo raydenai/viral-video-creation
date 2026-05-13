@@ -1,0 +1,45 @@
+slug: cabinet-transformation
+framework: transformation
+created: 2026-05-09
+character: none (scene-driven v1)
+aspect: "9:16"
+model: veo3_1
+quality: basic
+
+style_anchor: "Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal documentary feel. Vertical 9:16 framing."
+
+beats:
+  - id: 1
+    name: before
+    duration: 6
+    prompt: |
+      Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal documentary feel. Vertical 9:16 framing.
+      A weary hand on a computer mouse in a corporate cubicle, fluorescent overhead light flickering subtly, gray fabric walls, stacks of paper. Cold blue-white color palette, desaturated, dead atmosphere. Slow push-in on the hand. The energy is exhausted, trapped.
+
+  - id: 2
+    name: catalyst
+    duration: 6
+    prompt: |
+      Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal documentary feel. Vertical 9:16 framing.
+      A hand pushes open a heavy wooden door, sunlight pouring through warm amber, dust particles drifting in golden light, the silhouette of a workshop visible beyond. The light shifts from cold blue to warm amber as the door opens. Slow, decisive motion.
+
+  - id: 3
+    name: struggle
+    duration: 6
+    prompt: |
+      Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal documentary feel. Vertical 9:16 framing.
+      Macro close-up of weathered hands gripping a hand plane on rough oak, sawdust scattering, pushing through resistance, knuckles tense. Warm tungsten work light, deep shadows, sweat on skin. The wood is fighting back. Determined, focused energy.
+
+  - id: 4
+    name: breakthrough
+    duration: 6
+    prompt: |
+      Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal documentary feel. Vertical 9:16 framing.
+      Close-up of a hand running smoothly along a perfectly finished oak surface, fingertips trailing through golden grain, soft natural window light, oil glistening on the wood. A slow, satisfied gesture. The wood looks alive. Beautiful, refined craftsmanship.
+
+  - id: 5
+    name: after
+    duration: 6
+    prompt: |
+      Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal documentary feel. Vertical 9:16 framing.
+      Wide hero shot of a stunning custom kitchen with floor-to-ceiling oak cabinets, marble counters, golden hour light streaming through tall windows, dust motes drifting. The space feels expensive, calm, masterful. Static or extremely slow dolly-in. Room at the bottom of frame for end-card text.

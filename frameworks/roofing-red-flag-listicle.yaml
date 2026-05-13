@@ -1,0 +1,298 @@
+framework: roofing-red-flag-listicle
+version: 0.1
+description: |
+  THE killer pattern from the DreamHomeRenosYYC case study (4 of 7 viral hits at 1M+ views),
+  ported directly into roofing. "4 contractor red flags after a hailstorm — Number 3 will
+  void your insurance claim." The "Number X is the shocker" formula + curiosity gap force
+  watch-through. Anti-scam framing positions the creator as the trusted local while
+  inoculating viewers against storm chasers.
+
+  Why it works: Storm anxiety + curiosity gap + opinionated stance. Per the dreamhomerenosyyc
+  dataset, opinion-driven content outperforms neutral content 50-100x. The red-flag format is
+  naturally shareable — viewers save it AND send it to family members in the storm zone.
+  Top-funnel reach with bottom-funnel intent signals (insurance claim = active buyer).
+
+  Funnel: Storm / insurance (primary top-funnel, active buyer period).
+  Hook pattern: listicle-shock, "Number X is the shocker."
+
+  Compliance hard gates:
+    - Red flag #2 (deductible waiver) = felony in TX, illegal FL/CO — name it but never offer it
+    - Red flag #4 (AOB) = fail-closed in FL 2026 — describe the danger, do not do it
+    - No fabricated contractor names or companies in the bad-actor frames
+
+  Source: notes/research-roofing-2026.md §5d, §7A, §11; case-study-dreamhomerenosyyc-2026.md;
+          notes/roofing-TAKEAWAYS.md
+
+vertical: roofing
+sub_niche: anti-scam-education
+sub_funnel: storm-claim            # primary; also pre-storm awareness
+buyer_journey_phase: panic         # 0-7 days post-event; highest-urgency window
+ticket_tier: mid                   # $9-25K; insurance covers most
+geographic_fit: hail-belt          # TX, OK, KS, NE, CO, MN; hurricane-zone FL
+default_aspect: "9:16"
+default_model: veo3_1
+default_duration: 6
+default_quality: basic
+
+# Variables to swap per render:
+#   {n}                 — list count (4 recommended for roofing — never 6+)
+#   {shocker_index}     — 3 (penultimate, never last)
+#   {state}             — for compliance caption (TX, FL, CO, etc.)
+#   {state_doi_url}     — state Dept of Insurance URL
+#   {cta_keyword}       — "GUIDE" (triggers automated DM with contractor-vetting checklist)
+
+target_persona:
+  primary:
+    age_range: "35-65"
+    description: "Homeowner in a hail-belt or hurricane state who has already had storm chasers knock OR heard a neighbor's bad experience. Actively looking for ways to vet contractors."
+    trigger: "Hail/wind event in the last 0-14 days. Storm chasers may already have knocked."
+    primary_block: "Fear of signing with a scammer; doesn't know the specific red flags to watch for"
+    search_intent: "'roofing contractor red flags' / 'storm chaser scam how to spot' / 'hail roof claim scam'"
+
+beats:
+  - id: 1
+    name: hook-list-promise-with-shocker-tease
+    duration: 2
+    role: |
+      First-frame pattern interrupt. Stake the controversial promise in 2 seconds.
+      MUST tease Number 3 specifically as the shocker that voids insurance —
+      vagueness kills retention. The insurance-void claim is the hook.
+    prompt_template: |
+      {style_anchor}. Direct-to-camera tight close-up. Contractor in work attire,
+      confident, slightly urgent — NOT frantic. Bold lower-third: "4 RED FLAGS".
+      Delivery: punchy, no warm-up. Starts mid-thought.
+    caption: "4 contractor red flags after a hailstorm. Number 3 will VOID your insurance claim."
+    onscreen_text: "Number 3 ↓ voids insurance"
+
+  - id: 2
+    name: red-flags-1-and-2
+    duration: 5
+    role: |
+      Quick rapid-fire walkthrough of red flags 1 and 2. Each gets ~2-3 seconds.
+      B-roll of the actual behavior being described. Each red flag ends with a
+      clean on-screen number badge + one-line caption.
+      Red flag 2 (deductible waiver) must name it as illegal — this is the credibility hook.
+    prompt_template: |
+      {style_anchor}. Sequence of quick B-roll clips.
+      Red Flag 1 (~2s): Out-of-state license plate on an unmarked truck parked in a
+      residential driveway. No logo, no company name. On-screen badge: "RED FLAG 1".
+      Red Flag 2 (~3s): Someone handing over a business card that says "FREE ROOF —
+      WE WAIVE YOUR DEDUCTIBLE" (text blurred/representative — not real company).
+      Homeowner's hand declining it. On-screen badge: "RED FLAG 2".
+    caption: "Red Flag 1: Out-of-state plates, no local office. Red Flag 2: They offer to waive your deductible. That's a felony in Texas."
+    onscreen_text: |
+      RED FLAG 1: No local address
+      RED FLAG 2: Deductible waiver = felony (TX)
+
+  - id: 3
+    name: shocker-aob-reveal
+    duration: 8
+    role: |
+      THE PAYOFF. Spend more time here than any other beat (2-3x).
+      Red Flag 3: Asking you to sign an Assignment of Benefits BEFORE the adjuster visit.
+      Most homeowners don't know what AOB is — explain it. "You just signed away control
+      of your entire claim." This is the one that goes viral because it's actionable and
+      specific. Build the case with visual evidence + verbal conviction.
+    prompt_template: |
+      {style_anchor}. Slower paced shot. Close-up of a document being presented to a
+      homeowner at a front door — a generic "Assignment of Benefits" heading visible
+      (no real company name). Homeowner's hand reaches for a pen. FREEZE on that moment.
+      Contractor (creator) appears in split-screen or as voiceover: "Stop. Do not sign
+      that. Here's what that means." Cut to the contractor explaining directly to camera,
+      slightly leaning forward, deliberate tone.
+    caption: "Red Flag 3: They ask you to sign an AOB before the adjuster visit. You just lost control of your entire insurance claim."
+    onscreen_text: "RED FLAG 3: AOB before adjuster = YOU LOSE CLAIM CONTROL"
+    compliance_note: |
+      Florida 2026: AOB restrictions tightened significantly. FL viewers must see
+      the state DOI reference. Texas: AOB language combined with deductible waiver
+      language is a layered fraud risk — name both clearly.
+
+  - id: 4
+    name: red-flag-4-and-cta-save-bait
+    duration: 5
+    role: |
+      Red Flag 4: Full payment demanded up front. Then immediately pivot to the CTA.
+      "GUIDE" keyword triggers DM with the contractor-vetting checklist.
+      Save-bait close: "Send this to anyone in your neighborhood right now."
+    prompt_template: |
+      {style_anchor}. Quick B-roll of cash/check being handed over (blurred faces).
+      On-screen badge: "RED FLAG 4". Then quick cut to direct-to-camera for the CTA.
+      Bold caption bar at bottom for the keyword CTA.
+    caption: "Red Flag 4: Full payment demanded before work starts. Legitimate roofers take a deposit — not everything."
+    onscreen_text: "RED FLAG 4: Full payment up front = walk away"
+
+  - id: 5
+    name: cta-guide-save-bait
+    duration: 3
+    role: |
+      Comment-driving CTA. "GUIDE" triggers automated DM with the contractor-vetting
+      checklist. Save-bait instruction drives the algorithmic loop.
+      Comment elicitation: "Which one have you experienced?" drives engagement-loop comments.
+    prompt_template: |
+      {style_anchor}. Direct-to-camera. Contractor, relaxed. Single dominant CTA.
+      Then the engagement question. Clean background, warm light.
+    caption: "Send this to anyone in a storm area. Comment 'GUIDE' for our free contractor-vetting checklist."
+    onscreen_text: "Comment GUIDE → free checklist | Which one have you seen? 👇"
+
+default_style_anchor: |
+  Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal
+  documentary feel. Vertical 9:16 framing. Warm natural light during day,
+  tungsten work-light for interior B-roll. Conversational, no "Hey guys" openers.
+
+audio:
+  mode: voiceover_required
+  voiceover_required: true
+  voiceover_script: |
+    Beat 1: "Four contractor red flags after a hailstorm. Number three will void your
+    insurance claim — homeowners get burned by this every single year."
+    Beat 2: "Red flag one: out-of-state license plates, no local office. These are
+    companies that will be gone before your roof leaks next season.
+    Red flag two: they offer to waive your deductible. That is a felony in Texas.
+    If anyone offers you a 'free roof' by waiving your deductible — walk away."
+    Beat 3: "Red flag three. This is the one. They ask you to sign an Assignment of
+    Benefits before the insurance adjuster comes. Do not do this. When you sign an
+    AOB, you legally hand over your right to negotiate your claim. The contractor
+    gets paid; you get whatever's left. I see this destroy families' claims every year.
+    Do. Not. Sign. Until after the adjuster visit."
+    Beat 4: "Red flag four: they demand full payment before work starts. A legitimate
+    roofing company takes a deposit — not the full amount. If they need everything
+    upfront, they need the money more than they need the job."
+    Beat 5: "Send this to anyone in a storm area right now. Comment 'GUIDE' and I'll
+    send you the full contractor-vetting checklist. And drop in the comments —
+    which one have you experienced?"
+  music_vibe: "low tension underscore — slight urgency without alarm; resolves on the CTA beat"
+  caption_style:
+    font: "Helvetica Bold"
+    size: 72
+    color: "white"
+    stroke_color: "black"
+    stroke_width: 6
+    position: "center-bottom"
+    margin_bottom: 240
+    pop_on_word: true
+  sfx_cues:
+    - beat: 1
+      cue: "sharp impact on 'VOID'"
+    - beat: 3
+      cue: "freeze-frame sound + subtle alarm on the AOB signing moment"
+    - beat: 4
+      cue: "paper sign / stamp on 'Red Flag 4'"
+
+post_production:
+  apply_polish: true
+  polish_layers:
+    - L1
+    - L2
+    - L3   # -14 LUFS
+
+compliance:
+  ai_disclosure_required: true
+  fact_check_required: true
+  state_doi_disclaimer: true         # State DOI reference mandatory for TX and FL geo variants
+  state_license_overlay: false       # not required unless making service claim
+  no_deductible_waiver_language: true  # HARD GATE — describe it as illegal, NEVER offer it
+  no_aob_pre_adjuster_push: true       # HARD GATE — describe the danger, never promote AOB
+  no_insurance_fraud_implication: true
+  no_warranty_overstatement: true
+  homeowner_release_on_file: not_applicable
+  aigc_disclosure_applied: required
+  comment_keyword_handler_required: true  # "Comment GUIDE" requires automated DM responder
+  defamation_gate: |
+    Red-flag B-roll depicting door-knockers MUST use actors or stock footage only.
+    Never reference a real competing company by name. Framing is situational (the
+    behavior is the bad actor), not naming a specific person or business.
+  state_specific_notes:
+    texas: |
+      HB 2102 (2019): waiving deductibles = felony. RCAT required. 3-day cancellation right.
+      Texas "Don't Fraud My Texas" initiative. Reference: tdi.texas.gov.
+      On-screen: "Texas Dept of Insurance: tdi.texas.gov | Deductible waiver = felony under Texas law."
+    florida: |
+      FL 2026: AOB restrictions tightened. Citizens Insurance changes. CILB license required.
+      On-screen: "Florida Dept of Financial Services: myfloridacfo.com | AOB restrictions apply."
+    colorado_oklahoma_kansas_nebraska: |
+      Verify state-specific deductible-waiver and door-to-door solicitation laws per state
+      contractor board before deploying geo-targeted variants in hail-belt plains states.
+
+distribution:
+  primary_platforms: ["tiktok", "instagram_reels", "youtube_shorts", "facebook_feed"]
+  hook_variants_required: 4         # High variance — test hook vs shocker placement
+  optimization_target: "saves + shares + 'GUIDE' comments (lead-magnet conversion)"
+  cpl_target_meta_form: "$30-80"
+  cpl_target_tiktok: "$25-60"
+  break_even_cpl: "$450"
+  best_deploy_window: "Within 48 hours of a named storm or major hail event in geo; also year-round storm-season awareness"
+  engagement_loop_note: |
+    This format drives shares more than most — viewers send it to neighbors after storms.
+    Each share extends organic reach without CPL cost. Monitor shares/saves ratio as
+    the primary performance signal for this framework.
+
+example_instantiations:
+  texas_hailstorm_dfw:
+    state: "Texas"
+    geo: "Dallas-Fort Worth"
+    n: 4
+    shocker_index: 3
+    items:
+      - "Out-of-state plates, no local address — storm chaser"
+      - "Offer to waive your deductible (felony in Texas)"
+      - "Asking you to sign AOB before adjuster visit"
+      - "Demanding full payment before work starts"
+    state_doi_overlay: "Texas Dept of Insurance: tdi.texas.gov | Deductible waiver = felony."
+    cta_keyword: "GUIDE"
+    notes: "Primary hail-belt market. DFW 4-6 major events/year. Storm chasers extremely active post-event."
+
+  florida_hurricane_season:
+    state: "Florida"
+    geo: "South Florida"
+    n: 4
+    shocker_index: 3
+    items:
+      - "Out-of-state plates, no CILB license number visible"
+      - "Offer to waive deductible or file claim 'for free'"
+      - "Asking you to sign AOB before adjuster visit"
+      - "Full payment demanded before materials arrive"
+    state_doi_overlay: "Florida Dept of Financial Services: myfloridacfo.com | AOB restrictions apply 2026."
+    cta_keyword: "GUIDE"
+    notes: "FL AOB angle is especially timely post-2026 regulatory changes. Hurricane season June-Nov."
+
+  midwest_pre_season_education:
+    state: "Ohio"
+    geo: "Columbus / Cleveland"
+    n: 4
+    shocker_index: 3
+    items:
+      - "No local office or physical address you can verify"
+      - "Offer to 'handle your insurance claim' completely for you"
+      - "Asking you to sign anything before the adjuster visit"
+      - "Full payment demanded up front"
+    state_doi_overlay: "Ohio Dept of Insurance: insurance.ohio.gov | Check contractor license."
+    cta_keyword: "GUIDE"
+    notes: "Less storm saturation — pre-season education (March-May) builds trust before the first event."
+
+ab_queue:
+  - hook: "4 contractor red flags after a hailstorm. Number 3 will VOID your insurance claim."
+    model: veo3_1
+    duration: 8
+    notes: "control — number + stakes + insurance void hook"
+  - hook: "5 things your roofer is hoping you don't know about your insurance claim."
+    model: seedance1_5
+    duration: 6
+    notes: "insider-knowledge frame — softer, broader audience"
+  - hook: "If a roofer shows up at your door after a storm, say these exact words."
+    model: veo3_1
+    duration: 6
+    notes: "empowerment frame — gives viewer a script; highest share potential"
+  - hook: "Signing THIS document after a hailstorm can void your entire insurance claim."
+    model: veo3_1
+    duration: 8
+    notes: "document-specific frame — AOB as the single hook (tests narrower angle)"
+
+notes_for_render:
+  - "Test 3 hook variations — the hook determines 80% of performance on this format"
+  - "NEVER use a real competing company's name in the bad-actor B-roll framing"
+  - "State DOI disclaimer is mandatory for TX and FL geo-targeted variants"
+  - "Comment GUIDE responder must be live before posting — checklist PDF/link required"
+  - "Saves + shares are the primary performance signals — not likes"
+  - "Red Flag 3 (AOB) gets 2-3x the runtime of other flags — it is the payoff beat"
+  - "DO NOT offer AOB or deductible waivers anywhere in this content — describe them as dangers only"
+  - "Render 6 seconds for the hook beat alone — its quality determines 80% of performance"

@@ -1,0 +1,166 @@
+framework: kitchen-design-consult
+description: |
+  Consultative / Houzz-style top-of-funnel awareness ad. 5 beats, 23s. The
+  buyer is in the 8.3-month "dreaming phase" — they're not ready to convert
+  but ARE ready to engage with content that helps them plan. This framework
+  earns saves (high algo weight 2026) and builds the remarketing pool. Sells
+  the FREE 3D DESIGN CONSULTATION as the offer — gives the homeowner
+  something tangible and removes "talking to a salesperson" friction.
+
+vertical: kitchen-remodeling
+sub_niche: full-remodel
+ticket_tier: high
+buyer_journey_phase: dreaming
+default_aspect: "9:16"
+default_model: veo3_1
+default_duration: 6
+default_quality: high
+
+target_persona:
+  age_range: "35-65"
+  income: "$120K+ HHI"
+  home_value: "$500K+"
+  trigger: "saved 30+ kitchen photos to Pinterest; spouse asks 'when?'"
+  primary_block: "decision paralysis — too many options, fear of mistakes"
+  decision_lag: "8.3 months planning"
+
+beats:
+  - id: 1
+    name: hook-pov-sketching
+    duration: 3
+    role: |
+      Lead with a designer's POV — hands on a sketchbook, sketching a
+      kitchen layout. Pencil on paper is a deliberate choice (more saves
+      than fancy CAD). The hook is curiosity: "Most homeowners pick the
+      wrong layout — here's why."
+    prompt_template: |
+      {style_anchor}. Tight overhead POV shot of designer's hands sketching
+      a kitchen layout in a leather sketchbook. Mechanical pencil drawing
+      the U-shape, eraser dust on the page, coffee cup just outside frame,
+      morning sun across the desk. Slow zoom on the page. Photorealistic.
+    caption: "Most homeowners pick the wrong kitchen layout."
+
+  - id: 2
+    name: problem-layout-mistake
+    duration: 5
+    role: |
+      Reveal the mistake — show two layouts side-by-side, one BAD (galley
+      with appliances on opposite walls = wasted steps) and one GOOD
+      (work-triangle compressed). This is teaching, not selling. Save-bait.
+    prompt_template: |
+      {style_anchor}. Split-screen 3D rendering — left side shows a galley
+      kitchen with stove and sink on opposite walls (bad layout), right
+      side shows the same space reorganized into a tight work-triangle
+      with island. Animated red dotted line on the left showing wasteful
+      walking path; green compact triangle on the right. Clean white
+      background, isometric 3D style, soft shadows. Photorealistic
+      architectural rendering.
+    caption: "Galley layouts cost 200+ steps a day."
+
+  - id: 3
+    name: reveal-3d-design
+    duration: 8
+    role: |
+      The HERO beat. 3D rendering animates from sketch → photoreal final
+      render. This is what they're really buying — confidence before
+      commitment. 8 seconds because the reveal needs time to land. Caption
+      explains: "We model your kitchen before you commit a dollar."
+    prompt_template: |
+      {style_anchor}. Time-lapse animation: pencil sketch on paper morphs
+      into a wireframe 3D model, then into a fully rendered photorealistic
+      kitchen. Camera slowly orbits the kitchen as it materializes.
+      {kitchen_aesthetic_ref}. End on a hero shot of the finished render
+      with golden hour light streaming in. Photorealistic, architectural-
+      visualization quality.
+    caption: "We model your kitchen before you commit a dollar."
+
+  - id: 4
+    name: proof-savings-quote
+    duration: 4
+    role: |
+      Quick testimonial-style beat. Real homeowner couple at their kitchen
+      island, smiling, with a quote overlay: "We saved $12K because of
+      ONE decision in the design consultation." Specifics > generalities.
+    prompt_template: |
+      {style_anchor}. Mid-shot of a 50-something homeowner couple in their
+      finished kitchen, leaning on the island, gentle smiles, soft window
+      light behind them. Both holding coffee mugs. Slight handheld feel.
+      Photorealistic, documentary-style portrait, warm lived-in tones.
+    caption: '"We saved $12K because of ONE design decision."'
+
+  - id: 5
+    name: cta-free-consult
+    duration: 3
+    role: |
+      Direct CTA. Free 3D design consultation. Gives them a reason to
+      engage NOW even though they're 6 months from buying.
+    prompt_template: |
+      {style_anchor}. Designer's tablet on a clean desk showing a 3D
+      kitchen rendering, designer's hand rotating it slowly. Branded
+      pencil and sketch beside it. Soft window light. Photorealistic.
+    caption: "Free 3D design consultation. Save this — you'll need it."
+
+audio:
+  mode: voiceover_plus_music
+  music_vibe: "thoughtful instrumental — piano + ambient pad, contemplative, calm"
+  music_file: music/contemplative-piano-pad.mp3
+  voiceover_required: false
+  caption_style:
+    font: "Inter Bold"
+    size: 76
+    color: "white"
+    stroke_color: "black"
+    stroke_width: 6
+    position: "center-bottom"
+    margin_bottom: 260
+  sfx_cues:
+    - beat: 1
+      cue: "soft pencil-on-paper scratch"
+    - beat: 3
+      cue: "light digital whoosh as render materializes; subtle UI ticks"
+    - beat: 4
+      cue: "soft mug-on-counter clink"
+
+post_production:
+  apply_polish: true
+  polish_layers:
+    - L1   # Boundary trim
+    - L2   # Whoosh — softer (-12dB) since this is contemplative tone
+    - L3   # -14 LUFS
+    - L4   # Motion-bridge optional — only on beat 2↔3 if feels flat
+
+compliance:
+  before_after_disclosure: not_applicable
+  contractor_license_overlay: required
+  homeowner_release_on_file: required        # for beat 4 testimonial
+  testimonial_substantiation: required       # "$12K saved" must be from real consultation
+  aigc_disclosure_applied: required
+  financing_apr_disclaimer: not_applicable
+
+distribution:
+  primary_platforms: ["instagram_reels", "tiktok", "pinterest", "facebook_feed"]
+  hook_variants_required: 4
+  optimization_target: "saves > likes (2026 algo signal for high-ticket)"
+  cpl_target_meta_form: "$50-90"            # Awareness ads have higher CPL but lower-cost retarget pool
+  cpl_target_meta_landing: "$120-200"
+  cpl_target_tiktok: "$30-55"
+
+style_anchors:
+  default_kitchen_aesthetic_ref: "modern transitional — soft white cabinets, oak floor, brass accents, marble island"
+  alternate_aesthetics:
+    - "minimalist modern — slab cabinets, integrated appliances, no upper cabinets"
+    - "warm contemporary — walnut veneer, matte black, calacatta marble"
+
+ab_queue:
+  - hook: "Most homeowners pick the wrong kitchen layout."
+    model: veo3_1
+    duration: 8
+    notes: "control — curiosity-led mistake hook"
+  - hook: "Your dream kitchen exists. We just need 30 minutes to find it."
+    model: veo3_1
+    duration: 6
+    notes: "aspirational + low-commitment hook"
+  - hook: "We model your kitchen in 3D before you sign anything."
+    model: kling3_0
+    duration: 6
+    notes: "feature-led variant"

@@ -1,0 +1,30 @@
+{
+  "render_id": "render-009",
+  "supersedes": "render-006",
+  "timestamp": "2026-05-09T18:45:00+00:00",
+  "prompt": "Slow cinematic push-in on a master cabinet maker's weathered hands hand-finishing a piece of oak with a cloth and oil. Warm workshop lighting, sawdust drifting in a sunbeam, shallow depth of field, photorealistic, gentle natural sound of cloth on grain.",
+  "model": "veo3_1",
+  "aspect_ratio": "9:16",
+  "duration": 6,
+  "quality": "high",
+  "image_path": null,
+  "soul_id": null,
+  "credits_charged": 16.5,
+  "credits_billed": 16.5,
+  "output_url": "https://d8j0ntlcm91z4.cloudfront.net/user_347RgSw1wJB2rhhdjYfuaKuV0iI/hf_20260509_184321_9969e0cd-812b-4c76-99b3-f0f6cd36fc55.mp4",
+  "job_id": null,
+  "local_path": "/Users/sezars/projects/agency-ai-system/projects/viral-video-creation/gallery/2026-05-09/render-009.mp4",
+  "rating": 5,
+  "notes": "[Claude rating 8/10 from single mid-clip frame, not motion review: HIGH quality graduation of render-006 (the cloth-on-oak winner). Hand wrinkle detail much finer, cloth-wood interaction clearly readable, depth-of-field tighter. The workshop fills the bokeh background instead of looking flat. This is also shippable.]",
+  "hook_archetype": "pattern-interrupt",
+  "visual_archetype": "reveal",
+  "self_thumbstop": 0.55,
+  "predicted_hold_15s": 0.7,
+  "vbench_axes": {
+    "subject_consistency": 5,
+    "motion_smoothness": 4,
+    "imaging_quality": 5,
+    "physics_plausibility": 4,
+    "creativity": 4
+  }
+}

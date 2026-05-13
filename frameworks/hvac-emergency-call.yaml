@@ -1,0 +1,269 @@
+framework: hvac-emergency-call
+version: "1.0"
+description: |
+  Persona A (Emergency Buyer) conversion ad. 0-72h decision window — whoever
+  answers the phone first wins. Pure availability + speed hook. NOT a membership
+  or replacement ad — this is the acquisition channel. 5 beats, 20s. Convert
+  emergency leads to membership within 72h of the repair visit or the LTV math
+  doesn't work (~41% of HVAC leads go uncontacted at the avg shop, AgentZap 2026).
+  Pair this framework with a fast call-handling operation BEFORE launching.
+
+vertical: hvac
+sub_niche: emergency-repair
+ticket_tier: mid
+buyer_journey_phase: converting
+default_aspect: "9:16"
+default_model: veo3_1
+default_duration: 4
+default_quality: high
+
+target_persona:
+  primary:
+    age_range: "28-65"
+    description: "Homeowner mid-crisis — AC dead in July heat wave or furnace out at 11pm in January"
+    trigger: "Total system failure during peak season. Kids, pets, elderly family affected."
+    primary_block: "fear of long wait time + fear of being overcharged under duress"
+    decision_speed: "2-72 hours, often sub-4 hours"
+    price_sensitivity: "Low — pays premium for same-day availability without negotiating"
+
+beats:
+  - id: 1
+    name: hook-crisis-moment
+    duration: 3
+    role: |
+      Pattern interrupt. Lead with CITY + TEMP + FAILURE — make the viewer
+      feel the problem in their body before any product mention. No "Hey guys."
+      No company name. The first frame is the crisis. Bold on-screen text
+      reinforces the spoken hook. Cut is immediate — no buildup, no logo.
+    prompt_template: |
+      Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal
+      documentary feel. Vertical 9:16 framing. Warm natural light during day,
+      tungsten work-light for interior B-roll. Conversational, no "Hey guys" openers.
+      Interior shot of a living room at 4pm on a blazing summer afternoon. Sunlight
+      slanting hard through blinds, casting hot yellow bars across a hardwood floor.
+      A wall thermostat reads 84°F and climbing. A ceiling fan spins uselessly above
+      a dog panting on the tile near the front door. Camera pushes in slowly on the
+      thermostat display — no people in frame yet, just the evidence of a broken
+      system. Oppressive ambient heat feel: slightly overexposed windows, wilted
+      houseplant in background. Photorealistic, documentary, uncomfortable warmth.
+    caption: "It's 96° in {city}. Your AC just died. Now what?"
+    onscreen_text: "96° · AC DOWN"
+
+  - id: 2
+    name: agitate-the-wait
+    duration: 4
+    role: |
+      Agitate the secondary pain: every other company books 4 days out.
+      Show a phone screen with a competitor chatbot response. Then cut to
+      the human cost — kid with a cold water bottle, fan failing to help,
+      dog panting. Let the visual do the emotional work. No narration needed
+      here — the caption and image carry the beat.
+    prompt_template: |
+      Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal
+      documentary feel. Vertical 9:16 framing. Warm natural light during day,
+      tungsten work-light for interior B-roll. Conversational, no "Hey guys" openers.
+      Close-up of a smartphone screen showing a generic HVAC company booking
+      interface: a chat bubble reads "Next available appointment: Thursday
+      (4 days away)" — thumb frozen mid-scroll, slight tension in the hand.
+      Hard cut to a young child (age 5-6) sitting on a kitchen floor, pressing
+      a cold water bottle against their forehead, eyes closed. Then cut to a
+      small plastic oscillating fan in the corner of a sweltering bedroom,
+      curtains limp and unmoving. Tungsten interior light, hazy and oppressive.
+      Documentary handheld feel, shallow DOF on the child. Photorealistic.
+    caption: "Most companies will book you in 4 days."
+    onscreen_text: "Next available: Thursday 😤"
+
+  - id: 3
+    name: proof-speed-arrival
+    duration: 5
+    role: |
+      The speed proof. Branded truck pulling into a residential driveway.
+      On-screen "17 minutes to your zip" animates over the truck. Tech
+      steps out calm and professional. This is the contrast frame: their
+      chaos vs. your calm competence. License # visible on screen.
+    prompt_template: |
+      Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal
+      documentary feel. Vertical 9:16 framing. Warm natural light during day,
+      tungsten work-light for interior B-roll. Conversational, no "Hey guys" openers.
+      Exterior shot: a clean white service van with subtle magnetic door branding
+      pulls into a quiet suburban residential driveway at midday, summer sun
+      casting hard shadows on the concrete. Slow-motion as the driver's door
+      swings open and a uniformed HVAC technician (30s, calm demeanor, branded
+      company polo, cap, work boots) steps out carrying a professional diagnostics
+      case. Camera tracks low from the front tire to the tech's boots hitting the
+      driveway — measured, unhurried confidence. Motion graphic overlay: large
+      bold white text "17 MIN TO YOUR ZIP" fades in over the lower third.
+      Beneath that in smaller clean type: the contractor license number.
+      Photorealistic, documentary tracking shot.
+    caption: "We're 17 minutes from your zip code."
+    onscreen_text: "17 MIN TO YOUR ZIP · Lic. {license_number}"
+
+  - id: 4
+    name: demo-fix-relief
+    duration: 5
+    role: |
+      Fast repair sequence — three tight cuts. Tech diagnoses the problem,
+      hands work the unit, then the system kicks on. Condensate forms,
+      compressor hums. Then the family registers the relief: cool air finally
+      reaching them. This is the emotional payoff before the CTA. Keep it
+      fast — max 5 seconds, three shots.
+    prompt_template: |
+      Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal
+      documentary feel. Vertical 9:16 framing. Warm natural light during day,
+      tungsten work-light for interior B-roll. Conversational, no "Hey guys" openers.
+      Fast three-cut montage: Shot 1 — HVAC tech's gloved hands connecting a
+      multimeter probes to an AC capacitor inside an outdoor condenser unit,
+      sunlight baking the aluminum housing; Shot 2 — close-up of the condenser
+      fan blade beginning to spin up from rest, refrigerant copper line trembling
+      as the compressor kicks on, cold condensate pearling on the suction line;
+      Shot 3 — interior, a woman (early 30s) standing in her kitchen, eyes closed,
+      tilting her face up toward a ceiling vent, a strand of hair lifting gently
+      as cool air returns. Warm-to-cool color temperature shift on shot 3.
+      Each shot 1.5 seconds. Photorealistic, naturalistic.
+    caption: "System back on. Same day."
+    onscreen_text: "FIXED · SAME DAY"
+
+  - id: 5
+    name: cta-call-now
+    duration: 3
+    role: |
+      Direct call CTA. No form, no landing page — tap to call. This persona
+      does not fill out forms under stress. Show the phone number large, the
+      license number small. "We answer" is the entire value proposition.
+      End on the truck or tech — NOT a stock graphic or logo card.
+    prompt_template: |
+      Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal
+      documentary feel. Vertical 9:16 framing. Warm natural light during day,
+      tungsten work-light for interior B-roll. Conversational, no "Hey guys" openers.
+      HVAC technician leaning casually against the service van in the driveway,
+      arms crossed, relaxed confident posture, branded polo, afternoon sunlight
+      on their face. One half of the vertical frame is the technician; the other
+      half is a clean dark panel with large white typographic CTA: bold phone
+      number on top line, "We answer 24/7" directly below in slightly smaller
+      weight, contractor license number in small clean type at the bottom.
+      Brand-accent-color horizontal rule separating the two zones. Motion graphic
+      fades in over the live-action. Photorealistic hybrid.
+    caption: "Tap to call — same-day dispatch available."
+    onscreen_text: "{phone_number} · Lic. {license_number} · 24/7"
+
+default_style_anchor: |
+  Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal
+  documentary feel. Vertical 9:16 framing. Warm natural light during day,
+  tungsten work-light for interior B-roll. Conversational, no "Hey guys" openers.
+
+audio:
+  mode: voiceover_required
+  voiceover_required: true
+  voiceover_script: |
+    Beat 1: "It's 96 degrees in {city}. Your AC just died. Now what?"
+    Beat 2: "Most companies will book you in 4 days."
+    Beat 3: "We're 17 minutes from your zip code. We answer."
+    Beat 4: "System back on. Same day."
+    Beat 5: "Tap to call — same-day dispatch available."
+  music_vibe: "minimal tension underlay — low drone resolving to warmth as system kicks on; NOT dramatic movie-trailer"
+  music_file: music/tension-resolve-minimal.mp3
+  caption_style:
+    font: "Inter Bold"
+    size: 78
+    color: "white"
+    stroke_color: "black"
+    stroke_width: 7
+    position: "center-bottom"
+    margin_bottom: 260
+  sfx_cues:
+    - beat: 1
+      cue: "oppressive summer ambient — cicadas, muffled dead-AC silence"
+    - beat: 2
+      cue: "notification ping on phone screen; soft exhale of frustration"
+    - beat: 3
+      cue: "van door opens — solid metal thunk; boots on concrete"
+    - beat: 4
+      cue: "AC compressor kicks on — deep mechanical hum + cool air whoosh"
+    - beat: 5
+      cue: "clean typographic reveal whoosh — no dramatic sting"
+
+post_production:
+  apply_polish: true
+  polish_layers:
+    - L1
+    - L2   # Whoosh on every cut — urgency pace
+    - L3   # -14 LUFS
+
+compliance:
+  ai_disclosure_required: true
+  fact_check_required: true        # "17 minutes" must be a verifiable avg dispatch time — confirm per client before launch
+  state_license_overlay: required  # License number in caption + on-screen burn-in ALWAYS; CA/TX/LA first-offense civil penalties $100-1,000
+  business_name_match: required    # Advertised business name must exactly match licensed entity name on all screens
+  scope_in_advertised_class: required  # Verify all advertised services are within client's licensed HVAC scope
+  no_false_scarcity: required      # Don't claim "last slot" or "limited techs" unless operationally true
+  aigc_disclosure_applied: required
+  phone_number_active: required    # Verify phone routes to live answer before launch — NOT voicemail
+  CRITICAL_NOTE: |
+    This ad drives direct calls. If client cannot answer within 30s, pause
+    the ad — ~41% of HVAC leads go uncontacted at the avg shop (AgentZap 2026).
+    Require live-answer or professional answering service BEFORE launch.
+    Response-time claim must be verified from dispatch software data.
+    False speed claims = ad account risk + consumer-protection liability.
+
+distribution:
+  primary_platforms: ["google_lsa", "meta_lead_form", "instagram_reels", "tiktok", "facebook_feed"]
+  seasonal_windows:
+    - Q1: "furnace-out variant — swap city temp/visual to winter framing (58°F thermostat, frost windows)"
+    - Q3: "AC-dead variant — primary summer deploy"
+    - Q4: "furnace + first-cold-front variant"
+  hook_variants_required: 4
+  cpl_target_meta_form: "$35-90"
+  cpl_target_google_lsa: "$25-75"
+  optimization_target: "calls → same-day bookings"
+  notes: |
+    Emergency persona does not fill forms. Click-to-call only on Meta for this
+    framework. Monitor call-answer rate weekly — if below 70%, pause and fix
+    call handling before resuming. Retarget all emergency leads with
+    hvac-maintenance-contract.yaml within 48-72h of repair visit.
+
+example_instantiations:
+  - name: "Phoenix AC Emergency — Q3"
+    variables:
+      city: "Phoenix"
+      phone_number: "(602) 555-0148"
+      license_number: "ROC-292187"
+      response_time: "17 minutes"
+    beat_1_caption: "It's 96° in Phoenix. Your AC just died. Now what?"
+    beat_3_onscreen: "17 MIN TO YOUR ZIP · Lic. ROC-292187"
+    beat_5_onscreen: "(602) 555-0148 · Lic. ROC-292187 · 24/7"
+    seasonal_note: "Q3 July-August primary; swap morning variant to sunrise pool scene"
+
+  - name: "Chicago Furnace Emergency — Q1"
+    variables:
+      city: "Chicago"
+      phone_number: "(773) 555-0219"
+      license_number: "IL-055-XXXXXX"
+      response_time: "22 minutes"
+    beat_1_caption: "It's 11pm in Chicago. Your furnace just went out. Now what?"
+    beat_1_prompt_override: |
+      Replace oppressive summer heat with dark winter interior: moonlight through
+      frost-edged windows, thermostat reading 52°F and falling, a child in heavy
+      wool socks curled on a cold hardwood floor. Same camera work, same tension.
+    beat_3_onscreen: "ON OUR WAY · Lic. IL-055-XXXXXX"
+    beat_5_onscreen: "(773) 555-0219 · Lic. IL-055-XXXXXX · 24/7"
+    seasonal_note: "Q1 January primary; furnace-out-at-11pm hook; swap all AC visuals to winter"
+
+  - name: "Dallas AC Emergency — Q3"
+    variables:
+      city: "Dallas"
+      phone_number: "(469) 555-0334"
+      license_number: "TACLA-XXXXXX"
+      response_time: "19 minutes"
+    beat_1_caption: "It's 99° in Dallas. Your AC just died. Now what?"
+    beat_3_onscreen: "19 MIN TO YOUR ZIP · Lic. TACLA-XXXXXX"
+    beat_5_onscreen: "(469) 555-0334 · Lic. TACLA-XXXXXX · 24/7"
+    seasonal_note: "Texas requires TACL license displayed on all ads — no exceptions (TDLR enforcement)"
+
+notes_for_render:
+  - "Beat 1 temperature and city are template variables — always substitute real client market data"
+  - "Beat 3 '17 minutes' is a placeholder — confirm actual avg dispatch time from client's field-service software"
+  - "Furnace Q1 variant: swap beat 1 to dark winter interior (52-58°F thermostat, frost windows, wool socks); swap beat 4 to heat kicking on (vent warmth, family wrapping in blanket)"
+  - "Beat 5 CTA must link to click-to-call button — do NOT route to a landing page for this persona"
+  - "License number must appear in both caption overlay AND on-screen burn-in — critical for CA/TX/LA"
+  - "A/B hook test: 'Furnace out at 11pm. We're already in your driveway.' on kling3_0 6s as render #2"
+  - "Retarget all emergency leads immediately with hvac-maintenance-contract.yaml — this is the LTV lever"

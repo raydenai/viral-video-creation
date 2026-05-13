@@ -1,0 +1,32 @@
+{
+  "render_id": "render-003",
+  "batch_id": "cabinet-tx",
+  "batch_index": 3,
+  "batch_total": 5,
+  "story_id": "story-001-cabinet-transformation",
+  "framework": "transformation",
+  "beat_name": "struggle",
+  "timestamp": "2026-05-09T05:01:08+00:00",
+  "prompt": "Cinematic 35mm, naturalistic film grain, shallow depth of field, photoreal documentary feel. Vertical 9:16 framing.\nMacro close-up of weathered hands gripping a hand plane on rough oak, sawdust scattering, pushing through resistance, knuckles tense. Warm tungsten work light, deep shadows, sweat on skin. The wood is fighting back. Determined, focused energy.",
+  "model": "veo3_1",
+  "aspect_ratio": "9:16",
+  "duration": 6,
+  "quality": "basic",
+  "credits_charged": 16.5,
+  "credits_balance_after": null,
+  "output_url": "https://d8j0ntlcm91z4.cloudfront.net/user_347RgSw1wJB2rhhdjYfuaKuV0iI/hf_20260509_120108_a3ee734e-5047-448e-bf39-383b4df098f8.mp4",
+  "job_id": null,
+  "local_path": "/Users/sezars/projects/agency-ai-system/projects/viral-video-creation/gallery/2026-05-09/render-003.mp4",
+  "rating": 3,
+  "notes": "Beat 3/5 of cabinet-transformation pilot story (scene-driven, no character ref). [Claude rating 6/10 from single mid-clip frame, not motion review: solid macro, warm tungsten lighting works, hand grip on the plane looks slightly awkward, sawdust motion is reasonable]",
+  "visual_archetype": "stakes",
+  "self_thumbstop": 0.3,
+  "predicted_hold_15s": 0.55,
+  "vbench_axes": {
+    "subject_consistency": 4,
+    "motion_smoothness": 4,
+    "imaging_quality": 4,
+    "physics_plausibility": 3,
+    "creativity": 3
+  }
+}

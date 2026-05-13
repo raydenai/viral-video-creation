@@ -1,0 +1,174 @@
+framework: kitchen-refacing-fast
+description: |
+  Cabinet refacing speed-flex. 5 beats, 20s. Refacing is a separate sub-niche
+  from full remodel — $20K median ticket vs $55K-$75K, 1-5 day install vs
+  6-12 weeks. The buyer here has a specific block: "I can't be without my
+  kitchen for months." Compressed-time format (Day 1 → Day 3) directly
+  attacks that objection. Refacing is 27% of the homeowner segment and is
+  CURRENTLY UNDERSERVED by ad creative — white space lane.
+
+vertical: kitchen-remodeling
+sub_niche: cabinet-refacing
+ticket_tier: mid
+buyer_journey_phase: converting
+default_aspect: "9:16"
+default_model: veo3_1
+default_duration: 6
+default_quality: high
+
+target_persona:
+  age_range: "40-65"
+  income: "$80K-$150K HHI"
+  home_value: "$300K-$700K"
+  trigger: "cabinets dated/dinged but layout still works; kitchen-out-of-commission anxiety"
+  primary_block: "time — fear of weeks without a working kitchen"
+  decision_lag: "3-6 weeks (faster than full remodel — less to research)"
+
+beats:
+  - id: 1
+    name: hook-speed-claim
+    duration: 3
+    role: |
+      Lead with the speed claim that defines the sub-niche. Caption must
+      include the time and the savings — the two metrics that matter.
+      Visual: a smiling homeowner standing in a finished kitchen. Hard
+      cut into Beat 2 = "wait, but it was THIS yesterday".
+    prompt_template: |
+      {style_anchor}. Confident homeowner standing in finished kitchen,
+      hand resting on quartz countertop, soft smile, golden hour window
+      light. {kitchen_aesthetic_ref}. Slow push-in on their face. Caption
+      bar at the top of frame. Photorealistic, magazine-style portrait.
+    caption: "Refaced this kitchen in 3 days. No demo. Half the cost."
+
+  - id: 2
+    name: day-1-boxes-intact
+    duration: 5
+    role: |
+      Day 1 reveal — cabinet BOXES are still in place, only doors and
+      drawer fronts removed. This is THE refacing sales point: no demo,
+      no displaced kitchen. Time stamp visible on screen: "DAY 1 · 9:42 AM".
+      Worker in safety vest carrying old doors out of frame.
+    prompt_template: |
+      {style_anchor}. Mid-renovation kitchen — cabinet BOXES still intact
+      (cream-colored interior visible), all doors and drawer fronts
+      removed. Worker in branded polo carrying stack of old oak doors out
+      of frame. Camera dollies across the empty cabinet faces. Time stamp
+      overlay top-left "DAY 1 · 9:42 AM". Photorealistic, working-day
+      light, slight haze of dust.
+    caption: "Day 1: doors come off. Boxes stay."
+
+  - id: 3
+    name: day-2-new-doors-on
+    duration: 5
+    role: |
+      Day 2 — new shaker doors are going on. Hands holding a level, drill
+      torquing soft-close hinges. Tight macro shots of craftsmanship sells
+      the "real cabinetry, just refaced, not cheap stick-on." Time stamp
+      "DAY 2 · 2:15 PM".
+    prompt_template: |
+      {style_anchor}. Tight macro of installer's hands fitting a new white
+      shaker cabinet door onto an existing box, soft-close hinge clicking
+      into place, level being checked, drill driving the screw. Multiple
+      quick angles on one action — door rising into frame, hinge closing,
+      drill spinning. Time stamp overlay "DAY 2 · 2:15 PM".
+      Photorealistic, workshop-warm light, sawdust drift.
+    caption: "Day 2: new shaker doors. Soft-close hinges."
+
+  - id: 4
+    name: day-3-hosting-dinner
+    duration: 4
+    role: |
+      Day 3 / Day 5 — finished. Family hosting dinner in the refaced
+      kitchen. The proof shot: kitchen looks like a $50K remodel for
+      $20K, and the family is back to normal life by the weekend.
+      THIS BEAT MUST FEEL LIVED-IN, not staged.
+    prompt_template: |
+      {style_anchor}. Finished kitchen at evening — family hosting friends
+      around the island, wine glasses, candles, laughter (soft focus
+      figures). Camera tilts up from the new shaker cabinets to the warm
+      pendant lights overhead. Time stamp overlay "DAY 5 · 7:30 PM".
+      Photorealistic, lived-in warm tone, golden-hour-into-evening light.
+    caption: "Day 5: dinner with friends. Kitchen never closed."
+
+  - id: 5
+    name: cta-free-consult
+    duration: 3
+    role: |
+      CTA — free in-home consultation. For refacing, the consultation is
+      a measurement visit, not a 3D render. Different from full-remodel CTA.
+    prompt_template: |
+      {style_anchor}. Branded service-truck pulling up to a suburban home,
+      contractor with measuring tape in hand walking up the front
+      walkway. Soft golden afternoon light, friendly pace. End on the
+      contractor smiling at the homeowner at the door. Photorealistic.
+    caption: "Free in-home consultation. Comment 'REFACE'."
+
+audio:
+  mode: voiceover_plus_music
+  music_vibe: "upbeat acoustic — guitar + light percussion, optimistic, energetic"
+  music_file: music/upbeat-acoustic-progress.mp3
+  voiceover_required: false
+  caption_style:
+    font: "Inter Bold"
+    size: 78
+    color: "white"
+    stroke_color: "black"
+    stroke_width: 6
+    position: "center-bottom"
+    margin_bottom: 260
+  sfx_cues:
+    - beat: 2
+      cue: "subtle drill-whir + door-knocking-on-table thud"
+    - beat: 3
+      cue: "soft-close hinge click → drill driving → click of level"
+    - beat: 4
+      cue: "wine pour + warm dinner-party murmur"
+    - beat: 5
+      cue: "gentle door-knock at the very end"
+
+post_production:
+  apply_polish: true
+  polish_layers:
+    - L1   # Boundary trim
+    - L2   # Whoosh on every cut (this story has a lot of pace)
+    - L3   # -14 LUFS
+    - L4   # Motion-bridge on beat 1↔2 (the "wait, but it was different yesterday" reveal)
+
+compliance:
+  before_after_disclosure: required
+  contractor_license_overlay: required
+  homeowner_release_on_file: required
+  aigc_disclosure_applied: required
+  financing_apr_disclaimer: not_applicable
+  speed_claim_substantiation: required        # If "3 days" claim, must be true on file for that project
+
+distribution:
+  primary_platforms: ["tiktok", "instagram_reels", "facebook_feed"]
+  hook_variants_required: 5
+  cpl_target_meta_form: "$35-65"             # Refacing buyer is faster-converting
+  cpl_target_meta_landing: "$80-140"
+  cpl_target_tiktok: "$25-45"
+
+style_anchors:
+  default_kitchen_aesthetic_ref: "warm transitional kitchen, white shaker doors on cream cabinet boxes, brushed nickel hardware, quartz countertops"
+  alternate_aesthetics:
+    - "modern farmhouse refacing — sage green shaker doors, black hardware"
+    - "contemporary refacing — slab doors in walnut veneer, brushed brass"
+
+ab_queue:
+  - hook: "Refaced this kitchen in 3 days. No demo. Half the cost."
+    model: veo3_1
+    duration: 8
+    notes: "control — speed + price + ease in one line"
+  - hook: "Most homeowners don't know cabinet refacing exists."
+    model: veo3_1
+    duration: 6
+    notes: "awareness hook — hits the 27% underserved segment"
+  - hook: "We didn't tear the kitchen apart. We made it new in 3 days."
+    model: kling3_0
+    duration: 6
+    notes: "narrative hook variant; tests storytelling vs claim"
+  - hook: "$50K kitchen look. $20K refacing budget. Here's the math."
+    model: veo3_1
+    duration: 8
+    notes: "money-led hook"
