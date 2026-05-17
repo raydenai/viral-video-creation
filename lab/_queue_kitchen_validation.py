@@ -234,6 +234,19 @@ def run_render(spec: dict) -> dict:
 
 
 def main() -> int:
+    # Safety guard: this script spends real Higgsfield credits the moment it runs.
+    # Require an explicit --go flag so accidental invocation (or --help probing)
+    # can't burn credits.
+    if "--go" not in sys.argv:
+        print(
+            f"This queue will fire {len(QUEUE)} Higgsfield renders "
+            f"(~{len(QUEUE) * 17} credits expected at ~17 cr/render for veo3_1 basic 6s).\n"
+            "Re-run with --go to actually spend credits:\n"
+            f"  ./venv/bin/python lab/{Path(__file__).name} --go",
+            file=sys.stderr,
+        )
+        return 2
+
     log(f"▶▶▶ KITCHEN VALIDATION QUEUE — {len(QUEUE)} renders")
     log(f"     log: {LOG_FILE}")
     results: list[dict] = []
