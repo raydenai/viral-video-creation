@@ -1,0 +1,54 @@
+framework: pov-challenge
+description: POV challenge → stakes → attempt → pressure test → result. 5-beat. 30s total.
+default_aspect: "9:16"
+default_model: veo3_1
+default_duration: 6
+default_quality: basic
+beats:
+  - id: 1
+    name: challenge
+    duration: 5
+    role: "Put the viewer inside a high-stakes choice immediately. Visual: first-person setup with a clear task and an impossible-sounding constraint."
+    prompt_template: |
+      {style_anchor}. First-person POV entering {challenge_location}, hands visible reaching toward {challenge_subject}. Immediate sense of participation, dramatic practical light, one clear obstacle in frame. Fast but stable forward movement, room for a top caption.
+    caption: "POV: you have to {challenge_text}"
+  - id: 2
+    name: stakes
+    duration: 6
+    role: "Show what makes the challenge hard. Visual: timer, limitation, consequence, or expert warning that raises pressure."
+    prompt_template: |
+      {style_anchor}. POV close-up of {stakes_subject} revealing the constraint: a timer, difficult measurement, tight space, or visible consequence. {character_ref} reacts just at frame edge. Sharper shadows, quick rack focus, escalating tension.
+    caption: "And you only get {stakes_text}."
+  - id: 3
+    name: attempt
+    duration: 7
+    role: "Make the first attempt feel active and imperfect. Visual: hands, tools, motion, and one near-miss that earns attention."
+    prompt_template: |
+      {style_anchor}. Dynamic first-person POV of hands attempting {attempt_action} with {tool_or_object}. Real tactile movement, slight controlled camera shake, detailed materials, a close call that keeps the outcome uncertain.
+    caption: "First move: {attempt_text}"
+  - id: 4
+    name: pressure-test
+    duration: 6
+    role: "Test the attempt at the moment of maximum doubt. Visual: pause, check, reveal, or obstacle that forces a decision."
+    prompt_template: |
+      {style_anchor}. POV holds on {test_subject} as the result is checked. A beat of silence before the key visual confirmation. {character_ref} enters frame to make the final adjustment. Focused light, tight composition, suspenseful stillness.
+    caption: "Would this pass?"
+  - id: 5
+    name: result
+    duration: 6
+    role: "Deliver the visual payoff and invite the viewer to answer or try it. Visual: satisfying resolution from the same POV, then a clear CTA."
+    prompt_template: |
+      {style_anchor}. First-person POV pulls back to reveal {result_subject} completed successfully in {challenge_location}. {character_ref} gives a quick approving gesture into frame. Bright resolved light, confident finish, clear space for bottom CTA text.
+    caption: "Could you do it? {result_text}"
+audio:
+  mode: subtitles_plus_music
+  music_vibe: "urgent percussive pulse, rising tension, satisfying final hit — no lyrics"
+  music_file: music/pov-challenge-percussive-pulse.mp3
+  caption_style:
+    font: "Helvetica Bold"
+    size: 72
+    color: "white"
+    stroke_color: "black"
+    stroke_width: 6
+    position: "center-top"
+    margin_top: 200

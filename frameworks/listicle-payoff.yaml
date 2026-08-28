@@ -1,0 +1,54 @@
+framework: listicle-payoff
+description: Promise → item one → item two → item three → final payoff. 5-beat. 30s total.
+default_aspect: "9:16"
+default_model: veo3_1
+default_duration: 6
+default_quality: basic
+beats:
+  - id: 1
+    name: promise
+    duration: 5
+    role: "Promise a short, useful list and tease the strongest payoff. Visual: all three items implied, but the final reveal stays obscured."
+    prompt_template: |
+      {style_anchor}. High-energy overhead or hero shot of {list_subject} with three distinct elements arranged in frame, the most valuable result partially hidden or out of focus. Bold clean composition, quick visual scan, space for a top list caption.
+    caption: "3 things to know before {promise_text}"
+  - id: 2
+    name: item-one
+    duration: 6
+    role: "Lead with a fast, practical item. Visual: one clear action or detail that viewers can understand without explanation."
+    prompt_template: |
+      {style_anchor}. Tight, satisfying close-up of {item_one_subject} as {character_ref} demonstrates {item_one_action}. Clean directional light, clear before-and-after detail, energetic hand movement. Keep the frame simple and instantly readable.
+    caption: "1. {item_one_text}"
+  - id: 3
+    name: item-two
+    duration: 6
+    role: "Add a surprising second item that raises the value. Visual: change angle, texture, or location to reset attention."
+    prompt_template: |
+      {style_anchor}. Medium shot of {item_two_subject} in {location}, with {character_ref} revealing {item_two_action}. Shift to a new visual texture or angle from item one. Crisp realistic detail, confident demonstration, space for a numbered caption.
+    caption: "2. {item_two_text}"
+  - id: 4
+    name: item-three
+    duration: 6
+    role: "Make the final list item feel essential and point toward the ending. Visual: the highest-stakes problem or most useful decision."
+    prompt_template: |
+      {style_anchor}. Dramatic close-up of {item_three_subject} at the critical moment. {character_ref} pauses before showing {item_three_action}, creating a small reveal. Strong contrast, deliberate framing, visually distinct from earlier items.
+    caption: "3. {item_three_text}"
+  - id: 5
+    name: final-payoff
+    duration: 7
+    role: "Resolve the tease with the complete result, rule, or reward. Visual: all elements come together in one satisfying finished frame plus CTA."
+    prompt_template: |
+      {style_anchor}. Wide hero shot of {payoff_subject} completed in {location}, showing the outcome of all three list items working together. {character_ref} stands confidently beside the result, natural polished light, clean lower-third space for an end-card.
+    caption: "The payoff: {payoff_text}"
+audio:
+  mode: subtitles_plus_music
+  music_vibe: "snappy upbeat rhythm, quick transitions, satisfying warm payoff — no lyrics"
+  music_file: music/listicle-snappy-payoff.mp3
+  caption_style:
+    font: "Helvetica Bold"
+    size: 72
+    color: "white"
+    stroke_color: "black"
+    stroke_width: 6
+    position: "center-bottom"
+    margin_bottom: 240

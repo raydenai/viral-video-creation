@@ -1,0 +1,54 @@
+framework: myth-bust
+description: Bold myth → familiar mistake → evidence → correction → confident takeaway. 5-beat. 30s total.
+default_aspect: "9:16"
+default_model: veo3_1
+default_duration: 6
+default_quality: basic
+beats:
+  - id: 1
+    name: myth
+    duration: 5
+    role: "State the popular belief fast. Visual: confident claim on screen, then an immediate visual contradiction. Make the misconception feel familiar, not foolish."
+    prompt_template: |
+      {style_anchor}. Visually clear hero shot of {myth_subject} presented as the assumed right answer, bold on-screen question space at top. {character_ref} gives a skeptical side glance beside it. Crisp contrast, immediate tension, slight push-in.
+    caption: "Everyone says {myth_text}"
+  - id: 2
+    name: common-mistake
+    duration: 6
+    role: "Show what following the myth looks like in real life. Visual: a believable mistake or frustrating result, not a lecture."
+    prompt_template: |
+      {style_anchor}. Tight, practical shot of {common_mistake} going wrong in {location}. {character_ref}'s hands pause mid-action as the issue becomes obvious. Natural work light, uncomfortable composition, tactile detail.
+    caption: "That belief causes this."
+  - id: 3
+    name: evidence
+    duration: 7
+    role: "Reveal the proof. Visual: one simple comparison, tool, test, or detail that makes the truth undeniable at a glance."
+    prompt_template: |
+      {style_anchor}. Clean close-up comparison of {evidence_subject}, showing the critical difference with one side clearly better than the other. {character_ref} points to the decisive detail. Bright focused light, precise framing, room for a short proof caption.
+    caption: "Here is what actually matters."
+  - id: 4
+    name: correction
+    duration: 6
+    role: "Replace the myth with the right move. Visual: the expert demonstrates a simple, confident correction step."
+    prompt_template: |
+      {style_anchor}. {character_ref} demonstrates {correct_action} in {location}, calm and assured. Medium angle that clearly shows hands, tool, and result together. Warmer light, smooth deliberate movement, practical expertise.
+    caption: "Do this instead."
+  - id: 5
+    name: takeaway
+    duration: 6
+    role: "Land the memorable rule. Visual: finished result plus a camera-direct final line or CTA."
+    prompt_template: |
+      {style_anchor}. Hero shot of {corrected_result} in {location}, clean and satisfying. {character_ref} faces camera with a knowing nod, confident posture, and room for end-card text at the bottom. Polished natural light, steady framing.
+    caption: "The truth: {takeaway_text}"
+audio:
+  mode: subtitles_plus_music
+  music_vibe: "curious opening, crisp reveal, confident upbeat finish — no lyrics"
+  music_file: music/myth-bust-confident-reveal.mp3
+  caption_style:
+    font: "Helvetica Bold"
+    size: 72
+    color: "white"
+    stroke_color: "black"
+    stroke_width: 6
+    position: "center-bottom"
+    margin_bottom: 240
