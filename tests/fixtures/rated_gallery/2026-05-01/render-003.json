@@ -1,0 +1,26 @@
+{
+  "render_id": "render-003",
+  "timestamp": "2026-05-01T12:00:00+00:00",
+  "prompt": "A calm final kitchen walkthrough",
+  "model": "seedance_2_0",
+  "aspect_ratio": "16:9",
+  "duration": 5,
+  "quality": "standard",
+  "credits_charged": 15,
+  "rating": 4,
+  "notes": "Use as a control",
+  "hook_archetype": "visual-surprise",
+  "visual_archetype": "visual-surprise",
+  "self_thumbstop": 0.31,
+  "predicted_hold_15s": 0.61,
+  "vbench_axes": {
+    "subject_consistency": 4,
+    "motion_smoothness": 4,
+    "imaging_quality": 4,
+    "physics_plausibility": 4,
+    "creativity": 4
+  },
+  "intended_use": "organic",
+  "micro_hook_count": 1,
+  "output_url": "https://example.invalid/render-003.mp4"
+}

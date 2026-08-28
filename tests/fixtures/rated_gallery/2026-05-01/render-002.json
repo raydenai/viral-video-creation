@@ -1,0 +1,27 @@
+{
+  "render_id": "render-002",
+  "timestamp": "2026-05-01T11:00:00+00:00",
+  "prompt": "POV: the cabinet reveal changes everything",
+  "model": "kling3_0",
+  "aspect_ratio": "9:16",
+  "duration": 4,
+  "quality": "basic",
+  "credits_charged": 10,
+  "rating": 3,
+  "notes": "Weak motion",
+  "compare_id": "cmp-alpha",
+  "hook_archetype": "curiosity-gap",
+  "visual_archetype": "reveal",
+  "self_thumbstop": 0.22,
+  "predicted_hold_15s": 0.48,
+  "vbench_axes": {
+    "subject_consistency": 3,
+    "motion_smoothness": 2,
+    "imaging_quality": 3,
+    "physics_plausibility": 3,
+    "creativity": 3
+  },
+  "intended_use": "organic",
+  "micro_hook_count": 0,
+  "output_url": "https://example.invalid/render-002.mp4"
+}
