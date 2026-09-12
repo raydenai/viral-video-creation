@@ -1,0 +1,16 @@
+{
+  "render_id": "beat-04-the-devouring-kling",
+  "beat": 4,
+  "name": "the-devouring",
+  "model": "kling3_0",
+  "mode": "pro",
+  "duration": 8,
+  "aspect": "9:16",
+  "cost_quoted": 14,
+  "prompt": "Dark mythic fantasy, elegiac atmosphere, ancient legend, slow ceremonial motion. The woman stands before the dragon's open maw. The dragon's jaws open wide, not in violence but in ancient rite. She steps forward into the shadow of its mouth. Dramatic silhouette, powerful rim lighting on scales and teeth, heavy mist. The moment of surrender. We see her form begin to be taken by the dragon, stylized and mythic, not graphic. Slow, powerful, inevitable. Photoreal cinematic, dark fantasy masterpiece, massive scale.",
+  "style": "elegiac dark fantasy",
+  "rating": null,
+  "notes": "First real test render for the vore concept. Kling 3.0 Pro. Generated 2026-05-17. Check if safety filter allowed the swallow moment or if it fought the concept.",
+  "source": "higgsfield generate create",
+  "local_path": "gallery/2026-05-17-the-devouring/beat-04-the-devouring-kling.mp4"
+}

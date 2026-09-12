@@ -1,0 +1,65 @@
+slug: pelican-snack-remake
+framework: custom-vore-remake
+created: 2026-05-17
+intended_use: artistic-vore
+aspect: "16:9"
+total_duration: 50
+
+# Pelican Snack Remake — Bikini Version v1 (4-Shot Strategy)
+# Research-driven approach:
+# - Strong sunbathing contrast (vulnerable relaxed start)
+# - Slow deliberate swallowing
+# - Heavy emphasis on internal "inside the beak" POV (the strongest element from the reference)
+# - Sexy but overwhelmed female character in tiny wet bikini
+# - Fewer, longer takes (10-14s) to let Seedance / Kling carry motion
+# - Image reference driven for character + predator consistency
+
+style_anchor: "Photorealistic cinematic, bright tropical daylight, shallow depth of field, ultra detailed skin and wet fabric, glistening water droplets, natural beach lighting, filmic color grade."
+
+beats:
+  - id: 1
+    name: sunbathing-to-gulp
+    duration: 13
+    prompt: |
+      Photorealistic cinematic, bright tropical daylight. An extremely sexy young woman with short wet blonde hair, beautiful face, toned hourglass body, wearing a tiny light blue micro bikini, laying on her back on a blue towel on a sunny tropical beach. She is relaxed and sunbathing, sensual pose, glistening skin. A giant realistic pelican slowly approaches from the side, casts a large shadow over her, then lowers its head and begins to gulp her from the relaxed position. Her body starts sliding toward the open beak, hands reach out and grip the edges. Medium to low angle showing scale. Slow, inevitable motion.
+    notes: Combines sunbathing + approach + first gulp into one strong 13s shot. Sets the contrast and starts the action.
+
+  - id: 2
+    name: inside-beak-core
+    duration: 14
+    prompt: |
+      Photorealistic cinematic, strong internal POV looking up from inside the giant pelican's open beak. The extremely sexy young woman is partially inside, looking down toward camera with wide eyes and parted lips, hands gripping the sides of the beak. Her legs are still outside, knees bent. Tiny wet light blue micro bikini, glistening skin, water droplets. Slow, heavy, deliberate pulling motion as she is gradually swallowed deeper. This is the signature long internal vore shot — hypnotic and focused.
+    notes: The most important vore beat. Longest shot. Heavy emphasis on the "inside the predator" POV that worked best in the reference. 14 seconds to let the model breathe.
+
+  - id: 3
+    name: deeper-swallow-and-legs
+    duration: 13
+    prompt: |
+      Photorealistic cinematic, side and slightly low angle. The woman is being slowly swallowed deeper. Her torso and hips slide in, bikini slightly displaced, hands losing grip. Her legs kick lightly then slide further into the beak. Focus on the wet glistening body, the shape of her legs and feet gradually disappearing. Deliberate, slow, powerful swallowing motion. Sand and blue towel visible. Final descent feeling.
+    notes: Combines deeper swallow + legs disappearing into one longer, continuous 13s take.
+
+  - id: 4
+    name: aftermath
+    duration: 10
+    prompt: |
+      Photorealistic cinematic, wide shot. The giant pelican slowly lifts its head and closes its beak. Only the last movement of the woman's body is visible as it disappears. The pelican settles on the beach with a visibly full throat/pouch, standing over the now-empty blue towel. Calm, heavy, final atmosphere. Slow camera pull back slightly. End on the pelican with the full feeling.
+    notes: Clean, satisfying ending. Gives the viewer the "she is gone" moment.
+
+audio:
+  mode: post_production
+  music_vibe: "slow, atmospheric, slightly ominous but sensual tropical drone with low pulses and subtle water textures. No lyrics. Builds tension during the long internal and swallowing shots."
+  sfx:
+    - soft beach waves
+    - wet gulping and swallowing sounds
+    - fabric and skin sliding
+    - heavy bird breathing
+
+notes: |
+  4-Shot Strategy (chosen for best model performance):
+  - Longer takes (10-14s) so Seedance and Kling can carry real motion instead of micro clips.
+  - Strong image references will be generated first for each shot to protect character, bikini state, pelican design, and lighting consistency.
+  - Research applied: sunbathing contrast, long internal POV, slow consumption, body focus, size difference.
+
+  This version is optimized for current video model capabilities while still delivering a cinematic, high-quality vore scene.
+
+  Future iterations can push toward more revealing clothing or full nude once we know which models tolerate it best.

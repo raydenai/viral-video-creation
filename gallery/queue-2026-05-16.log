@@ -90,3 +90,149 @@
 [17:40:36]     | 
 [17:40:36]     |   After watching, edit the JSON to set rating (1-5) + notes.
 [17:40:39] ━━━ slot 05/10 · kitchen-design-consult · veo3_1 6s ━━━
+[17:40:44]   ⏱ 96.9s  exit=0
+[17:40:44]     |   ⚠ quoted 16 cr but actually charged 33 cr (2.1x — recalibrate _QUOTE_CALIBRATION_MULTIPLIERS for 'veo3_1')
+[17:40:44]     |   ↓ downloading https://d8j0ntlcm91z4.cloudfront.net/user_347RgSw1wJB2rhhdjYfuaKuV0iI/hf_20260517_003910_dfe209a7-4921-4eed-9c29-2fdb6bbeb2de.mp4
+[17:40:44]     | 
+[17:40:44]     |   ✓ saved → /Users/sezars/projects/viral-video-creation/gallery/2026-05-16/render-009.json
+[17:40:44]     |            /Users/sezars/projects/viral-video-creation/gallery/2026-05-16/render-009.mp4
+[17:40:44]     |   ✓ 33 credits actually charged. Balance: 4378
+[17:40:44]     | 
+[17:40:44]     |   After watching, edit the JSON to set rating (1-5) + notes.
+[17:40:47] ━━━ slot 06/10 · kitchen-aging-in-place · veo3_1 6s ━━━
+[17:42:19]   ⏱ 100.0s  exit=0
+[17:42:19]     |   ⚠ quoted 16 cr but actually charged 33 cr (2.1x — recalibrate _QUOTE_CALIBRATION_MULTIPLIERS for 'veo3_1')
+[17:42:19]     |   ↓ downloading https://d8j0ntlcm91z4.cloudfront.net/user_347RgSw1wJB2rhhdjYfuaKuV0iI/hf_20260517_004042_781f654b-0be4-4dd0-9add-e8e41b65c21f.mp4
+[17:42:19]     | 
+[17:42:19]     |   ✓ saved → /Users/sezars/projects/viral-video-creation/gallery/2026-05-16/render-010.json
+[17:42:19]     |            /Users/sezars/projects/viral-video-creation/gallery/2026-05-16/render-010.mp4
+[17:42:19]     |   ✓ 33 credits actually charged. Balance: 4345
+[17:42:19]     | 
+[17:42:19]     |   After watching, edit the JSON to set rating (1-5) + notes.
+[17:42:22] ━━━ slot 06/10 · kitchen-aging-in-place · veo3_1 6s ━━━
+[17:42:24]   ⏱ 97.3s  exit=0
+[17:42:24]     | 2026-05-16 17:42:22 [debug    ] higgsfield_cli_invoke          cmd=['higgsfield', 'account', 'status', '--json'] timeout=30
+[17:42:24]     |   ↓ downloading https://d8j0ntlcm91z4.cloudfront.net/user_347RgSw1wJB2rhhdjYfuaKuV0iI/hf_20260517_004050_f71b0811-994d-4432-8a58-b48dde72705a.mp4
+[17:42:24]     | 
+[17:42:24]     |   ✓ saved → /Users/sezars/projects/viral-video-creation/gallery/2026-05-16/render-011.json
+[17:42:24]     |            /Users/sezars/projects/viral-video-creation/gallery/2026-05-16/render-011.mp4
+[17:42:24]     |   ✓ 17 credits actually charged. Balance: 4345
+[17:42:24]     | 
+[17:42:24]     |   After watching, edit the JSON to set rating (1-5) + notes.
+[17:42:27] ━━━ slot 07/10 · kitchen-financing-explainer · veo3_1 6s ━━━
+[17:43:41]   ⏱ 73.9s  exit=0
+[17:43:41]     | 2026-05-16 17:43:39 [debug    ] higgsfield_cli_invoke          cmd=['higgsfield', 'account', 'status', '--json'] timeout=30
+[17:43:41]     |   ↓ downloading https://d8j0ntlcm91z4.cloudfront.net/user_347RgSw1wJB2rhhdjYfuaKuV0iI/hf_20260517_004230_5774acf3-9a43-4ad4-9d62-37da2a61c64e.mp4
+[17:43:41]     | 
+[17:43:41]     |   ✓ saved → /Users/sezars/projects/viral-video-creation/gallery/2026-05-16/render-012.json
+[17:43:41]     |            /Users/sezars/projects/viral-video-creation/gallery/2026-05-16/render-012.mp4
+[17:43:41]     |   ✓ 17 credits actually charged. Balance: 4312
+[17:43:41]     | 
+[17:43:41]     |   After watching, edit the JSON to set rating (1-5) + notes.
+[17:43:44] ━━━ slot 08/10 · kitchen-mistake-reveal · veo3_1_lite 6s ━━━
+[17:44:09]   ⏱ 107.0s  exit=0
+[17:44:09]     |   ⚠ quoted 16 cr but actually charged 39 cr (2.4x — recalibrate _QUOTE_CALIBRATION_MULTIPLIERS for 'veo3_1')
+[17:44:09]     |   ↓ downloading https://d8j0ntlcm91z4.cloudfront.net/user_347RgSw1wJB2rhhdjYfuaKuV0iI/hf_20260517_004226_9abf8b08-30c5-4796-acd1-726e9fcd2770.mp4
+[17:44:09]     | 
+[17:44:09]     |   ✓ saved → /Users/sezars/projects/viral-video-creation/gallery/2026-05-16/render-013.json
+[17:44:09]     |            /Users/sezars/projects/viral-video-creation/gallery/2026-05-16/render-013.mp4
+[17:44:09]     |   ✓ 39 credits actually charged. Balance: 4306
+[17:44:09]     | 
+[17:44:09]     |   After watching, edit the JSON to set rating (1-5) + notes.
+[17:44:12] ━━━ slot 07/10 · kitchen-financing-explainer · veo3_1 6s ━━━
+[17:44:45]   ⏱ 60.6s  exit=0
+[17:44:45]     |   ⚠ quoted 6 cr but actually charged 22 cr (3.7x — recalibrate _QUOTE_CALIBRATION_MULTIPLIERS for 'veo3_1_lite')
+[17:44:45]     |   ↓ downloading https://d8j0ntlcm91z4.cloudfront.net/user_347RgSw1wJB2rhhdjYfuaKuV0iI/hf_20260517_004347_bba892ce-c469-4a16-b1da-99d4e990ae7d.mp4
+[17:44:45]     | 
+[17:44:45]     |   ✓ saved → /Users/sezars/projects/viral-video-creation/gallery/2026-05-16/render-014.json
+[17:44:45]     |            /Users/sezars/projects/viral-video-creation/gallery/2026-05-16/render-014.mp4
+[17:44:45]     |   ✓ 22 credits actually charged. Balance: 4290
+[17:44:45]     | 
+[17:44:45]     |   After watching, edit the JSON to set rating (1-5) + notes.
+[17:44:48] ━━━ slot 09/10 · listicle-shock-reveal · veo3_1 6s ━━━
+[17:45:50]   ⏱ 98.0s  exit=0
+[17:45:50]     |   ⚠ quoted 16 cr but actually charged 33 cr (2.1x — recalibrate _QUOTE_CALIBRATION_MULTIPLIERS for 'veo3_1')
+[17:45:50]     |   ↓ downloading https://d8j0ntlcm91z4.cloudfront.net/user_347RgSw1wJB2rhhdjYfuaKuV0iI/hf_20260517_004416_68d3597a-b2b9-4fa6-86a0-a09118bb5294.mp4
+[17:45:50]     | 
+[17:45:50]     |   ✓ saved → /Users/sezars/projects/viral-video-creation/gallery/2026-05-16/render-015.json
+[17:45:50]     |            /Users/sezars/projects/viral-video-creation/gallery/2026-05-16/render-015.mp4
+[17:45:50]     |   ✓ 33 credits actually charged. Balance: 4273
+[17:45:50]     | 
+[17:45:50]     |   After watching, edit the JSON to set rating (1-5) + notes.
+[17:45:53] ━━━ slot 08/10 · kitchen-mistake-reveal · veo3_1_lite 6s ━━━
+[17:46:42]   ⏱ 114.1s  exit=0
+[17:46:42]     | 2026-05-16 17:46:40 [debug    ] higgsfield_cli_invoke          cmd=['higgsfield', 'account', 'status', '--json'] timeout=30
+[17:46:42]     |   ↓ downloading https://d8j0ntlcm91z4.cloudfront.net/user_347RgSw1wJB2rhhdjYfuaKuV0iI/hf_20260517_004451_ca247633-f6f2-44bb-8383-a6e8b9598c53.mp4
+[17:46:42]     | 
+[17:46:42]     |   ✓ saved → /Users/sezars/projects/viral-video-creation/gallery/2026-05-16/render-016.json
+[17:46:42]     |            /Users/sezars/projects/viral-video-creation/gallery/2026-05-16/render-016.mp4
+[17:46:42]     |   ✓ 23 credits actually charged. Balance: 4267
+[17:46:42]     | 
+[17:46:42]     |   After watching, edit the JSON to set rating (1-5) + notes.
+[17:46:44]   ⏱ 50.6s  exit=0
+[17:46:44]     | 2026-05-16 17:46:42 [debug    ] higgsfield_cli_invoke          cmd=['higgsfield', 'account', 'status', '--json'] timeout=30
+[17:46:44]     |   ↓ downloading https://d8j0ntlcm91z4.cloudfront.net/user_347RgSw1wJB2rhhdjYfuaKuV0iI/hf_20260517_004556_f5c9949e-76ff-4154-857e-575b3ac73274.mp4
+[17:46:44]     | 
+[17:46:44]     |   ✓ saved → /Users/sezars/projects/viral-video-creation/gallery/2026-05-16/render-017.json
+[17:46:44]     |            /Users/sezars/projects/viral-video-creation/gallery/2026-05-16/render-017.mp4
+[17:46:44]     |   ✓ 6 credits actually charged. Balance: 4267
+[17:46:44]     | 
+[17:46:44]     |   After watching, edit the JSON to set rating (1-5) + notes.
+[17:46:45] ━━━ slot 10/10 · cost-breakdown · veo3_1 6s ━━━
+[17:46:47] ━━━ slot 09/10 · listicle-shock-reveal · veo3_1 6s ━━━
+[17:48:02]   ⏱ 77.3s  exit=0
+[17:48:02]     |   ⚠ quoted 16 cr but actually charged 33 cr (2.1x — recalibrate _QUOTE_CALIBRATION_MULTIPLIERS for 'veo3_1')
+[17:48:02]     |   ↓ downloading https://d8j0ntlcm91z4.cloudfront.net/user_347RgSw1wJB2rhhdjYfuaKuV0iI/hf_20260517_004648_82ddf623-9be6-427a-ad68-e10fc8a98025.mp4
+[17:48:02]     | 
+[17:48:02]     |   ✓ saved → /Users/sezars/projects/viral-video-creation/gallery/2026-05-16/render-018.json
+[17:48:02]     |            /Users/sezars/projects/viral-video-creation/gallery/2026-05-16/render-018.mp4
+[17:48:02]     |   ✓ 33 credits actually charged. Balance: 4234
+[17:48:02]     | 
+[17:48:02]     |   After watching, edit the JSON to set rating (1-5) + notes.
+[17:48:05] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[17:48:05] QUEUE SUMMARY:
+[17:48:05]   ✓ slot 01  listicle-shock-reveal          ok
+[17:48:05]   ✓ slot 02  cost-breakdown                 ok
+[17:48:05]   ✓ slot 03  kitchen-before-after-reveal    ok
+[17:48:05]   ✓ slot 04  kitchen-refacing-fast          ok
+[17:48:05]   ✓ slot 05  kitchen-design-consult         ok
+[17:48:05]   ✓ slot 06  kitchen-aging-in-place         ok
+[17:48:05]   ✓ slot 07  kitchen-financing-explainer    ok
+[17:48:05]   ✓ slot 08  kitchen-mistake-reveal         ok
+[17:48:05]   ✓ slot 09  listicle-shock-reveal          ok
+[17:48:05]   ✓ slot 10  cost-breakdown                 ok
+[17:48:05]   → 10/10 succeeded
+[17:48:05]   summary written: /Users/sezars/projects/viral-video-creation/gallery/queue-2026-05-16.summary.json
+[17:48:05]   ⏱ 78.3s  exit=0
+[17:48:05]     | 2026-05-16 17:48:03 [debug    ] higgsfield_cli_invoke          cmd=['higgsfield', 'account', 'status', '--json'] timeout=30
+[17:48:05]     |   ↓ downloading https://d8j0ntlcm91z4.cloudfront.net/user_347RgSw1wJB2rhhdjYfuaKuV0iI/hf_20260517_004651_5c3b7551-bcd8-4540-bfd9-eebe5df69ec5.mp4
+[17:48:05]     | 
+[17:48:05]     |   ✓ saved → /Users/sezars/projects/viral-video-creation/gallery/2026-05-16/render-019.json
+[17:48:05]     |            /Users/sezars/projects/viral-video-creation/gallery/2026-05-16/render-019.mp4
+[17:48:05]     |   ✓ 17 credits actually charged. Balance: 4234
+[17:48:05]     | 
+[17:48:05]     |   After watching, edit the JSON to set rating (1-5) + notes.
+[17:48:08] ━━━ slot 10/10 · cost-breakdown · veo3_1 6s ━━━
+[17:49:48]   ⏱ 100.2s  exit=0
+[17:49:48]     | 2026-05-16 17:49:47 [debug    ] higgsfield_cli_invoke          cmd=['higgsfield', 'account', 'status', '--json'] timeout=30
+[17:49:48]     |   ↓ downloading https://d8j0ntlcm91z4.cloudfront.net/user_347RgSw1wJB2rhhdjYfuaKuV0iI/hf_20260517_004811_d0004980-0084-491f-9e66-e8099f6aea08.mp4
+[17:49:48]     | 
+[17:49:48]     |   ✓ saved → /Users/sezars/projects/viral-video-creation/gallery/2026-05-16/render-020.json
+[17:49:48]     |            /Users/sezars/projects/viral-video-creation/gallery/2026-05-16/render-020.mp4
+[17:49:48]     |   ✓ 16 credits actually charged. Balance: 4218
+[17:49:48]     | 
+[17:49:48]     |   After watching, edit the JSON to set rating (1-5) + notes.
+[17:49:51] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[17:49:51] QUEUE SUMMARY:
+[17:49:51]   ✓ slot 01  listicle-shock-reveal          ok
+[17:49:51]   ✓ slot 02  cost-breakdown                 ok
+[17:49:51]   ✓ slot 03  kitchen-before-after-reveal    ok
+[17:49:51]   ✓ slot 04  kitchen-refacing-fast          ok
+[17:49:51]   ✓ slot 05  kitchen-design-consult         ok
+[17:49:51]   ✓ slot 06  kitchen-aging-in-place         ok
+[17:49:51]   ✓ slot 07  kitchen-financing-explainer    ok
+[17:49:51]   ✓ slot 08  kitchen-mistake-reveal         ok
+[17:49:51]   ✓ slot 09  listicle-shock-reveal          ok
+[17:49:51]   ✓ slot 10  cost-breakdown                 ok
+[17:49:51]   → 10/10 succeeded
+[17:49:51]   summary written: /Users/sezars/projects/viral-video-creation/gallery/queue-2026-05-16.summary.json

@@ -1,0 +1,64 @@
+{
+  "results": [
+    {
+      "slot": "01",
+      "status": "ok",
+      "framework": "listicle-shock-reveal",
+      "elapsed": 80.7
+    },
+    {
+      "slot": "02",
+      "status": "ok",
+      "framework": "cost-breakdown",
+      "elapsed": 96.8
+    },
+    {
+      "slot": "03",
+      "status": "ok",
+      "framework": "kitchen-before-after-reveal",
+      "elapsed": 67.7
+    },
+    {
+      "slot": "04",
+      "status": "ok",
+      "framework": "kitchen-refacing-fast",
+      "elapsed": 78.2
+    },
+    {
+      "slot": "05",
+      "status": "ok",
+      "framework": "kitchen-design-consult",
+      "elapsed": 100.0
+    },
+    {
+      "slot": "06",
+      "status": "ok",
+      "framework": "kitchen-aging-in-place",
+      "elapsed": 107.0
+    },
+    {
+      "slot": "07",
+      "status": "ok",
+      "framework": "kitchen-financing-explainer",
+      "elapsed": 98.0
+    },
+    {
+      "slot": "08",
+      "status": "ok",
+      "framework": "kitchen-mistake-reveal",
+      "elapsed": 50.6
+    },
+    {
+      "slot": "09",
+      "status": "ok",
+      "framework": "listicle-shock-reveal",
+      "elapsed": 78.3
+    },
+    {
+      "slot": "10",
+      "status": "ok",
+      "framework": "cost-breakdown",
+      "elapsed": 100.2
+    }
+  ]
+}

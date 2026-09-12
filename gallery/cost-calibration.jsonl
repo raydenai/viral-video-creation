@@ -6,3 +6,15 @@
 {"ts": "2026-05-17T00:39:02.580041+00:00", "model": "veo3_1", "duration": 6, "quality": "basic", "quoted_cr": 16, "actual_cr": 66, "ratio": 4.125}
 {"ts": "2026-05-17T00:39:14.168977+00:00", "model": "veo3_1", "duration": 6, "quality": "basic", "quoted_cr": 16, "actual_cr": 33, "ratio": 2.062}
 {"ts": "2026-05-17T00:40:35.265615+00:00", "model": "veo3_1", "duration": 6, "quality": "basic", "quoted_cr": 16, "actual_cr": 17, "ratio": 1.062}
+{"ts": "2026-05-17T00:40:42.885106+00:00", "model": "veo3_1", "duration": 6, "quality": "basic", "quoted_cr": 16, "actual_cr": 33, "ratio": 2.062}
+{"ts": "2026-05-17T00:42:18.391184+00:00", "model": "veo3_1", "duration": 6, "quality": "basic", "quoted_cr": 16, "actual_cr": 33, "ratio": 2.062}
+{"ts": "2026-05-17T00:42:22.766116+00:00", "model": "veo3_1", "duration": 6, "quality": "basic", "quoted_cr": 16, "actual_cr": 17, "ratio": 1.062}
+{"ts": "2026-05-17T00:43:39.902469+00:00", "model": "veo3_1", "duration": 6, "quality": "basic", "quoted_cr": 16, "actual_cr": 17, "ratio": 1.062}
+{"ts": "2026-05-17T00:44:08.296027+00:00", "model": "veo3_1", "duration": 6, "quality": "basic", "quoted_cr": 16, "actual_cr": 39, "ratio": 2.438}
+{"ts": "2026-05-17T00:44:44.029312+00:00", "model": "veo3_1_lite", "duration": 6, "quality": "basic", "quoted_cr": 6, "actual_cr": 22, "ratio": 3.667}
+{"ts": "2026-05-17T00:45:49.295364+00:00", "model": "veo3_1", "duration": 6, "quality": "basic", "quoted_cr": 16, "actual_cr": 33, "ratio": 2.062}
+{"ts": "2026-05-17T00:46:40.629862+00:00", "model": "veo3_1", "duration": 6, "quality": "basic", "quoted_cr": 16, "actual_cr": 23, "ratio": 1.438}
+{"ts": "2026-05-17T00:46:43.044949+00:00", "model": "veo3_1_lite", "duration": 6, "quality": "basic", "quoted_cr": 6, "actual_cr": 6, "ratio": 1.0}
+{"ts": "2026-05-17T00:48:00.931869+00:00", "model": "veo3_1", "duration": 6, "quality": "basic", "quoted_cr": 16, "actual_cr": 33, "ratio": 2.062}
+{"ts": "2026-05-17T00:48:04.218182+00:00", "model": "veo3_1", "duration": 6, "quality": "basic", "quoted_cr": 16, "actual_cr": 17, "ratio": 1.062}
+{"ts": "2026-05-17T00:49:47.390260+00:00", "model": "veo3_1", "duration": 6, "quality": "basic", "quoted_cr": 16, "actual_cr": 16, "ratio": 1.0}
